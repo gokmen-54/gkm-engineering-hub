@@ -12,32 +12,37 @@ cta_headline: "Gıda ve İçecek Üretim Tesislerinde Otomasyon veya Pano Projen
 cta_text: "GKM Elektrik uzman mühendis kadrosuyla projenizin elektrik şeması, pano imalatı ve yazılım devreye alma süreçlerini anahtar teslim üstlenir. WhatsApp'tan danışın."
 ---
 
-## Endüstriyel Saha Standartları ve Mühendislik Yaklaşımı
 
-Bu teknik rehber, **GKM Elektrik & Mühendislik** saha tecrübeleri, Türk sanayisindeki fiili fabrika uygulamaları ve uluslararası mühendislik standartları (IEC 61439, ISO 13849, IPC-A-610) doğrultusunda hazırlanmıştır.
+## Fabrikalarda Enerji Maliyetleri ve Dijitalleşme İhtiyacı
 
-Sanayi tesislerinde yaşanan plansız üretim duruşları, yüksek reaktif enerji faturaları ve makine yazılım kararsızlıkları doğru mühendislik analizi ve kaliteli şalt/otomasyon komponentleri ile tamamen önlenebilir.
+Sanayi tesislerinde elektrik faturalarının en büyük kalemini motorlar, kompresörler, fırınlar ve soğutma grupları oluşturur. Tesislerde yaşanan görünmeyen enerji kayıpları, hatalı reaktif güç kompanzasyonu ve tepe güç (demant) aşımları yüz binlerce liralık ek cezalara yol açmaktadır.
 
----
-
-### Temel Tasarım ve Uygulama Kriterleri:
-
-1. **Uluslararası Standartlara Tam Uyum:**
-   Panolarda IEC 61439 tip testli hücre yapısı, klemenslerde yay baskılı titreşime dayanıklı bağlantılar, yazılımda ise IEC 61131-3 SCL programlama disiplini.
-
-2. **Termal ve Elektromanyetik Uyumluluk (EMC/EMI):**
-   Servo sürücü ve motor kablolarında 360 derece zırh topraklaması, kontrol sinyalleri ile güç kabloları arasında minimum 20 cm ayırma mesafesi ve pano içi zorlamalı fanlı/klimalı havalandırma.
-
-3. **Gözlemlenebilirlik ve Hızlı Arıza Teşhisi:**
-   SCADA ve operatör panellerinde (HMI) operatörü doğrudan arızalı sensör ve sigortaya yönlendiren Türkçe alarm ağacı ve olay günlüğü (event logger).
+**GKM Elektrik Endüstriyel IoT ve SCADA çözümleri**, tesisteki tüm trafoları, ana panoları, dağıtım hatlarını ve makineleri tek ekranda toplayarak enerji verimliliğini gerçek zamanlı olarak yönetilebilir hale getirir.
 
 ---
 
-### GKM Elektrik İle Projelendirme Süreci:
+## Modbus TCP ve MQTT ile Uçtan Uca Veri Mimarisi
 
-- **1. Saha ve Keşif Analizi:** Tesisinizde veya makinenizde motor güçleri, I/O listesi ve haberleşme gereksinimleri yerinde tespit edilir.
-- **2. EPLAN Projelendirme & Şematik Çizim:** Tüm pano ve kablaj şemaları uluslararası normlarda çizilerek onayınıza sunulur.
-- **3. Atölye İmalatı & Fabrika Kabul Testi (FAT):** Tip testli karkaslarda montajı tamamlanan panolar gerilim ve fonksiyon testlerinden geçirilir.
-- **4. Saha Devreye Alma (SAT) & 7/24 Teknik Destek:** Uzman otomasyon ekibimiz hattı sahada devreye alır ve operatör eğitimlerini tamamlar.
+Modern bir endüstriyel veri toplama mimarisinde şu katmanlar bulunur:
 
-> **Mühendislik Tavsiyesi:** Projelerinizde revizyon maliyetlerini düşürmek için mutlaka gerber, EPLAN veya tek hat şemanızı önceden mühendislerimize inceletiniz.
+1. **Saha Seviyesi (Field Level):**
+   - Ray tipi enerji analizörleri (Akım, Gerilim, Cos φ, THD-I, THD-V, Aktif/Reaktif Güç)
+   - RS-485 2 telli Twisted Pair kablolama üzerinden Modbus RTU protokolü (9600-115200 baud).
+
+2. **Kenar Ağ Geçidi (Edge Gateway - GKM Smart Box):**
+   - Modbus RTU verilerini toplayıp yerel ağda Modbus TCP veya hafif JSON formatında MQTT protokolüne çeviren endüstriyel gateway.
+   - İnternet kesintilerine karşı yerel SQLite hafızasında 30 güne kadar veri saklama (Store and Forward).
+
+3. **Merkezi SCADA ve Bulut İzleme:**
+   - Ignition SCADA, Siemens WinCC veya lokal Node-RED panelleri.
+   - Otomatik SMS ve Telegram botu: Reaktif oran (endüktif %20, kapasitif %15 sınırlarına yaklaştığında) anında bakım şefine alarm iletilir.
+
+---
+
+## Yatırımın Geri Dönüşü (ROI)
+
+Tesis genelinde devreye aldığımız SCADA ve enerji takip sistemleri ortalama **3 ila 6 ay** içerisinde kendini amorti etmektedir:
+- Reaktif ceza riskinin %100 ortadan kalkması,
+- Mesai dışı boşta çalışan kompresör ve hatların anında tespiti,
+- Trafo harmonik yüklenmelerinin izlenerek trafo ömrünün korunması.
+
