@@ -12,32 +12,38 @@ cta_headline: "Ağır Sanayi ve Metal Şekillendirme Fabrikalarında Otomasyon v
 cta_text: "GKM Elektrik uzman mühendis kadrosuyla projenizin elektrik şeması, pano imalatı ve yazılım devreye alma süreçlerini anahtar teslim üstlenir. WhatsApp'tan danışın."
 ---
 
-## Endüstriyel Saha Standartları ve Mühendislik Yaklaşımı
 
-Bu teknik rehber, **GKM Elektrik & Mühendislik** saha tecrübeleri, Türk sanayisindeki fiili fabrika uygulamaları ve uluslararası mühendislik standartları (IEC 61439, ISO 13849, IPC-A-610) doğrultusunda hazırlanmıştır.
+## Reaktif Güç ve Harmonik Rezonansın Tehlikeleri
 
-Sanayi tesislerinde yaşanan plansız üretim duruşları, yüksek reaktif enerji faturaları ve makine yazılım kararsızlıkları doğru mühendislik analizi ve kaliteli şalt/otomasyon komponentleri ile tamamen önlenebilir.
+Modern fabrikalarda inverterler (VFD motor sürücüleri), indüksiyon ocakları, UPS kesintisiz güç kaynakları ve LED aydınlatmalar gibi non-lineer yükler şebekeden saf sinüs şeklinde akım çekmez. Bu durum şebekede **3., 5., 7., 11. ve 13. harmonik akımlarının** oluşmasına sebep olur.
 
----
-
-### Temel Tasarım ve Uygulama Kriterleri:
-
-1. **Uluslararası Standartlara Tam Uyum:**
-   Panolarda IEC 61439 tip testli hücre yapısı, klemenslerde yay baskılı titreşime dayanıklı bağlantılar, yazılımda ise IEC 61131-3 SCL programlama disiplini.
-
-2. **Termal ve Elektromanyetik Uyumluluk (EMC/EMI):**
-   Servo sürücü ve motor kablolarında 360 derece zırh topraklaması, kontrol sinyalleri ile güç kabloları arasında minimum 20 cm ayırma mesafesi ve pano içi zorlamalı fanlı/klimalı havalandırma.
-
-3. **Gözlemlenebilirlik ve Hızlı Arıza Teşhisi:**
-   SCADA ve operatör panellerinde (HMI) operatörü doğrudan arızalı sensör ve sigortaya yönlendiren Türkçe alarm ağacı ve olay günlüğü (event logger).
+Klasik (filtresiz) kompanzasyon panolarında kullanılan kondansatörler, şebeke trafosunun endüktansı ile belirli bir harmonik frekansında (çoğunlukla 5. harmonik olan 250 Hz civarında) **paralel rezonansa** girer. Rezonans anında:
+- Gerilim dalgası aşırı bozulur,
+- Kondansatörler aşırı ısınır, şişer veya patlar,
+- Elektronik kartlar, PLC'ler ve sensörler arızalanır,
+- Faturada yüksek endüktif/kapasitif cezalar yazılır.
 
 ---
 
-### GKM Elektrik İle Projelendirme Süreci:
+## De-Tuned (Harmonik Filtreli) Kompanzasyon Çözümü
 
-- **1. Saha ve Keşif Analizi:** Tesisinizde veya makinenizde motor güçleri, I/O listesi ve haberleşme gereksinimleri yerinde tespit edilir.
-- **2. EPLAN Projelendirme & Şematik Çizim:** Tüm pano ve kablaj şemaları uluslararası normlarda çizilerek onayınıza sunulur.
-- **3. Atölye İmalatı & Fabrika Kabul Testi (FAT):** Tip testli karkaslarda montajı tamamlanan panolar gerilim ve fonksiyon testlerinden geçirilir.
-- **4. Saha Devreye Alma (SAT) & 7/24 Teknik Destek:** Uzman otomasyon ekibimiz hattı sahada devreye alır ve operatör eğitimlerini tamamlar.
+GKM Elektrik olarak ürettiğimiz kompanzasyon panolarında, her kondansatör kademesinin önüne seri olarak **De-Tuned Harmonik Filtre Reaktörü** yerleştirilir.
 
-> **Mühendislik Tavsiyesi:** Projelerinizde revizyon maliyetlerini düşürmek için mutlaka gerber, EPLAN veya tek hat şemanızı önceden mühendislerimize inceletiniz.
+### Neden %7 (189 Hz) Reaktör?
+- Şebeke temel frekansı: 50 Hz.
+- Şebekede en tehlikeli harmonik: 5. harmonik (250 Hz).
+- Rezonans frekansı: fr = 50 / sqrt(p) = 50 / sqrt(0.07) ≈ 189 Hz.
+
+Rezonans frekansı (189 Hz), sistemdeki hiçbir harmonik frekansıyla (150 Hz, 250 Hz, 350 Hz) çakışmadığı için sistem rezonansa giremez. 189 Hz'in üzerindeki tüm frekanslarda sistem **endüktif** davrandığından, kondansatörler harmonik akımlarından korunur.
+
+---
+
+## Tristörlü (Hızlı) Kompanzasyon Ne Zaman Gereklidir?
+
+Punta kaynak makineleri, presler, asansörler ve vinçler gibi yüklerin saniyeler içinde devreye girip çıktığı dinamik tesislerde mekanik kontaktörler yetersiz kalır (kontaktör çekme süresi 100-200 ms, deşarj süresi ise dakikalar alır).
+
+**Tristörlü dinamik kompanzasyon panolarımız:**
+- Sıfır geçişli (Zero-Crossing) anahtarlama yapar.
+- Şebekeye ark ve darbe bindirmeden **20 milisaniye (1 periyot)** içinde devreye girip çıkar.
+- Sonsuz anahtarlama ömrü sunar ve reaktif cezayı kesin olarak sıfırlar.
+

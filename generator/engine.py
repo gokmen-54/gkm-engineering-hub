@@ -1950,6 +1950,10 @@ def compile_site():
                 shutil.copy2(src_item, dst_item)
     print(" -> assets kopyalandi.")
 
+    # 8b. Build 12 Turkish Web Demos into dist/web-tasarim before mirroring to docs/
+    import web_demos_builder
+    web_demos_builder.build_edition(os.path.join(DIST_DIR, "web-tasarim"), "tr")
+
     # 9. Mirror to /docs for GitHub Pages
     if os.path.exists(DOCS_DIR):
         shutil.rmtree(DOCS_DIR)
