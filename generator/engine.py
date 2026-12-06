@@ -1950,9 +1950,13 @@ def compile_site():
                 shutil.copy2(src_item, dst_item)
     print(" -> assets kopyalandi.")
 
-    # 8b. Build 12 Turkish Web Demos into dist/web-tasarim before mirroring to docs/
+    # 8b. Build 12 Turkish Web Demos + Verification files into dist/ before mirroring to docs/
     import web_demos_builder
     web_demos_builder.build_edition(os.path.join(DIST_DIR, "web-tasarim"), "tr")
+    with open(os.path.join(DIST_DIR, "googleceb8f1f96e0d3c24.html"), "w", encoding="utf-8") as f:
+        f.write("google-site-verification: googleceb8f1f96e0d3c24.html")
+    with open(os.path.join(DIST_DIR, "a7f9c2e4b8d14f6a9c3e5b7d2a4f6c8e.txt"), "w", encoding="utf-8") as f:
+        f.write("a7f9c2e4b8d14f6a9c3e5b7d2a4f6c8e")
 
     # 9. Mirror to /docs for GitHub Pages
     if os.path.exists(DOCS_DIR):
