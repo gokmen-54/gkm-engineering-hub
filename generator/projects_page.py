@@ -104,8 +104,10 @@ def generate_projects_page(site_url, main_website, whatsapp_phone, phone_display
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Gerçek Sanayi Projeleri & Vaka Analizleri | GKM Elektrik</title>
+    <title>Gerçek Sanayi Projeleri &amp; Vaka Analizleri | Sakarya Otomasyon | GKM Elektrik</title>
     <meta name="description" content="Gökmen Elektrik saha referansları: 12 istasyonlu döner tabla servo otomasyonu, 1250 kVA tristörlü harmonik kompanzasyon, soğuk hava SCADA, STM32 CAN-bus kartları ve ISO 13849 emniyet revizyonları.">
+    <meta name="keywords" content="sakarya otomasyon projeleri, adapazarı soğuk hava otomasyonu, plc scada referansları, kompanzasyon panosu, gkm elektrik">
+    <meta property="og:image" content="{site_url}/assets/sakarya-adapazari-soguk-hava-deposu-otomasyonu.webp">
     <link rel="canonical" href="{site_url}/projeler/">
 
     <!-- Tailwind CSS -->

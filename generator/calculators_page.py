@@ -14,7 +14,8 @@ def generate_calculators_page(site_url, main_website, whatsapp_phone, phone_disp
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Endüstriyel Mühendislik Hesaplama Araçları | GKM Elektrik</title>
     <meta name="description" content="Ücretsiz online mühendislik hesaplayıcıları: Harmonik filtreli kompanzasyon ve reaktif ceza hesabı, IEC kablo kesiti ve gerilim düşümü, servo motor tork ve güç seçimi.">
-    <meta name="keywords" content="kompanzasyon hesabı, reaktif ceza hesaplama, kablo kesiti hesabı, gerilim düşümü hesabı, servo motor tork hesabı, harmonik reaktör seçimi, gkm elektrik">
+    <meta name="keywords" content="kompanzasyon hesabı, reaktif ceza hesaplama, kablo kesiti hesabı, gerilim düşümü hesabı, servo motor tork hesabı, harmonik reaktör seçimi, gkm elektrik, sakarya otomasyon">
+    <meta property="og:image" content="{site_url}/assets/gkm_0_g_kmen_elektrik__amp__otomasyo.webp">
     <link rel="canonical" href="{site_url}/hesaplama/">
 
     <!-- Tailwind CSS -->

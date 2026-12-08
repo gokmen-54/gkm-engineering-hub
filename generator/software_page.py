@@ -23,6 +23,7 @@ def generate_software_page(SITE_URL, MAIN_WEBSITE, WHATSAPP_PHONE, PHONE_DISPLAY
     <meta property="og:title" content="Sakarya Sanayi Web Tasarım & Endüstriyel Yazılım | GKM Mühendislik">
     <meta property="og:description" content="Fabrikanız ve makineleriniz için anahtar teslim kurumsal web siteleri, üretim takip panelleri ve saha yazılımları.">
     <meta property="og:url" content="{SITE_URL}/isletme-yazilimlari-web/">
+    <meta property="og:image" content="{SITE_URL}/assets/gkm_0_g_kmen_elektrik__amp__otomasyo.webp">
     <meta property="og:type" content="website">
 
     <!-- Tailwind CSS -->

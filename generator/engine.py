@@ -1189,8 +1189,10 @@ def build_category_page(cat_key, articles):
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>{cat_info['title']} Çözümleri & Teknik Rehberler | GKM Elektrik</title>
+    <title>{cat_info['title']} | Sakarya &amp; Adapazarı Otomasyon Çözümleri | GKM Elektrik</title>
     <meta name="description" content="{cat_info['desc']}">
+    <meta name="keywords" content="{cat_info['title']}, sakarya otomasyon, adapazarı otomasyon, gkm elektrik, sakarya plc scada, endüstriyel pano imalatı">
+    <meta property="og:image" content="{SITE_URL}/{cat_info['img']}">
     <link rel="canonical" href="{SITE_URL}/{cat_key}/">
     <script src="https://cdn.tailwindcss.com"></script>
     <style>
@@ -1501,8 +1503,9 @@ def build_article_page(article, all_discussions):
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>{article['title']} | GKM Elektrik & Mühendislik</title>
+    <title>{article['title']} | GKM Elektrik &amp; Mühendislik</title>
     <meta name="description" content="{article['summary']}">
+    <meta name="keywords" content="{article['title']}, {article.get('category_title', 'Otomasyon')}, sakarya otomasyon, adapazarı otomasyon, soğuk hava otomasyonu, plc scada, gkm elektrik">
     <link rel="canonical" href="{SITE_URL}/rehber/{article['slug']}/">
 
     <!-- Security Headers -->
