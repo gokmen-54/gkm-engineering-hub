@@ -1,49 +1,8 @@
-<!DOCTYPE html>
-<html lang="tr">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Müşteri Teklif & Outreach Üretici</title>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet" />
-  <style>
-    body { font-family:'Inter',sans-serif; background:#050811; color:#f8fafc; margin:0; padding:32px 20px; }
-    .wrap { max-width:760px; margin:0 auto; background:#0c1222; border:1px solid rgba(255,255,255,0.1); border-radius:20px; padding:32px; }
-    h1 { font-size:24px; margin-bottom:8px; }
-    p { color:#94a3b8; font-size:14px; margin-bottom:24px; }
-    label { display:block; font-size:13px; font-weight:600; margin:14px 0 6px; color:#cbd5e1; }
-    select, input, textarea { width:100%; padding:12px; border-radius:10px; background:#050811; border:1px solid rgba(255,255,255,0.14); color:#fff; font-size:14px; }
-    .btn { background:linear-gradient(135deg,#38bdf8,#6366f1); color:#fff; border:none; padding:12px 20px; border-radius:10px; font-weight:700; cursor:pointer; margin-top:16px; }
-    a.back { color:#38bdf8; text-decoration:none; font-size:13px; font-weight:600; }
-  </style>
-</head>
-<body>
-  <div class="wrap">
-    <a href="index.html" class="back">← Demolara Dön</a>
-    <h1 style="margin-top:14px;">🎯 2 Adımlı Müşteri Teklif & Demo Gönderici</h1>
-    <p>Web sitesi eski veya mobil uyumsuz bir işletme bulduğunuzda, sektörünü seçip anında canlı demo linkli ilk mesajı kopyalayın.</p>
-    <label>Hedef İşletme Adı</label>
-    <input id="biz" placeholder="Örn: Yıldız Diş Kliniği" oninput="gen()" />
-    <label>Sektör & Canlı Demo Seç</label>
-    <select id="ind" onchange="gen()"><option value="corporate-business.html" data-tag="Kurumsal & B2B Danışmanlık">Kurumsal & B2B Danışmanlık — AETHERIS DANIŞMANLIK</option><option value="ecommerce-store.html" data-tag="Lüks E-Ticaret Mağazası">Lüks E-Ticaret Mağazası — VÉLOURA ATELIER</option><option value="admin-dashboard.html" data-tag="SaaS & Kurumsal Yönetim Paneli">SaaS & Kurumsal Yönetim Paneli — NEXUSOPS ERP</option><option value="medical-clinic.html" data-tag="Diş & Estetik Sağlık Kliniği">Diş & Estetik Sağlık Kliniği — AURADENT KLİNİK</option><option value="real-estate.html" data-tag="Lüks Emlak & İnşaat Projeleri">Lüks Emlak & İnşaat Projeleri — VANGUARD GAYRİMENKUL</option><option value="restaurant-bistro.html" data-tag="Restoran, Kafe & QR Menü">Restoran, Kafe & QR Menü — AURELIA RESTORAN</option><option value="law-firm.html" data-tag="Hukuk Bürosu & Avukatlık">Hukuk Bürosu & Avukatlık — KAYA & DEMİR HUKUK</option><option value="boutique-hotel.html" data-tag="Otel, Villa & Turizm Tesisi">Otel, Villa & Turizm Tesisi — AZUREA BUTİK OTEL</option><option value="fitness-wellness.html" data-tag="Spor Salonu & Pilates Stüdyosu">Spor Salonu & Pilates Stüdyosu — KINETIX FITNESS LAB</option><option value="automotive-luxury.html" data-tag="Oto Galeri, PPF & Seramik Kaplama">Oto Galeri, PPF & Seramik Kaplama — APEX OTO GALERİ & DETAIL</option><option value="industrial-factory.html" data-tag="Fabrika, Otomasyon & Makine İmalatı">Fabrika, Otomasyon & Makine İmalatı — TITANTECH ENDÜSTRİ</option><option value="beauty-skincare.html" data-tag="Güzellik Merkezi & Cilt Bakımı">Güzellik Merkezi & Cilt Bakımı — LUMIÈRE GÜZELLİK</option></select>
-    <label>Hazır Mesaj (Kopyala & WhatsApp / E-posta / LinkedIn ile Gönder)</label>
-    <textarea id="out" rows="8"></textarea>
-    <button class="btn" onclick="copyOut()">Mesajı Kopyala</button>
-  </div>
-  <script>
-    function gen() {
-      const biz = document.getElementById('biz').value.trim() || "İşletmeniz";
-      const sel = document.getElementById('ind');
-      const slug = sel.value;
-      const tag = sel.options[sel.selectedIndex].dataset.tag;
-      const link = "https://muhendislik.gkmelektrik.com/web-tasarim/demos/" + slug;
-      const msg = `Merhaba ${biz} ekibi,\n\nWeb sitenizi mobilde incelerken müşteri dönüşümünü ve hızını etkileyen birkaç kritik detay fark ettim. Sizin sektörünüze (${tag}) özel çalışan, otomatik teklif/randevu toplayan canlı bir önizleme hazırladım:\n\n👉 Canlı Demo: ${link}\n\nİsterseniz mevcut siteniz için 60 saniyelik ücretsiz iyileştirme özetini de paylaşabilirim.`;
-      document.getElementById('out').value = msg;
-    }
-    function copyOut() {
-      navigator.clipboard.writeText(document.getElementById('out').value);
-      alert('Kopyalandı!');
-    }
-    gen();
-  </script>
-</body>
-</html>
+<!DOCTYPE html><html lang="tr"><head><meta charset="UTF-8"/><meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<title>Teklif Üretici</title></head>
+<body style="font-family:Inter,sans-serif;background:#050811;color:#fff;padding:32px;"><div style="max-width:700px;margin:0 auto;background:#0c1222;padding:28px;border-radius:16px;">
+<a href="index.html" style="color:#38bdf8;text-decoration:none;">← Geri</a><h2>Müşteri Mesaj Üretici</h2>
+<input id="biz" placeholder="İşletme Adı" oninput="gen()" style="width:100%;padding:10px;margin:12px 0;background:#050811;color:#fff;border:1px solid #334155;border-radius:8px;"/>
+<select id="ind" onchange="gen()" style="width:100%;padding:10px;margin-bottom:12px;background:#050811;color:#fff;border:1px solid #334155;border-radius:8px;"><option value="corporate-business.html" data-tag="Kurumsal & B2B Danışmanlık">Kurumsal & B2B Danışmanlık — AETHERIS DANIŞMANLIK</option><option value="ecommerce-store.html" data-tag="Lüks E-Ticaret Mağazası">Lüks E-Ticaret Mağazası — VÉLOURA ATELIER</option><option value="admin-dashboard.html" data-tag="SaaS & Kurumsal Yönetim Paneli">SaaS & Kurumsal Yönetim Paneli — NEXUSOPS ERP</option><option value="medical-clinic.html" data-tag="Diş & Estetik Sağlık Kliniği">Diş & Estetik Sağlık Kliniği — AURADENT KLİNİK</option><option value="real-estate.html" data-tag="Lüks Emlak & İnşaat Projeleri">Lüks Emlak & İnşaat Projeleri — VANGUARD GAYRİMENKUL</option><option value="restaurant-bistro.html" data-tag="Restoran, Kafe & QR Menü">Restoran, Kafe & QR Menü — AURELIA RESTORAN</option><option value="law-firm.html" data-tag="Hukuk Bürosu & Avukatlık">Hukuk Bürosu & Avukatlık — KAYA & DEMİR HUKUK</option><option value="boutique-hotel.html" data-tag="Otel, Villa & Turizm Tesisi">Otel, Villa & Turizm Tesisi — AZUREA BUTİK OTEL</option><option value="fitness-wellness.html" data-tag="Spor Salonu & Pilates Stüdyosu">Spor Salonu & Pilates Stüdyosu — KINETIX FITNESS LAB</option><option value="automotive-luxury.html" data-tag="Oto Galeri, PPF & Seramik Kaplama">Oto Galeri, PPF & Seramik Kaplama — APEX OTO GALERİ & DETAIL</option><option value="industrial-factory.html" data-tag="Fabrika, Otomasyon & Makine İmalatı">Fabrika, Otomasyon & Makine İmalatı — TITANTECH ENDÜSTRİ</option><option value="beauty-skincare.html" data-tag="Güzellik Merkezi & Cilt Bakımı">Güzellik Merkezi & Cilt Bakımı — LUMIÈRE GÜZELLİK</option></select>
+<textarea id="out" rows="6" style="width:100%;padding:10px;background:#050811;color:#fff;border:1px solid #334155;border-radius:8px;"></textarea>
+</div><script>function gen(){const biz=document.getElementById('biz').value||"İşletmeniz";const s=document.getElementById('ind');const link="https://muhendislik.gkmelektrik.com/web-tasarim/demos/"+s.value;const tag=s.options[s.selectedIndex].dataset.tag;document.getElementById('out').value=`Merhaba ${biz} ekibi,\n\nSizin sektörünüze (${tag}) özel çalışan canlı bir önizleme hazırladım:\n\n👉 Canlı Demo: ${link}`;}gen();</script></body></html>
