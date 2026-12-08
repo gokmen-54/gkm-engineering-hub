@@ -633,9 +633,9 @@ def build_homepage(articles):
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>GKM Elektrik & Mühendislik | Makine Otomasyonu, PLC/SCADA, PCB Tasarımı ve Pano İmalatı</title>
-    <meta name="description" content="Gökmen Elektrik: Özel makine otomasyonu, Siemens/Beckhoff PLC ve SCADA yazılımı, 4 katmanlı PCB tasarımı, IEC 61439 tip testli pano imalatı ve şalt çözümleri.">
-    <meta name="keywords" content="gökmen elektrik, makine otomasyonu, plc programlama, scada yazılımı, pcb tasarımı, gömülü sistemler, elektrik panosu imalatı, kompanzasyon, sakarya elektrik, kocaeli otomasyon">
+    <title>Sakarya &amp; Adapazarı Otomasyon | GKM Elektrik Mühendislik, PLC/SCADA, Soğuk Hava Otomasyonu</title>
+    <meta name="description" content="Sakarya ve Adapazarı merkezli GKM Elektrik: Endüstriyel otomasyon, soğuk hava otomasyonu, Siemens/Beckhoff PLC ve SCADA yazılımı, PCB tasarımı ve IEC 61439 pano imalatı.">
+    <meta name="keywords" content="sakarya otomasyon, adapazarı otomasyon, soğuk hava otomasyonu, sakarya elektrik pano imalatı, gökmen elektrik, makine otomasyonu, plc programlama, scada yazılımı, arifiye hendek akyazı otomasyon">
     <link rel="canonical" href="{SITE_URL}/">
 
     <!-- OpenGraph / Social Metadata -->
@@ -657,10 +657,12 @@ def build_homepage(articles):
       "url": "{SITE_URL}",
       "address": {{
         "@type": "PostalAddress",
-        "addressLocality": "Sakarya",
-        "addressRegion": "Marmara",
+        "addressLocality": "Adapazarı, Sakarya",
+        "addressRegion": "Sakarya",
+        "postalCode": "54100",
         "addressCountry": "TR"
       }},
+      "areaServed": ["Sakarya", "Adapazarı", "Arifiye", "Hendek", "Akyazı", "Geyve", "Erenler", "Serdivan", "Kocaeli", "Düzce"],
       "geo": {{
         "@type": "GeoCoordinates",
         "latitude": 40.7731,
@@ -1409,6 +1411,25 @@ def build_article_page(article, all_discussions):
 
     cat_info = CATEGORIES.get(article["category"], {})
     cat_img = cat_info.get("img", "assets/gkm_0_g_kmen_elektrik__amp__otomasyo.webp")
+    is_cold_storage = ("soguk" in article["slug"] or "ots" in article["slug"])
+    article_og_img = "assets/sakarya-adapazari-soguk-hava-deposu-otomasyonu.webp" if is_cold_storage else cat_img
+    if is_cold_storage:
+        field_gallery_html = f"""
+            <div class="mb-8 grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <figure class="rounded-2xl overflow-hidden border border-slate-200 shadow-sm bg-slate-50">
+                    <img src="{SITE_URL}/assets/sakarya-adapazari-soguk-hava-deposu-otomasyonu.webp" alt="Sakarya Adapazarı Soğuk Hava Otomasyonu PLC ve SCADA Panosu" class="w-full h-56 object-cover" loading="eager">
+                    <figcaption class="p-3 text-xs font-semibold text-slate-600">Sakarya &amp; Adapazarı Endüstriyel Soğuk Hava Deposu PLC Otomasyonu</figcaption>
+                </figure>
+                <figure class="rounded-2xl overflow-hidden border border-slate-200 shadow-sm bg-slate-50">
+                    <img src="{SITE_URL}/assets/sakarya-soguk-oda-plc-scada-otomasyon-panosu.webp" alt="Sakarya Soğuk Oda OTS Uzaktan Sıcaklık Takip ve SCADA Sistemi" class="w-full h-56 object-cover" loading="eager">
+                    <figcaption class="p-3 text-xs font-semibold text-slate-600">Özşekerci Gıda 8 Odalı Soğuk Hava SCADA &amp; Uzaktan Alarm Sistemi</figcaption>
+                </figure>
+            </div>"""
+    else:
+        field_gallery_html = f"""
+            <div class="mb-8 rounded-2xl overflow-hidden border border-slate-200 shadow-sm">
+                <img src="{SITE_URL}/{cat_img}" alt="Sakarya Adapazarı {article['title']} - GKM Elektrik Otomasyon" class="w-full h-64 object-cover" loading="eager">
+            </div>"""
 
     # Discussions for this article
     article_discussions = all_discussions.get(article["slug"], [])
@@ -1492,7 +1513,7 @@ def build_article_page(article, all_discussions):
     <meta property="og:title" content="{article['title']}">
     <meta property="og:description" content="{article['summary']}">
     <meta property="og:url" content="{SITE_URL}/rehber/{article['slug']}/">
-    <meta property="og:image" content="{SITE_URL}/{cat_img}">
+    <meta property="og:image" content="{SITE_URL}/{article_og_img}">
     <meta property="og:type" content="article">
 
     <script src="https://cdn.tailwindcss.com"></script>
@@ -1592,6 +1613,9 @@ def build_article_page(article, all_discussions):
     <main class="max-w-4xl mx-auto px-4 sm:px-6 py-12 flex-1 w-full">
         <div class="bg-white rounded-3xl p-6 sm:p-12 border border-slate-200 shadow-sm">
             
+            <!-- Real Field Photography -->
+            {field_gallery_html}
+
             <!-- Technical SVG Schematic -->
             <div class="mb-10 rounded-2xl overflow-hidden border border-slate-200 shadow-sm">
                 {svg_diagram}

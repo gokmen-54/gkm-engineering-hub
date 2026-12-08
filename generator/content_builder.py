@@ -214,11 +214,11 @@ Tekstil, dokuma ve ambalaj hatlarında kumaş sarım, metraj ölçümü ve tart�
 
     elif "soguk-hava" in slug or "ots" in slug:
         return f"""
-## Giriş: Soğuk Hava Depolarında 7/24 Kesintisiz Takip ve HACCP Standartları
+## Sakarya ve Adapazarı Soğuk Hava Otomasyonu: 7/24 Kesintisiz Takip ve HACCP Standartları
 
 Gıda saklama, donuk muhafaza ve yaş meyve/sebze depolarında kompresör arızası veya kapının açık kalması nedeniyle sıcaklığın yükselmesi saatler içinde yüz binlerce liralık ürün bozulmasına neden olur.
 
-**Gökmen Elektrik & Mühendislik** tarafından geliştirilen **OTS (Otomatik Takip Sistemi)**, **Özşekerci Gıda** başta olmak üzere çok sayıda endüstriyel soğuk hava tesisinde 8+ bağımsız odanın sıcaklık, nem ve gaz değerlerini merkezi SCADA ve cep telefonu üzerinden izlemektedir.
+**GKM Elektrik & Mühendislik (Sakarya / Adapazarı)** tarafından geliştirilen **OTS Soğuk Hava Otomasyonu**, **Özşekerci Gıda** başta olmak üzere Sakarya, Adapazarı, Geyve, Hendek, Arifiye ve Marmara bölgesindeki endüstriyel soğuk hava tesislerinde 8+ bağımsız odanın sıcaklık, nem ve gaz değerlerini merkezi PLC & SCADA ile yönetmektedir.
 
 ---
 
