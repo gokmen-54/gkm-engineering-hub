@@ -727,11 +727,11 @@ def build_homepage(articles):
                     </div>
 
                     <h1 class="text-3xl sm:text-5xl font-black text-white tracking-tight leading-tight mb-4">
-                        Özel Makine Otomasyonu, <span class="text-sky-400">Gömülü PCB Tasarımı</span> ve Tip Testli Pano İmalatı
+                        Sakarya &amp; Adapazarı <span class="text-sky-400">Endüstriyel Otomasyon</span>, PLC/SCADA ve Elektrik Pano Mühendisliği
                     </h1>
 
                     <p class="text-slate-300 text-sm sm:text-base leading-relaxed mb-8 max-w-2xl font-medium">
-                        Endüstriyel tesisleriniz ve makine imalat projeleriniz için komple mühendislik: PLC/SCADA yazılımı, yüksek hassasiyetli servo kontrolü, 4 katmanlı EMC uyumlu PCB üretimi ve IEC 61439 tip testli pano çözümleri tek çatı altında.
+                        Sakarya 1. OSB, Adapazarı, Arifiye, Hendek ve Marmara Bölgesi tesisleri için anahtar teslim <strong>makine otomasyonu</strong>, <strong>PLC &amp; SCADA yazılımı</strong>, soğuk hava otomasyonu, 4 katmanlı gömülü PCB ve IEC 61439 elektrik pano imalatı tek çatı altında.
                     </p>
 
                     <!-- Hero Action Buttons -->
@@ -1676,6 +1676,20 @@ def build_article_page(article, all_discussions):
                             📞 {PHONE_DISPLAY}
                         </a>
                     </div>
+                </div>
+            </div>
+
+            <!-- Topic Cluster Internal SEO Hub Links -->
+            <div class="mt-10 p-6 rounded-2xl bg-slate-50 border border-slate-200">
+                <div class="text-[11px] font-black uppercase tracking-widest text-sky-700 mb-3">GKM Elektrik &amp; Otomasyon — Sakarya &amp; Marmara Çözüm Merkezleri</div>
+                <div class="flex flex-wrap gap-2.5 text-xs font-bold">
+                    <a href="{SITE_URL}/" class="px-3.5 py-2 rounded-xl bg-white border border-slate-200 text-slate-800 hover:border-sky-500 hover:text-sky-700 transition">Sakarya Otomasyon &amp; Elektrik Mühendislik</a>
+                    <a href="{SITE_URL}/makine-otomasyonu/" class="px-3.5 py-2 rounded-xl bg-white border border-slate-200 text-slate-800 hover:border-sky-500 hover:text-sky-700 transition">Sakarya Makine Otomasyonu</a>
+                    <a href="{SITE_URL}/plc-scada-yazilim/" class="px-3.5 py-2 rounded-xl bg-white border border-slate-200 text-slate-800 hover:border-sky-500 hover:text-sky-700 transition">Sakarya PLC &amp; SCADA Programlama</a>
+                    <a href="{SITE_URL}/elektrik-panosu-salt/" class="px-3.5 py-2 rounded-xl bg-white border border-slate-200 text-slate-800 hover:border-sky-500 hover:text-sky-700 transition">Sakarya Elektrik Pano İmalatı</a>
+                    <a href="{SITE_URL}/rehber/soguk-hava-deposu-merkezi-plc-ve-scada-sicaklik-takip-otomasyonu/" class="px-3.5 py-2 rounded-xl bg-white border border-slate-200 text-slate-800 hover:border-sky-500 hover:text-sky-700 transition">Sakarya Soğuk Hava Otomasyonu</a>
+                    <a href="{SITE_URL}/rehber/plc-otomasyon-sakarya-adapazari-endustriyel-scada/" class="px-3.5 py-2 rounded-xl bg-white border border-slate-200 text-slate-800 hover:border-sky-500 hover:text-sky-700 transition">PLC Otomasyon Sakarya OSB</a>
+                    <a href="{SITE_URL}/hesaplama/" class="px-3.5 py-2 rounded-xl bg-white border border-slate-200 text-slate-800 hover:border-sky-500 hover:text-sky-700 transition">Kablo Kesiti &amp; Kompanzasyon Hesaplama</a>
                 </div>
             </div>
 
