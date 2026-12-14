@@ -208,6 +208,32 @@
     "date": "2026-11-15"
   },
   {
+    "slug": "plc-otomasyon-sakarya-adapazari-endustriyel-scada",
+    "category": "plc-scada-yazilim",
+    "category_title": "PLC & SCADA Yazılım",
+    "title": "PLC Otomasyon Sakarya | Adapazarı, Arifiye & Hendek Endüstriyel PLC & SCADA Sistemleri",
+    "summary": "Sakarya ve Adapazarı OSB fabrikaları için Siemens, Delta ve Schneider PLC programlama, HMI operatör paneli tasarımı, IEC 61439 pano imalatı ve 7/24 arıza servisi.",
+    "target_audience": "Fabrika Müdürleri, Bakım Şefleri & Makine İmalatçıları",
+    "reading_time": "8 dk okuma",
+    "diagram_type": "plc_architecture",
+    "cta_headline": "Sakarya & Adapazarı İçin Hızlı PLC & SCADA Mühendislik Desteği",
+    "cta_text": "Arıza tespiti, sıfırdan PLC/HMI yazılımı veya eski makine otomasyon revizyonu için doğrudan mühendislik ekibimize ulaşın.",
+    "date": "2026-12-15"
+  },
+  {
+    "slug": "makine-otomasyonu-sakarya-boy-kesim-kumas-sarim",
+    "category": "makine-otomasyonu",
+    "category_title": "Makine Otomasyonu",
+    "title": "Makine Otomasyonu Sakarya & Adapazarı | Boy Kesim, Enkoder & Barkod PLC Entegrasyonu",
+    "summary": "Sakarya'daki makine imalatçıları ve tekstil/ambalaj tesisleri için otomatik boy kesim HMI, yüksek hızlı enkoder kalibrasyonu, kumaş sarım ve terazi-barkod PLC çözümleri.",
+    "target_audience": "Makine İmalatçıları & Tekstil/Ambalaj Üretim Tesisleri",
+    "reading_time": "7 dk okuma",
+    "diagram_type": "plc_architecture",
+    "cta_headline": "Özel Makineniz İçin Anahtar Teslim PLC & HMI Otomasyonu",
+    "cta_text": "Boy kesim, sarım metraj, servo senkronizasyon ve terazi-barkod PLC projeleriniz için yerinde keşif ve yazılım desteği alın.",
+    "date": "2026-12-15"
+  },
+  {
     "slug": "stm32-ve-can-bus-tabanli-endustriyel-kontrol-karti-tasarimi",
     "category": "pcb-elektronik-tasarim",
     "category_title": "PCB & Elektronik Tasarım",

@@ -1414,8 +1414,10 @@ def build_article_page(article, all_discussions):
     cat_info = CATEGORIES.get(article["category"], {})
     cat_img = cat_info.get("img", "assets/gkm_0_g_kmen_elektrik__amp__otomasyo.webp")
     is_cold_storage = ("soguk" in article["slug"] or "ots" in article["slug"])
-    article_og_img = "assets/sakarya-adapazari-soguk-hava-deposu-otomasyonu.webp" if is_cold_storage else cat_img
+    is_plc_sakarya = ("plc-otomasyon-sakarya" in article["slug"])
+    is_machine_sakarya = ("makine-otomasyonu-sakarya" in article["slug"])
     if is_cold_storage:
+        article_og_img = "assets/sakarya-adapazari-soguk-hava-deposu-otomasyonu.webp"
         field_gallery_html = f"""
             <div class="mb-8 grid grid-cols-1 sm:grid-cols-2 gap-4">
                 <figure class="rounded-2xl overflow-hidden border border-slate-200 shadow-sm bg-slate-50">
@@ -1427,7 +1429,34 @@ def build_article_page(article, all_discussions):
                     <figcaption class="p-3 text-xs font-semibold text-slate-600">Özşekerci Gıda 8 Odalı Soğuk Hava SCADA &amp; Uzaktan Alarm Sistemi</figcaption>
                 </figure>
             </div>"""
+    elif is_plc_sakarya:
+        article_og_img = "assets/sakarya-plc-otomasyon-boy-kesim-hmi.webp"
+        field_gallery_html = f"""
+            <div class="mb-8 grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <figure class="rounded-2xl overflow-hidden border border-slate-200 shadow-sm bg-slate-50">
+                    <img src="{SITE_URL}/assets/sakarya-plc-otomasyon-boy-kesim-hmi.webp" alt="Sakarya PLC Otomasyon Otomatik Boy Kesim HMI Ekranı" class="w-full h-56 object-cover" loading="eager">
+                    <figcaption class="p-3 text-xs font-semibold text-slate-600">Sakarya PLC Otomasyon — Otomatik Boy Kesim &amp; Operatör HMI Paneli</figcaption>
+                </figure>
+                <figure class="rounded-2xl overflow-hidden border border-slate-200 shadow-sm bg-slate-50">
+                    <img src="{SITE_URL}/assets/adapazari-plc-enkoder-kalibrasyon-hmi.webp" alt="Adapazarı PLC Enkoder Kalibrasyon ve Kesim Motoru HMI" class="w-full h-56 object-cover" loading="eager">
+                    <figcaption class="p-3 text-xs font-semibold text-slate-600">Adapazarı PLC Yüksek Hızlı Enkoder Kalibrasyon &amp; Senkronizasyon Ekranı</figcaption>
+                </figure>
+            </div>"""
+    elif is_machine_sakarya:
+        article_og_img = "assets/sakarya-makine-otomasyonu-kumas-sarim.webp"
+        field_gallery_html = f"""
+            <div class="mb-8 grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <figure class="rounded-2xl overflow-hidden border border-slate-200 shadow-sm bg-slate-50">
+                    <img src="{SITE_URL}/assets/sakarya-makine-otomasyonu-kumas-sarim.webp" alt="Sakarya Makine Otomasyonu Kumaş Sarım ve Metraj Makinesi" class="w-full h-56 object-cover" loading="eager">
+                    <figcaption class="p-3 text-xs font-semibold text-slate-600">Sakarya Makine Otomasyonu — Kumaş Sarım &amp; Metraj Kontrol Hattı</figcaption>
+                </figure>
+                <figure class="rounded-2xl overflow-hidden border border-slate-200 shadow-sm bg-slate-50">
+                    <img src="{SITE_URL}/assets/sakarya-plc-terazi-barkod-entegrasyon.webp" alt="Sakarya PLC Terazi ve Barkod Yazıcı Entegrasyonu" class="w-full h-56 object-cover" loading="eager">
+                    <figcaption class="p-3 text-xs font-semibold text-slate-600">Endüstriyel Terazi &amp; Termal Barkod Yazıcı Doğrudan PLC Entegrasyonu</figcaption>
+                </figure>
+            </div>"""
     else:
+        article_og_img = cat_img
         field_gallery_html = f"""
             <div class="mb-8 rounded-2xl overflow-hidden border border-slate-200 shadow-sm">
                 <img src="{SITE_URL}/{cat_img}" alt="Sakarya Adapazarı {article['title']} - GKM Elektrik Otomasyon" class="w-full h-64 object-cover" loading="eager">

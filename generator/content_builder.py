@@ -212,6 +212,37 @@ Tekstil, dokuma ve ambalaj hatlarında kumaş sarım, metraj ölçümü ve tart�
 - **ERP Uyumluluğu:** Basılan EAN-13 barkodlar fabrika ambar sistemine anında entegre oldu.
 """
 
+    elif "plc-otomasyon-sakarya" in slug:
+        return f"""
+## Sakarya & Adapazarı Endüstriyel PLC, HMI ve SCADA Otomasyon Çözümleri
+
+Sakarya 1. OSB, 2. OSB, Arifiye, Hendek, Ferizli, Akyazı ve Geyve bölgesindeki üretim tesisleri için plansız makine duruşları doğrudan üretim kaybı anlamına gelir. **GKM Elektrik & Mühendislik**, **Siemens (TIA Portal S7-1200/S7-1500)**, **Delta**, **Schneider** ve **Beckhoff** altyapılarında anahtar teslim **PLC programlama, HMI operatör paneli tasarımı, SCADA ve pano imalatı** sunar.
+
+---
+
+## Sahada Kanıtlanmış PLC & SCADA Uygulamalarımız
+
+1. **Otomatik Boy Kesim & Yüksek Hızlı Enkoder Kalibrasyonu:** Donanımsal yüksek hızlı sayıcılar (HSC) ve HMI üzerinden tek tuşla `mm/puls` kalibrasyonu ile milimetrik hassasiyette sıfır fireli kesim.
+2. **Terazi & Termal Barkod Yazıcı PLC Entegrasyonu:** RS-232 / Modbus TCP üzerinden endüstriyel tartım verisinin doğrudan PLC tarafından okunup ZPL/EPL barkod etiket yazıcıya anlık basılması.
+3. **VFD Sürücü & Servo Senkronizasyon:** Eski röleli veya arızalı makinelerin modern AC sürücü (inverter), servo ve dokunmatik operatör paneline dönüştürülmesi.
+4. **7/24 Yerinde Arıza Tespit ve Program Yedekleme:** Şifreli veya yedeksiz kalmış PLC/HMI sistemlerinin arıza analizi ve modernizasyonu.
+"""
+
+    elif "makine-otomasyonu-sakarya" in slug:
+        return f"""
+## Sakarya & Adapazarı Makine Otomasyonu: Boy Kesim, Kumaş Sarım ve Barkod Sistemleri
+
+Özel imalat makinelerinde sadece motorların dönmesi yetmez; operatörün hatasız kullanabildiği sade bir **HMI arayüzü**, yüksek tekrarlanabilirlikte **enkoder/servo senkronizasyonu** ve üretim verisini anlık kaydeden **barkod-terazi entegrasyonu** gerekir.
+
+---
+
+## Gerçek Saha Projelerinden Örnekler
+
+- **İkizler Tekstil Kumaş Kontrol, Sarım & Metraj Makinesi:** Gergi kontrolü, metraj sayımı ve top sonu otomatik duruş/barkod etiketleme altyapısı.
+- **Otomatik Boy Kesim & Bıçak Motor Kontrolü:** Kesim bıçağı motor senkronizasyonu, rampa optimizasyonu ve operatör ekranından reçete yönetimi.
+- **Marmara & Sakarya Bölgesi Yerinde Keşif:** Adapazarı, Arifiye, Hendek, Geyve, Pamukova, Kocaeli ve Düzce sanayi bölgelerinde aynı gün saha desteği.
+"""
+
     elif "soguk-hava" in slug or "ots" in slug:
         return f"""
 ## Sakarya ve Adapazarı Soğuk Hava Otomasyonu: 7/24 Kesintisiz Takip ve HACCP Standartları
