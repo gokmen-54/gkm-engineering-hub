@@ -44,28 +44,28 @@ CATEGORIES = {
         "desc": "Özel makine otomasyon yazılımları, servo/step motor senkronizasyonu, hat revizyonu ve elektronik kamlama çözümleri.",
         "icon": "⚙️",
         "color": "sky",
-        "img": "assets/sakarya-makine-otomasyonu-kumas-sarim.webp"
+        "img": "assets/gkm_7_robotik_hat.webp"
     },
     "plc-scada-yazilim": {
         "title": "PLC & SCADA Yazılım",
         "desc": "Siemens, Schneider ve Beckhoff PLC programlama, SCADA mimarisi, Endüstriyel IoT ve Modbus/MQTT veri toplama.",
         "icon": "💻",
         "color": "blue",
-        "img": "assets/sakarya-plc-otomasyon-boy-kesim-hmi.webp"
+        "img": "assets/gkm_1_fabrika_otomasyon.webp"
     },
     "pcb-elektronik-tasarim": {
         "title": "PCB & Elektronik Tasarım",
         "desc": "Çok katmanlı endüstriyel elektronik kart tasarımı, Altium/KiCad şematiği, STM32/ESP32 gömülü yazılım ve prototipleme.",
         "icon": "⚡",
         "color": "emerald",
-        "img": "assets/adapazari-plc-enkoder-kalibrasyon-hmi.webp"
+        "img": "assets/gkm_3_otomasyon.webp"
     },
     "elektrik-panosu-salt": {
         "title": "Elektrik Panosu & Şalt",
         "desc": "Tip testli Ana Dağıtım (ADP), MCC motor kontrol panoları, harmonik filtreli kompanzasyon ve toptan şalt tedariği.",
         "icon": "🛡️",
         "color": "amber",
-        "img": "assets/sakarya-soguk-oda-plc-scada-otomasyon-panosu.webp"
+        "img": "assets/gkm_6_fabrika_da__t_m_panosu.webp"
     }
 }
 
@@ -766,18 +766,18 @@ def build_homepage(articles):
                     </div>
                 </div>
 
-                <!-- Right Column: Real Field Photo -->
+                <!-- Right Column: Workshop Image -->
                 <div class="lg:col-span-5">
                     <div class="relative rounded-3xl overflow-hidden border-2 border-sky-400/30 shadow-2xl bg-slate-900 group">
-                        <img src="{SITE_URL}/assets/sakarya-adapazari-soguk-hava-deposu-otomasyonu.webp" alt="Sakarya Adapazarı Soğuk Hava Deposu PLC ve SCADA Otomasyon Panosu - GKM Elektrik" class="w-full h-[400px] object-cover group-hover:scale-105 transition duration-700" loading="eager">
+                        <img src="{SITE_URL}/assets/gkm_0_g_kmen_elektrik__amp__otomasyo.webp" alt="Gökmen Elektrik & Otomasyon - Pano İmalatı ve Atölye" class="w-full h-[400px] object-cover group-hover:scale-105 transition duration-700" loading="eager">
                         <div class="absolute inset-0 bg-gradient-to-t from-[#001c30] via-transparent to-transparent"></div>
-                        <div class="absolute bottom-4 left-4 right-4 bg-white/95 backdrop-blur-md rounded-2xl p-4 border border-slate-200 text-slate-900">
+                        <div class="absolute bottom-4 left-4 right-4 bg-white/90 backdrop-blur-md rounded-2xl p-4 border border-slate-200 text-slate-900">
                             <div class="flex items-center gap-2 text-xs font-black text-sky-700 uppercase mb-1">
                                 <span class="w-2 h-2 rounded-full bg-emerald-500 animate-ping"></span>
-                                <span>SAKARYA &amp; ADAPAZARI GERÇEK SAHA PROJELERİ</span>
+                                <span>GÖKMEN ELEKTRİK SAHA EKİBİ &amp; İMALAT</span>
                             </div>
                             <p class="text-xs font-bold text-slate-700 leading-snug">
-                                Soğuk hava depoları, boy kesim &amp; enkoder HMI panoları, kumaş sarım ve terazi-barkod PLC projelerimiz bizzat sahada devreye alınmıştır.
+                                Kendi atölyemizde tip testli pano montajı, kablaj ve test süreçleri uzman mühendis kadromuzla yürütülmektedir.
                             </p>
                         </div>
                     </div>
@@ -873,7 +873,7 @@ def build_homepage(articles):
             <a href="{SITE_URL}/makine-otomasyonu/" class="bg-white p-6 rounded-2xl border border-slate-200 hover:border-sky-500 hover:shadow-xl transition flex flex-col justify-between group">
                 <div>
                     <div class="h-36 rounded-xl overflow-hidden mb-4 bg-slate-900">
-                        <img src="{SITE_URL}/assets/sakarya-makine-otomasyonu-kumas-sarim.webp" alt="Sakarya Makine Otomasyonu" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                        <img src="{SITE_URL}/assets/gkm_7_robotik_hat.webp" alt="Makine Otomasyonu" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
                     </div>
                     <h3 class="text-lg font-black text-slate-900 mb-2 group-hover:text-sky-600 transition">Makine Otomasyonu</h3>
                     <p class="text-slate-600 text-xs leading-relaxed mb-4 font-medium">
@@ -886,7 +886,7 @@ def build_homepage(articles):
             <a href="{SITE_URL}/plc-scada-yazilim/" class="bg-white p-6 rounded-2xl border border-slate-200 hover:border-sky-500 hover:shadow-xl transition flex flex-col justify-between group">
                 <div>
                     <div class="h-36 rounded-xl overflow-hidden mb-4 bg-slate-900">
-                        <img src="{SITE_URL}/assets/sakarya-plc-otomasyon-boy-kesim-hmi.webp" alt="Sakarya PLC & SCADA Yazılım" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                        <img src="{SITE_URL}/assets/gkm_1_fabrika_otomasyon.webp" alt="PLC & SCADA" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
                     </div>
                     <h3 class="text-lg font-black text-slate-900 mb-2 group-hover:text-sky-600 transition">PLC & SCADA Yazılım</h3>
                     <p class="text-slate-600 text-xs leading-relaxed mb-4 font-medium">
@@ -899,7 +899,7 @@ def build_homepage(articles):
             <a href="{SITE_URL}/pcb-elektronik-tasarim/" class="bg-white p-6 rounded-2xl border border-slate-200 hover:border-sky-500 hover:shadow-xl transition flex flex-col justify-between group">
                 <div>
                     <div class="h-36 rounded-xl overflow-hidden mb-4 bg-slate-900">
-                        <img src="{SITE_URL}/assets/adapazari-plc-enkoder-kalibrasyon-hmi.webp" alt="Özel PCB & Endüstriyel Kontrol" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                        <img src="{SITE_URL}/assets/gkm_3_otomasyon.webp" alt="Özel PCB" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
                     </div>
                     <h3 class="text-lg font-black text-slate-900 mb-2 group-hover:text-sky-600 transition">Özel PCB & Gömülü</h3>
                     <p class="text-slate-600 text-xs leading-relaxed mb-4 font-medium">
@@ -912,7 +912,7 @@ def build_homepage(articles):
             <a href="{SITE_URL}/elektrik-panosu-salt/" class="bg-white p-6 rounded-2xl border border-slate-200 hover:border-sky-500 hover:shadow-xl transition flex flex-col justify-between group">
                 <div>
                     <div class="h-36 rounded-xl overflow-hidden mb-4 bg-slate-900">
-                        <img src="{SITE_URL}/assets/sakarya-soguk-oda-plc-scada-otomasyon-panosu.webp" alt="Sakarya Elektrik Pano İmalatı" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                        <img src="{SITE_URL}/assets/gkm_6_fabrika_da__t_m_panosu.webp" alt="Pano İmalatı" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
                     </div>
                     <h3 class="text-lg font-black text-slate-900 mb-2 group-hover:text-sky-600 transition">Pano İmalatı & Şalt</h3>
                     <p class="text-slate-600 text-xs leading-relaxed mb-4 font-medium">
@@ -1514,7 +1514,18 @@ def build_article_page(article, all_discussions):
         elif any(k in t_key for k in ("kablo", "tesisat", "emc", "pcb", "stm32", "can-bus")):
             topic_img = "assets/gkm_5_kablo_ve_tesisat.webp"
         else:
-            topic_img = cat_img
+            pool = [
+                "assets/gkm_1_fabrika_otomasyon.webp",
+                "assets/gkm_2__alt_malzemeleri.webp",
+                "assets/gkm_3_otomasyon.webp",
+                "assets/gkm_4_pano_donan_m_.webp",
+                "assets/gkm_5_kablo_ve_tesisat.webp",
+                "assets/gkm_6_fabrika_da__t_m_panosu.webp",
+                "assets/gkm_7_robotik_hat.webp",
+                "assets/gkm_12_kompanzasyon.webp",
+                "assets/gkm_13_plaza_busbar.webp",
+            ]
+            topic_img = pool[sum(ord(c) for c in article["slug"]) % len(pool)]
         article_og_img = topic_img
         field_gallery_html = f"""
             <div class="mb-8 rounded-2xl overflow-hidden border border-slate-200 shadow-sm">
