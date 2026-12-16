@@ -1494,10 +1494,31 @@ def build_article_page(article, all_discussions):
                 </figure>
             </div>"""
     else:
-        article_og_img = cat_img
+        t_key = (article["slug"] + " " + article["title"]).lower()
+        if any(k in t_key for k in ("kesim", "bicak", "bıçak", "paket")):
+            topic_img = "assets/gkm_kesim_bicak_motor_hmi.webp"
+        elif any(k in t_key for k in ("enkoder", "servo", "ethercat", "senkron", "rezonans")):
+            topic_img = "assets/adapazari-plc-enkoder-kalibrasyon-hmi.webp"
+        elif any(k in t_key for k in ("tekstil", "kumas", "kumaş", "sarim", "sarım")):
+            topic_img = "assets/ikizler_tekstil_kumas_kontrol_barkod.webp"
+        elif any(k in t_key for k in ("terazi", "barkod", "modbus", "rs-485", "rs485", "veri", "iot")):
+            topic_img = "assets/sakarya-plc-terazi-barkod-entegrasyon.webp"
+        elif any(k in t_key for k in ("kompanzasyon", "reaktif", "harmonik", "tristor", "tristör")):
+            topic_img = "assets/gkm_8_kompanzasyon.webp"
+        elif any(k in t_key for k in ("busbar", "plaza")):
+            topic_img = "assets/gkm_9_plaza_busbar.webp"
+        elif any(k in t_key for k in ("pano", "iec", "salt", "şalt", "dagitim", "dağıtım")):
+            topic_img = "assets/gkm_10_fabrika_da__t_m_panosu.webp"
+        elif any(k in t_key for k in ("robot", "emniyet", "iso-13849")):
+            topic_img = "assets/gkm_11_robotik_hat.webp"
+        elif any(k in t_key for k in ("kablo", "tesisat", "emc", "pcb", "stm32", "can-bus")):
+            topic_img = "assets/gkm_5_kablo_ve_tesisat.webp"
+        else:
+            topic_img = cat_img
+        article_og_img = topic_img
         field_gallery_html = f"""
             <div class="mb-8 rounded-2xl overflow-hidden border border-slate-200 shadow-sm">
-                <img src="{SITE_URL}/{cat_img}" alt="Sakarya Adapazarı {article['title']} - GKM Elektrik Otomasyon" class="w-full h-64 object-cover" loading="eager">
+                <img src="{SITE_URL}/{topic_img}" alt="Sakarya Adapazarı {article['title']} - GKM Elektrik Otomasyon" class="w-full h-64 object-cover" loading="eager">
             </div>"""
 
     # Discussions for this article
