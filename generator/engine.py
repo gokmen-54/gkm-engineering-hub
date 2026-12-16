@@ -715,7 +715,10 @@ def build_homepage(articles):
       }},
       "priceRange": "$$",
       "sameAs": [
-        "https://gkmelektrik.com"
+        "https://gkmelektrik.com",
+        "https://github.com/gokmen-54",
+        "https://dev.to/mustafa_gkmen_d2f5ffd402",
+        "https://medium.com/@mgokmen842"
       ]
     }}
     </script>
@@ -1278,6 +1281,37 @@ def build_category_page(cat_key, articles):
     <meta name="keywords" content="{cat_info['title']}, sakarya otomasyon, adapazarı otomasyon, gkm elektrik, sakarya plc scada, endüstriyel pano imalatı">
     <meta property="og:image" content="{SITE_URL}/{cat_info['img']}">
     <link rel="canonical" href="{SITE_URL}/{cat_key}/">
+    <script type="application/ld+json">
+    {{
+      "@context": "https://schema.org",
+      "@graph": [
+        {{
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {{"@type": "ListItem", "position": 1, "name": "Ana Sayfa", "item": "{SITE_URL}/"}},
+            {{"@type": "ListItem", "position": 2, "name": "{cat_info['title']}", "item": "{SITE_URL}/{cat_key}/"}}
+          ]
+        }},
+        {{
+          "@type": "CollectionPage",
+          "name": "{cat_info['title']} | GKM Elektrik & Mühendislik",
+          "description": "{cat_info['desc']}",
+          "url": "{SITE_URL}/{cat_key}/",
+          "publisher": {{
+            "@type": "Organization",
+            "name": "GKM Elektrik & Mühendislik",
+            "url": "{SITE_URL}",
+            "sameAs": [
+              "https://gkmelektrik.com",
+              "https://github.com/gokmen-54",
+              "https://dev.to/mustafa_gkmen_d2f5ffd402",
+              "https://medium.com/@mgokmen842"
+            ]
+          }}
+        }}
+      ]
+    }}
+    </script>
     <script src="https://cdn.tailwindcss.com"></script>
     <style>
         @import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800;900&display=swap');
@@ -1484,6 +1518,56 @@ def build_category_page(cat_key, articles):
 </body>
 </html>
     """
+
+
+CATEGORY_PILLAR_TARGETS = {
+    "elektrik-panosu-salt": [
+        ("/elektrik-panosu-salt/", "Elektrik Panosu İmalatı & Şalt Çözümleri (Ana Kategori)"),
+        ("/rehber/iec-61439-form-4b-cekmeceli-mcc-panosu-tasarim-standartlari/", "Çekmeceli MCC Pano (IEC 61439 Form 4b) Tasarım Standartları"),
+        ("/rehber/iec-61439-tip-testli-ana-dagitim-panosu-adp-kriterleri/", "Tip Testli Ana Dağıtım Panosu (ADP) Kriterleri"),
+        ("/rehber/harmonik-filtreli-kompanzasyon-panosu-hesabi-ve-imalati/", "Harmonik Filtreli Kompanzasyon Panosu Hesabı ve İmalatı"),
+        ("/rehber/kompanzasyon-panosu-fiyatlari-harmonik-filtreli-reaktif-guc/", "Kompanzasyon Panosu & Reaktif Güç Çözümleri"),
+    ],
+    "plc-scada-yazilim": [
+        ("/plc-scada-yazilim/", "PLC & SCADA Yazılım Otomasyonu (Ana Kategori)"),
+        ("/rehber/soguk-hava-deposu-merkezi-plc-ve-scada-sicaklik-takip-otomasyonu/", "Soğuk Hava Deposu Merkezi PLC & SCADA Otomasyonu"),
+        ("/rehber/siemens-s7-1200-ve-s7-1500-scl-programlama-standartlari/", "Siemens S7-1200 / S7-1500 SCL & SCADA Programlama"),
+        ("/rehber/scada-sistemleri-turkiye-geneli-endustriyel-iot-izleme/", "SCADA Sistemleri & Endüstriyel Enerji İzleme"),
+        ("/rehber/plc-otomasyon-sistemleri-siemens-delta-schneider-programlama/", "PLC Otomasyon Sistemleri (Siemens, Delta, Schneider)"),
+    ],
+    "makine-otomasyonu": [
+        ("/makine-otomasyonu/", "Makine Otomasyonu & Servo Sistemleri (Ana Kategori)"),
+        ("/rehber/makine-otomasyonu-ozel-makine-servo-hmi-yazilim-cozumleri/", "Özel Makine Otomasyonu, Servo & HMI Yazılım Çözümleri"),
+        ("/rehber/beckhoff-twincat-3-ile-ethercat-cok-eksenli-hareket-kontrolu/", "Beckhoff TwinCAT 3 & EtherCAT Çok Eksenli Hareket Kontrolü"),
+        ("/rehber/iso-13849-1-makine-emniyet-devresi-tasarimi-sil-pl-hesabi/", "ISO 13849-1 Makine Emniyet Devresi & PLr / SIL Hesabı"),
+        ("/rehber/endustriyel-otomasyon-fabrika-hat-modernizasyonu-anahtar-teslim/", "Endüstriyel Otomasyon & Fabrika Hat Modernizasyonu"),
+    ],
+    "pcb-elektronik-tasarim": [
+        ("/pcb-elektronik-tasarim/", "Endüstriyel PCB & Elektronik Tasarım (Ana Kategori)"),
+        ("/rehber/endustriyel-ortamlar-icin-4-katmanli-pcb-tasarim-kurallari/", "Endüstriyel Ortamlar İçin 4-Katmanlı EMC Korumalı PCB Tasarımı"),
+        ("/rehber/altium-designer-ile-yuksek-akim-ve-sicaklik-yonetimi-pcb/", "Altium Designer Yüksek Akım & Termal PCB Tasarımı"),
+        ("/hesaplama/", "Mühendislik Hesaplama Araçları (Kablo Kesiti, Gerilim Düşümü, Kompanzasyon)"),
+    ],
+}
+
+
+def get_contextual_pillar_links(cat_key, current_slug=""):
+    """Build contextual in-article links pointing up to the category hub and top GSC pillars."""
+    targets = CATEGORY_PILLAR_TARGETS.get(cat_key, [])
+    items = []
+    for path, label in targets:
+        if current_slug and current_slug in path:
+            continue
+        items.append(f'<li><a href="{SITE_URL}{path}" class="text-sky-700 hover:text-sky-900 underline decoration-sky-300 underline-offset-4 font-bold">{label}</a></li>')
+    items.append(f'<li><a href="{SITE_URL}/projeler/" class="text-sky-700 hover:text-sky-900 underline decoration-sky-300 underline-offset-4 font-bold">Gerçek Saha Projeleri &amp; Devreye Alma Referansları</a></li>')
+    items.append(f'<li><a href="{SITE_URL}/hesaplama/" class="text-sky-700 hover:text-sky-900 underline decoration-sky-300 underline-offset-4 font-bold">Online Elektrik &amp; Otomasyon Hesaplayıcıları</a></li>')
+    return f"""
+            <aside class="mt-10 p-6 rounded-2xl bg-sky-50/80 border border-sky-200">
+                <div class="text-xs font-black uppercase tracking-wider text-sky-800 mb-3">Bu Alandaki Temel Mühendislik Rehberleri &amp; Çözüm Sayfaları</div>
+                <ul class="space-y-2 text-sm">
+                    {''.join(items)}
+                </ul>
+            </aside>"""
 
 
 def build_article_page(article, all_discussions):
@@ -1745,6 +1829,7 @@ def build_article_page(article, all_discussions):
             <div class="prose max-w-none">
                 {article['html_body']}
             </div>
+            {get_contextual_pillar_links(article['category'], article['slug'])}
 
             <!-- Article Call To Action Box -->
             <div class="mt-14 p-8 rounded-2xl bg-gradient-to-r from-[#001c30] to-[#00111f] text-white border border-sky-900 shadow-xl">
