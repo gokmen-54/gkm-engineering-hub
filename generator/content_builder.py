@@ -212,6 +212,84 @@ Tekstil, dokuma ve ambalaj hatlarında kumaş sarım, metraj ölçümü ve tart�
 - **ERP Uyumluluğu:** Basılan EAN-13 barkodlar fabrika ambar sistemine anında entegre oldu.
 """
 
+    elif "plc-otomasyon-sistemleri" in slug:
+        return f"""
+## PLC Otomasyon Sistemleri: Endüstriyel Tesislerde Kesintisiz Kontrol
+
+Modern üretim hatlarında hız, tekrarlanabilirlik ve arıza teşhisi **PLC otomasyon** altyapısının kalitesine bağlıdır. **GKM Elektrik & Mühendislik**, Siemens (TIA Portal S7-1200/S7-1500), Delta, Schneider ve Beckhoff platformlarında modüler ve okunabilir PLC yazılımları geliştirir.
+
+### Başlıca PLC Uygulamalarımız
+- **Özel Makine Kontrolü:** Yüksek hızlı sayıcı (HSC), enkoder kalibrasyonu, servo senkronizasyon ve reçete yönetimi.
+- **Proses & Soğuk Hava Otomasyonu:** Kompresör kaskad kontrolü, akıllı defrost ve HACCP veri kaydı.
+- **Saha Haberleşmesi:** Modbus RTU/TCP, Profinet, EtherCAT ve barkod/terazi RS-232 entegrasyonları.
+"""
+
+    elif "makine-otomasyonu-ozel-makine" in slug:
+        return f"""
+## Makine Otomasyonu: OEM İmalatçılar ve Fabrikalar İçin Yüksek Hassasiyet
+
+Özel imalat makinelerinde mekanik tasarım kadar otomasyon yazılımı da makinenin değerini belirler. Sahada devreye aldığımız **otomatik boy kesim**, **kumaş sarım/metraj** ve **terazi-barkod PLC** hatlarıyla sıfır fireli üretim sağlıyoruz.
+
+### Makine Otomasyonunda Standartlarımız
+1. **Milimetrik Boy & Metraj Hassasiyeti:** Enkoder geri beslemeli kapalı çevrim kontrol.
+2. **Kullanıcı Dostu HMI Ekranlar:** Operatörün kolayca kalibrasyon ve reçete değiştirebildiği dokunmatik paneller.
+3. **CE / ISO 13849 Makine Emniyeti:** Acil stop, ışık bariyeri ve emniyet rölesi entegrasyonu.
+"""
+
+    elif "endustriyel-otomasyon-fabrika" in slug:
+        return f"""
+## Endüstriyel Otomasyon: Fabrika Verimliliği ve Anahtar Teslim Modernizasyon
+
+Rekabetçi üretim için eski röleli sistemlerin modern **PLC, SCADA ve VFD sürücü** altyapısına geçirilmesi duruş sürelerini %60'a kadar azaltır.
+
+### Neden Anahtar Teslim Otomasyon?
+- **Proje + Pano + Yazılım Tek Elden:** Elektrik projesi, pano imalatı ve saha devreye alma tek ekip tarafından yürütülür.
+- **Enerji & OEE İzleme:** Hat bazlı elektrik tüketimi ve makine duruş sebepleri anlık raporlanır.
+"""
+
+    elif "kompanzasyon-panosu-fiyatlari" in slug:
+        return f"""
+## Kompanzasyon Panosu: Endüktif & Kapasitif Reaktif Ceza Sıfırlama
+
+EPDK kurallarına göre 50 kVA üzeri tesislerde endüktif oran %20'yi, kapasitif oran %15'i geçerse **reaktif enerji bedelinin tamamı** faturaya ceza olarak yansır.
+
+### İhtiyaca Göre Kompanzasyon Panosu Çeşitleri
+- **Klasik Kontaktörlü Pano:** Sabit/yavaş değişen yükler için ekonomik çözüm.
+- **Tristörlü (Hızlı) Pano:** Punta kaynağı, vinç, pres gibi ani yük değişimlerinde milisaniyelik tepki.
+- **%7 / %14 Harmonik Filtreli Pano:** İnverter (VFD) yoğun tesislerde kondansatör ömrünü koruyan de-tuned reaktörlü sistem.
+"""
+
+    elif "elektrik-panosu-imalati-iec" in slug:
+        return f"""
+## Elektrik Panosu İmalatı: IEC 61439 Standartlarında Güvenli Altyapı
+
+Fabrika, ticari bina ve makine panolarında doğru şalt seçimi, bara akım yoğunluğu ve kablo etiketlemesi sistem güvenliğinin temelidir.
+
+### Üretimini Yaptığımız Pano Tipleri
+- **ADP (Ana Dağıtım) & Tali Dağıtım Panoları**
+- **MCC Motor Kontrol & VFD Sürücü Panoları**
+- **PLC / SCADA Kumanda & Kompanzasyon Panoları**
+"""
+
+    elif "otomasyon-firmalari-turkiye" in slug:
+        return f"""
+## Güvenilir Otomasyon Firması Nasıl Seçilir?
+
+Endüstriyel projelerde yalnızca malzeme satışı değil, **saha tecrübesi**, **dokümantasyon disiplini** ve **7/24 satış sonrası destek** belirleyicidir. **GKM Elektrik & Mühendislik**, soğuk hava tesislerinden tekstil ve ambalaj fabrikalarına kadar sahada bizzat çalışan aktif referanslarıyla hizmet verir.
+"""
+
+    elif "otomasyon-nedir-endustriyel" in slug:
+        return f"""
+## Otomasyon Sistemleri: Sahadan Yönetime Uçtan Uca Kontrol
+
+**Otomasyon**, endüstriyel makinelerin, soğutma gruplarının ve enerji dağıtım sistemlerinin sensörler, PLC kontrolcüler ve SCADA yazılımlarıyla insan hatasından arındırılarak en verimli şekilde çalıştırılmasıdır.
+
+### Temel Otomasyon Katmanları
+1. **Saha Katmanı:** PT100 sıcaklık sensörleri, enkoderler, yük hücreleri (terazi) ve motor sürücüleri.
+2. **Kontrol Katmanı:** Endüstriyel PLC ve emniyet röleleri.
+3. **İzleme Katmanı:** HMI operatör panelleri, SCADA ekranları ve uzaktan WhatsApp/SMS alarm sistemleri.
+"""
+
     elif "adapazari-otomasyon" in slug:
         return f"""
 ## Adapazarı & Sakarya Endüstriyel Otomasyon, PLC ve Pano Çözümleri
