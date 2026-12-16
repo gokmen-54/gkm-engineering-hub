@@ -44,28 +44,28 @@ CATEGORIES = {
         "desc": "Özel makine otomasyon yazılımları, servo/step motor senkronizasyonu, hat revizyonu ve elektronik kamlama çözümleri.",
         "icon": "⚙️",
         "color": "sky",
-        "img": "assets/gkm_7_robotik_hat.webp"
+        "img": "assets/gkm_servo_motor_motion.webp"
     },
     "plc-scada-yazilim": {
         "title": "PLC & SCADA Yazılım",
         "desc": "Siemens, Schneider ve Beckhoff PLC programlama, SCADA mimarisi, Endüstriyel IoT ve Modbus/MQTT veri toplama.",
         "icon": "💻",
         "color": "blue",
-        "img": "assets/gkm_1_fabrika_otomasyon.webp"
+        "img": "assets/gkm_scada_iot_istasyon.webp"
     },
     "pcb-elektronik-tasarim": {
         "title": "PCB & Elektronik Tasarım",
         "desc": "Çok katmanlı endüstriyel elektronik kart tasarımı, Altium/KiCad şematiği, STM32/ESP32 gömülü yazılım ve prototipleme.",
         "icon": "⚡",
         "color": "emerald",
-        "img": "assets/gkm_3_otomasyon.webp"
+        "img": "assets/gkm_pcb_stm32_emc.webp"
     },
     "elektrik-panosu-salt": {
         "title": "Elektrik Panosu & Şalt",
         "desc": "Tip testli Ana Dağıtım (ADP), MCC motor kontrol panoları, harmonik filtreli kompanzasyon ve toptan şalt tedariği.",
         "icon": "🛡️",
         "color": "amber",
-        "img": "assets/gkm_6_fabrika_da__t_m_panosu.webp"
+        "img": "assets/gkm_harmonik_kompanzasyon_panosu.webp"
     }
 }
 
@@ -79,34 +79,38 @@ def get_topic_image(article):
         return "assets/sakarya-plc-otomasyon-boy-kesim-hmi.webp"
     if "makine-otomasyonu-sakarya" in t_key:
         return "assets/sakarya-makine-otomasyonu-kumas-sarim.webp"
-    if any(k in t_key for k in ("kesim", "bicak", "bıçak", "paket", "dolum")):
+    if any(k in t_key for k in ("pcb", "emc", "stm32", "can-bus", "kart", "modul", "modül")):
+        return "assets/gkm_pcb_stm32_emc.webp"
+    if any(k in t_key for k in ("kompanzasyon", "reaktif", "harmonik", "tristor", "tristör")):
+        return "assets/gkm_harmonik_kompanzasyon_panosu.webp"
+    if any(k in t_key for k in ("lojistik", "konveyor", "konveyör", "siralama", "sıralama", "ambalaj", "paket", "dolum")):
+        return "assets/gkm_lojistik_konveyor_hatti.webp"
+    if any(k in t_key for k in ("servo", "motion", "ethercat", "senkron", "rezonans", "enkoder")):
+        return "assets/gkm_servo_motor_motion.webp"
+    if any(k in t_key for k in ("busbar", "plaza", "trafo")):
+        return "assets/gkm_fabrika_busbar_dagitim.webp"
+    if any(k in t_key for k in ("scada", "iot", "modbus", "rs-485", "rs485", "veri", "scl", "tia-portal")):
+        return "assets/gkm_scada_iot_istasyon.webp"
+    if any(k in t_key for k in ("kesim", "bicak", "bıçak")):
         return "assets/gkm_kesim_bicak_motor_hmi.webp"
-    if any(k in t_key for k in ("enkoder", "servo", "ethercat", "senkron", "rezonans")):
-        return "assets/adapazari-plc-enkoder-kalibrasyon-hmi.webp"
     if any(k in t_key for k in ("tekstil", "kumas", "kumaş", "sarim", "sarım")):
         return "assets/ikizler_tekstil_kumas_kontrol_barkod.webp"
-    if any(k in t_key for k in ("terazi", "barkod", "modbus", "rs-485", "rs485", "iot", "scada")):
+    if any(k in t_key for k in ("terazi", "barkod")):
         return "assets/sakarya-plc-terazi-barkod-entegrasyon.webp"
-    if any(k in t_key for k in ("kompanzasyon", "reaktif", "harmonik", "tristor", "tristör")):
-        return "assets/gkm_8_kompanzasyon.webp" if sum(ord(c) for c in article["slug"]) % 2 == 0 else "assets/gkm_12_kompanzasyon.webp"
-    if any(k in t_key for k in ("busbar", "plaza")):
-        return "assets/gkm_9_plaza_busbar.webp"
-    if any(k in t_key for k in ("emc", "pcb", "stm32", "can-bus", "kart")):
-        return "assets/gkm_3_otomasyon.webp"
-    if any(k in t_key for k in ("pano", "iec", "salt", "şalt", "dagitim", "dağıtım")):
-        return "assets/gkm_10_fabrika_da__t_m_panosu.webp" if sum(ord(c) for c in article["slug"]) % 2 == 0 else "assets/gkm_4_pano_donan_m_.webp"
+    if any(k in t_key for k in ("pano", "iec", "salt", "şalt", "dagitim", "dağıtım", "adp", "mcc")):
+        return "assets/gkm_10_fabrika_da__t_m_panosu.webp"
     if any(k in t_key for k in ("robot", "emniyet", "iso-13849")):
         return "assets/gkm_11_robotik_hat.webp"
     if any(k in t_key for k in ("kablo", "tesisat")):
         return "assets/gkm_5_kablo_ve_tesisat.webp"
     pool = [
-        "assets/gkm_1_fabrika_otomasyon.webp",
+        "assets/gkm_servo_motor_motion.webp",
+        "assets/gkm_scada_iot_istasyon.webp",
+        "assets/gkm_pcb_stm32_emc.webp",
+        "assets/gkm_harmonik_kompanzasyon_panosu.webp",
+        "assets/gkm_lojistik_konveyor_hatti.webp",
+        "assets/gkm_fabrika_busbar_dagitim.webp",
         "assets/gkm_2__alt_malzemeleri.webp",
-        "assets/gkm_4_pano_donan_m_.webp",
-        "assets/gkm_5_kablo_ve_tesisat.webp",
-        "assets/gkm_7_robotik_hat.webp",
-        "assets/gkm_12_kompanzasyon.webp",
-        "assets/gkm_13_plaza_busbar.webp",
     ]
     return pool[sum(ord(c) for c in article["slug"]) % len(pool)]
 
@@ -914,7 +918,7 @@ def build_homepage(articles):
             <a href="{SITE_URL}/makine-otomasyonu/" class="bg-white p-6 rounded-2xl border border-slate-200 hover:border-sky-500 hover:shadow-xl transition flex flex-col justify-between group">
                 <div>
                     <div class="h-36 rounded-xl overflow-hidden mb-4 bg-slate-900">
-                        <img src="{SITE_URL}/assets/gkm_7_robotik_hat.webp" alt="Makine Otomasyonu" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                        <img src="{SITE_URL}/assets/gkm_servo_motor_motion.webp" alt="Makine Otomasyonu" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
                     </div>
                     <h3 class="text-lg font-black text-slate-900 mb-2 group-hover:text-sky-600 transition">Makine Otomasyonu</h3>
                     <p class="text-slate-600 text-xs leading-relaxed mb-4 font-medium">
@@ -927,7 +931,7 @@ def build_homepage(articles):
             <a href="{SITE_URL}/plc-scada-yazilim/" class="bg-white p-6 rounded-2xl border border-slate-200 hover:border-sky-500 hover:shadow-xl transition flex flex-col justify-between group">
                 <div>
                     <div class="h-36 rounded-xl overflow-hidden mb-4 bg-slate-900">
-                        <img src="{SITE_URL}/assets/gkm_1_fabrika_otomasyon.webp" alt="PLC & SCADA" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                        <img src="{SITE_URL}/assets/gkm_scada_iot_istasyon.webp" alt="PLC & SCADA" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
                     </div>
                     <h3 class="text-lg font-black text-slate-900 mb-2 group-hover:text-sky-600 transition">PLC & SCADA Yazılım</h3>
                     <p class="text-slate-600 text-xs leading-relaxed mb-4 font-medium">
@@ -940,7 +944,7 @@ def build_homepage(articles):
             <a href="{SITE_URL}/pcb-elektronik-tasarim/" class="bg-white p-6 rounded-2xl border border-slate-200 hover:border-sky-500 hover:shadow-xl transition flex flex-col justify-between group">
                 <div>
                     <div class="h-36 rounded-xl overflow-hidden mb-4 bg-slate-900">
-                        <img src="{SITE_URL}/assets/gkm_3_otomasyon.webp" alt="Özel PCB" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                        <img src="{SITE_URL}/assets/gkm_pcb_stm32_emc.webp" alt="Özel PCB" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
                     </div>
                     <h3 class="text-lg font-black text-slate-900 mb-2 group-hover:text-sky-600 transition">Özel PCB & Gömülü</h3>
                     <p class="text-slate-600 text-xs leading-relaxed mb-4 font-medium">
@@ -953,7 +957,7 @@ def build_homepage(articles):
             <a href="{SITE_URL}/elektrik-panosu-salt/" class="bg-white p-6 rounded-2xl border border-slate-200 hover:border-sky-500 hover:shadow-xl transition flex flex-col justify-between group">
                 <div>
                     <div class="h-36 rounded-xl overflow-hidden mb-4 bg-slate-900">
-                        <img src="{SITE_URL}/assets/gkm_6_fabrika_da__t_m_panosu.webp" alt="Pano İmalatı" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                        <img src="{SITE_URL}/assets/gkm_harmonik_kompanzasyon_panosu.webp" alt="Pano İmalatı" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
                     </div>
                     <h3 class="text-lg font-black text-slate-900 mb-2 group-hover:text-sky-600 transition">Pano İmalatı & Şalt</h3>
                     <p class="text-slate-600 text-xs leading-relaxed mb-4 font-medium">
