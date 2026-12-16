@@ -69,6 +69,47 @@ CATEGORIES = {
     }
 }
 
+
+def get_topic_image(article):
+    """Return a distinct, topic-matched image path for an article card and page."""
+    t_key = (article["slug"] + " " + article["title"]).lower()
+    if any(k in t_key for k in ("soguk", "soğuk", "ots")):
+        return "assets/sakarya-adapazari-soguk-hava-deposu-otomasyonu.webp"
+    if "plc-otomasyon-sakarya" in t_key:
+        return "assets/sakarya-plc-otomasyon-boy-kesim-hmi.webp"
+    if "makine-otomasyonu-sakarya" in t_key:
+        return "assets/sakarya-makine-otomasyonu-kumas-sarim.webp"
+    if any(k in t_key for k in ("kesim", "bicak", "bıçak", "paket", "dolum")):
+        return "assets/gkm_kesim_bicak_motor_hmi.webp"
+    if any(k in t_key for k in ("enkoder", "servo", "ethercat", "senkron", "rezonans")):
+        return "assets/adapazari-plc-enkoder-kalibrasyon-hmi.webp"
+    if any(k in t_key for k in ("tekstil", "kumas", "kumaş", "sarim", "sarım")):
+        return "assets/ikizler_tekstil_kumas_kontrol_barkod.webp"
+    if any(k in t_key for k in ("terazi", "barkod", "modbus", "rs-485", "rs485", "iot", "scada")):
+        return "assets/sakarya-plc-terazi-barkod-entegrasyon.webp"
+    if any(k in t_key for k in ("kompanzasyon", "reaktif", "harmonik", "tristor", "tristör")):
+        return "assets/gkm_8_kompanzasyon.webp" if sum(ord(c) for c in article["slug"]) % 2 == 0 else "assets/gkm_12_kompanzasyon.webp"
+    if any(k in t_key for k in ("busbar", "plaza")):
+        return "assets/gkm_9_plaza_busbar.webp"
+    if any(k in t_key for k in ("emc", "pcb", "stm32", "can-bus", "kart")):
+        return "assets/gkm_3_otomasyon.webp"
+    if any(k in t_key for k in ("pano", "iec", "salt", "şalt", "dagitim", "dağıtım")):
+        return "assets/gkm_10_fabrika_da__t_m_panosu.webp" if sum(ord(c) for c in article["slug"]) % 2 == 0 else "assets/gkm_4_pano_donan_m_.webp"
+    if any(k in t_key for k in ("robot", "emniyet", "iso-13849")):
+        return "assets/gkm_11_robotik_hat.webp"
+    if any(k in t_key for k in ("kablo", "tesisat")):
+        return "assets/gkm_5_kablo_ve_tesisat.webp"
+    pool = [
+        "assets/gkm_1_fabrika_otomasyon.webp",
+        "assets/gkm_2__alt_malzemeleri.webp",
+        "assets/gkm_4_pano_donan_m_.webp",
+        "assets/gkm_5_kablo_ve_tesisat.webp",
+        "assets/gkm_7_robotik_hat.webp",
+        "assets/gkm_12_kompanzasyon.webp",
+        "assets/gkm_13_plaza_busbar.webp",
+    ]
+    return pool[sum(ord(c) for c in article["slug"]) % len(pool)]
+
 MARQUEE_PROJECTS = [
     {
         "id": "mq-ots",
@@ -590,7 +631,7 @@ def build_homepage(articles):
     cards_html = ""
     for a in articles:
         cat_info = CATEGORIES.get(a["category"], {})
-        cat_img = cat_info.get("img", "assets/gkm_0_g_kmen_elektrik__amp__otomasyo.webp")
+        cat_img = get_topic_image(a)
 
         cards_html += f"""
         <article class="bg-white rounded-2xl border border-slate-200 hover:border-sky-500 transition-all duration-300 hover:shadow-xl hover:-translate-y-1 flex flex-col justify-between overflow-hidden group">
@@ -1186,10 +1227,11 @@ def build_category_page(cat_key, articles):
 
     cards_html = ""
     for a in cat_articles:
+        card_img = get_topic_image(a)
         cards_html += f"""
         <article class="bg-white rounded-2xl border border-slate-200 hover:border-sky-500 transition-all duration-300 hover:shadow-xl hover:-translate-y-1 flex flex-col justify-between overflow-hidden group">
             <div class="h-44 bg-slate-900 relative overflow-hidden">
-                <img src="{SITE_URL}/{cat_info['img']}" alt="{a['title']}" class="w-full h-full object-cover opacity-90 group-hover:scale-105 group-hover:opacity-100 transition duration-500">
+                <img src="{SITE_URL}/{card_img}" alt="{a['title']}" class="w-full h-full object-cover opacity-90 group-hover:scale-105 group-hover:opacity-100 transition duration-500">
                 <div class="absolute inset-0 bg-gradient-to-t from-slate-950/80 via-transparent to-transparent"></div>
                 <span class="absolute bottom-3 left-3 bg-white text-slate-900 font-extrabold text-[10px] px-3 py-1 rounded-full uppercase shadow">
                     {cat_info['title']}
@@ -1494,38 +1536,7 @@ def build_article_page(article, all_discussions):
                 </figure>
             </div>"""
     else:
-        t_key = (article["slug"] + " " + article["title"]).lower()
-        if any(k in t_key for k in ("kesim", "bicak", "bıçak", "paket")):
-            topic_img = "assets/gkm_kesim_bicak_motor_hmi.webp"
-        elif any(k in t_key for k in ("enkoder", "servo", "ethercat", "senkron", "rezonans")):
-            topic_img = "assets/adapazari-plc-enkoder-kalibrasyon-hmi.webp"
-        elif any(k in t_key for k in ("tekstil", "kumas", "kumaş", "sarim", "sarım")):
-            topic_img = "assets/ikizler_tekstil_kumas_kontrol_barkod.webp"
-        elif any(k in t_key for k in ("terazi", "barkod", "modbus", "rs-485", "rs485", "veri", "iot")):
-            topic_img = "assets/sakarya-plc-terazi-barkod-entegrasyon.webp"
-        elif any(k in t_key for k in ("kompanzasyon", "reaktif", "harmonik", "tristor", "tristör")):
-            topic_img = "assets/gkm_8_kompanzasyon.webp"
-        elif any(k in t_key for k in ("busbar", "plaza")):
-            topic_img = "assets/gkm_9_plaza_busbar.webp"
-        elif any(k in t_key for k in ("pano", "iec", "salt", "şalt", "dagitim", "dağıtım")):
-            topic_img = "assets/gkm_10_fabrika_da__t_m_panosu.webp"
-        elif any(k in t_key for k in ("robot", "emniyet", "iso-13849")):
-            topic_img = "assets/gkm_11_robotik_hat.webp"
-        elif any(k in t_key for k in ("kablo", "tesisat", "emc", "pcb", "stm32", "can-bus")):
-            topic_img = "assets/gkm_5_kablo_ve_tesisat.webp"
-        else:
-            pool = [
-                "assets/gkm_1_fabrika_otomasyon.webp",
-                "assets/gkm_2__alt_malzemeleri.webp",
-                "assets/gkm_3_otomasyon.webp",
-                "assets/gkm_4_pano_donan_m_.webp",
-                "assets/gkm_5_kablo_ve_tesisat.webp",
-                "assets/gkm_6_fabrika_da__t_m_panosu.webp",
-                "assets/gkm_7_robotik_hat.webp",
-                "assets/gkm_12_kompanzasyon.webp",
-                "assets/gkm_13_plaza_busbar.webp",
-            ]
-            topic_img = pool[sum(ord(c) for c in article["slug"]) % len(pool)]
+        topic_img = get_topic_image(article)
         article_og_img = topic_img
         field_gallery_html = f"""
             <div class="mb-8 rounded-2xl overflow-hidden border border-slate-200 shadow-sm">
