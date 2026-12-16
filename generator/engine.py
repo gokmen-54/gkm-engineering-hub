@@ -1718,9 +1718,12 @@ def build_article_page(article, all_discussions):
                 {article['summary']}
             </p>
 
-            <div class="mt-6 pt-6 border-t border-slate-800 flex items-center justify-between text-xs text-slate-400">
-                <span>🎯 <b>Hedef Kitle:</b> {article.get('target_audience', 'Mühendisler')}</span>
-                <span class="text-sky-400 font-bold">GKM Elektrik Mühendislik Ekibi</span>
+            <div class="mt-6 pt-6 border-t border-slate-800 flex flex-wrap items-center justify-between gap-4 text-xs text-slate-300">
+                <div class="flex flex-wrap items-center gap-2.5">
+                    <a href="tel:+90{WHATSAPP_PHONE[2:]}" class="bg-sky-500 hover:bg-sky-400 text-slate-950 font-black px-4 py-2.5 rounded-xl transition">📞 {PHONE_DISPLAY} — Hemen Ara</a>
+                    <a href="{wa_link}" target="_blank" class="bg-[#25D366] hover:bg-[#20ba5c] text-white font-black px-4 py-2.5 rounded-xl transition">💬 WhatsApp'tan Fotoğraf / Teklif Gönder</a>
+                </div>
+                <span class="text-sky-400 font-bold">Sakarya • Adapazarı • Kocaeli • Tüm Türkiye</span>
             </div>
 
         </div>
@@ -1773,7 +1776,12 @@ def build_article_page(article, all_discussions):
                     <a href="{SITE_URL}/plc-scada-yazilim/" class="px-3.5 py-2 rounded-xl bg-white border border-slate-200 text-slate-800 hover:border-sky-500 hover:text-sky-700 transition">Sakarya PLC &amp; SCADA Programlama</a>
                     <a href="{SITE_URL}/elektrik-panosu-salt/" class="px-3.5 py-2 rounded-xl bg-white border border-slate-200 text-slate-800 hover:border-sky-500 hover:text-sky-700 transition">Sakarya Elektrik Pano İmalatı</a>
                     <a href="{SITE_URL}/rehber/soguk-hava-deposu-merkezi-plc-ve-scada-sicaklik-takip-otomasyonu/" class="px-3.5 py-2 rounded-xl bg-white border border-slate-200 text-slate-800 hover:border-sky-500 hover:text-sky-700 transition">Sakarya Soğuk Hava Otomasyonu</a>
-                    <a href="{SITE_URL}/rehber/plc-otomasyon-sakarya-adapazari-endustriyel-scada/" class="px-3.5 py-2 rounded-xl bg-white border border-slate-200 text-slate-800 hover:border-sky-500 hover:text-sky-700 transition">PLC Otomasyon Sakarya OSB</a>
+                    <a href="{SITE_URL}/rehber/plc-otomasyon-sakarya-adapazari-endustriyel-scada/" class="px-3.5 py-2 rounded-xl bg-white border border-slate-200 text-slate-800 hover:border-sky-500 hover:text-sky-700 transition">PLC Otomasyon Sakarya</a>
+                    <a href="{SITE_URL}/rehber/adapazari-otomasyon-sakarya-endustriyel-plc-scada-firmalari/" class="px-3.5 py-2 rounded-xl bg-white border border-slate-200 text-slate-800 hover:border-sky-500 hover:text-sky-700 transition">Adapazarı Otomasyon Firmaları</a>
+                    <a href="{SITE_URL}/rehber/elektrik-panosu-imalati-sakarya-adp-mcc-kumanda-panosu/" class="px-3.5 py-2 rounded-xl bg-white border border-slate-200 text-slate-800 hover:border-sky-500 hover:text-sky-700 transition">Elektrik Panosu İmalatı Sakarya</a>
+                    <a href="{SITE_URL}/rehber/kompanzasyon-panosu-bakimi-sakarya-reaktif-ceza-onleme/" class="px-3.5 py-2 rounded-xl bg-white border border-slate-200 text-slate-800 hover:border-sky-500 hover:text-sky-700 transition">Kompanzasyon Panosu &amp; Bakımı Sakarya</a>
+                    <a href="{SITE_URL}/rehber/kocaeli-gebze-otomasyon-inverter-surucu-plc-ariza-tamiri/" class="px-3.5 py-2 rounded-xl bg-white border border-slate-200 text-slate-800 hover:border-sky-500 hover:text-sky-700 transition">Kocaeli &amp; Gebze Otomasyon / Sürücü Tamiri</a>
+                    <a href="{SITE_URL}/rehber/scada-sistemleri-turkiye-geneli-endustriyel-iot-izleme/" class="px-3.5 py-2 rounded-xl bg-white border border-slate-200 text-slate-800 hover:border-sky-500 hover:text-sky-700 transition">SCADA Sistemleri &amp; Endüstriyel IoT</a>
                     <a href="{SITE_URL}/hesaplama/" class="px-3.5 py-2 rounded-xl bg-white border border-slate-200 text-slate-800 hover:border-sky-500 hover:text-sky-700 transition">Kablo Kesiti &amp; Kompanzasyon Hesaplama</a>
                 </div>
             </div>

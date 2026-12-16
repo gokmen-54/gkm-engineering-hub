@@ -212,6 +212,66 @@ Tekstil, dokuma ve ambalaj hatlarında kumaş sarım, metraj ölçümü ve tart�
 - **ERP Uyumluluğu:** Basılan EAN-13 barkodlar fabrika ambar sistemine anında entegre oldu.
 """
 
+    elif "adapazari-otomasyon" in slug:
+        return f"""
+## Adapazarı & Sakarya Endüstriyel Otomasyon, PLC ve Pano Çözümleri
+
+Adapazarı merkez, Erenler, Arifiye, Serdivan ve Sakarya Organize Sanayi Bölgeleri'ndeki üretim tesisleri için **GKM Elektrik & Mühendislik**, makine ve fabrika otomasyonunda tek elden anahtar teslim mühendislik sunar.
+
+### Adapazarı & Sakarya'da Verdiğimiz Başlıca Hizmetler
+1. **PLC & HMI Yazılımı:** Siemens TIA Portal (S7-1200/1500), Delta, Schneider ve Beckhoff sistemlerinde sıfırdan makine yazılımı ve arıza çözümü.
+2. **Eski Makine Modernizasyonu:** Röleli veya dokunmatik ekranı arızalı makinelerin güncel PLC/HMI ve VFD sürücü altyapısına yükseltilmesi.
+3. **Pano İmalatı & Saha Montajı:** Makine kumanda, MCC ve ADP panolarının EPLAN projelendirmesi, montajı ve yerinde devreye alınması.
+"""
+
+    elif "elektrik-panosu-imalati-sakarya" in slug:
+        return f"""
+## Sakarya Elektrik Panosu İmalatı: Tip Testli ADP, MCC ve Otomasyon Panoları
+
+Endüstriyel tesislerde güvenli enerji dağıtımı ve uzun ömürlü makine çalışması doğru projelendirilmiş elektrik panosu ile başlar. **GKM Elektrik & Mühendislik**, **IEC 61439** normlarına uygun pano tasarımı ve kablajını kendi ekibiyle gerçekleştirir.
+
+### İmalatını Yaptığımız Pano Grupları
+- **Ana Dağıtım (ADP) & Tali Dağıtım Panoları:** Bara hesabı, kompakt şalter seçimi ve termal/selektivite uyumlu montaj.
+- **MCC & Sürücü (VFD) Panoları:** Motor kontrol merkezleri, EMC filtreli sürücü kabinleri ve soğutma/havalandırma hesabı.
+- **PLC & SCADA Otomasyon Panoları:** Etiketli klemensleme, 24VDC izole besleme, saha sensör ve enkoder hatları için gürültü korumalı kablaj.
+"""
+
+    elif "kompanzasyon-panosu-bakimi-sakarya" in slug:
+        return f"""
+## Kompanzasyon Panosu & Bakımı Sakarya: SEDAŞ Reaktif Ceza Sıfırlama
+
+Sakarya ve SEDAŞ bölgesindeki işletmelerde faturada **endüktif (%20 sınırı)** veya **kapasitif (%15 sınırı)** reaktif ceza çıkması durumunda, sadece aşan kısım değil **o ayki tüm reaktif enerji** faturaya ceza olarak yansır.
+
+### 1 Günde Reaktif Ceza Çözüm Adımlarımız
+1. **Fatura & Sayaç Analizi (1.8.0 / 5.8.0 / 8.8.0):** Mevcut yük profiliniz ve ceza kaynağınız (eksik kademe, yapışmış kontaktör, patlak kondansatör veya gece kapasitif yük) tespit edilir.
+2. **Mikrofarad (µF) & Termal Kontrol:** Zayıflamış kondansatörler, arızalı sigorta/kontaktörler ve röle `C/k` parametreleri düzeltilir.
+3. **Harmonik Filtreli (%7 / %14) & Tristörlü Pano:** VFD sürücü ve kaynak makinesi yoğun tesislerde kondansatör patlamasını önleyen de-tuned reaktörlü yeni kompanzasyon panosu kurulur.
+"""
+
+    elif "kocaeli-gebze-otomasyon" in slug:
+        return f"""
+## Kocaeli, Gebze & Sakarya PLC Arıza, İnverter Sürücü Tamiri ve Hat Revizyonu
+
+Sakarya OSB'lerden Kocaeli (İzmit, Gebze, Dilovası, GOSB, TOSB) sanayi bölgesine kadar üretimi durduran arızalarda hızlı müdahale sunuyoruz.
+
+### Saha & Atölye Servis Kapsamımız
+- **AC/DC İnverter & Servo Sürücü Arızaları:** Aşırı akım, DC bara yüksek gerilim, haberleşme ve parametre hatalarının teşhisi ve devreye alınması.
+- **PLC & HMI Değişimi / Yedekleme:** Kırık/kararmış operatör panellerinin yeni nesil HMI'ya taşınması ve PLC programlarının korunması.
+- **Acil Yerinde Müdahale:** Üretim hattı duruşlarında Sakarya ve Kocaeli içine aynı gün mühendislik desteği.
+"""
+
+    elif "scada-sistemleri-turkiye" in slug:
+        return f"""
+## Türkiye Geneli SCADA Sistemleri, Endüstriyel IoT & Uzaktan Alarm Altyapısı
+
+Dağınık makinelerin, soğuk hava depolarının ve enerji panolarının tek merkezden izlenmesi arıza sürelerini ve enerji kayıplarını ciddi oranda düşürür.
+
+### Kurduğumuz SCADA & IoT Mimarisi
+- **Canlı Hat & Oda İzleme:** Sıcaklık, nem, basınç, motor akımları ve OEE üretim verilerinin bilgisayar ve cepten anlık takibi.
+- **HACCP & Geçmişe Dönük Raporlama:** Gıda/ilaç denetimleri ve yönetim raporları için otomatik grafik ve CSV/PDF arşivi.
+- **Anlık WhatsApp & SMS Alarmı:** Kritik limit aşımı veya kompresör/motor duruşunda 24V UPS destekli 4G modem ile anında bildirim.
+"""
+
     elif "plc-otomasyon-sakarya" in slug:
         return f"""
 ## Sakarya & Adapazarı Endüstriyel PLC, HMI ve SCADA Otomasyon Çözümleri
