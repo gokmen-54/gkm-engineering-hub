@@ -8,21 +8,35 @@ date: "2026-12-17"
 reading_time: "9 dk okuma"
 target_audience: "Tekstil Fabrikası Sahipleri, Boyahane Müdürleri & Üretim Planlama"
 diagram_type: "default"
-cta_headline: "Tekstil Fabrikanız İçin Özel Üretim & Reçete Takip Yazılımı"
-cta_text: "Boyahane refakat kartı, otomatik kimyasal tartım ve barkodlu parti takip sistemini işletmenize özel kuruyoruz. Canlı demo ve teklif alın."
+cta_headline: "Tekstil Fabrikanız İçin Canlı Demo & Yerinde Kurulum Talep Edin"
+cta_text: "Ham depo, boyahane refakat kartı, otomatik reçete ve barkodlu rolik sarım sistemini 48 saat içinde işletmenize özel devreye alıyoruz."
 ---
 
-## Tekstil Fabrikasında Üretim Neden Tıkanır, Nasıl Hızlanır?
+## Tekstil Fabrikasında Neden Bu Sisteme Geçmelisiniz?
 
-Tekstil işletmelerinde en büyük zaman ve para kaybı; **ham kumaş deposunda ne kadar kullanılabilir stok kaldığının bilinmemesi**, el yazısı refakat kartlarının okunmaması ve sevkiyatta eksik/yanlış top gönderilmesidir.
+Tekstil boyahane ve terbiye işletmelerinde kârı eriten en büyük sebep iş eksikliği değil; **depodaki ham kumaşın, kazandaki partinin ve sevkiyattaki topun anlık takip edilememesidir**. Excel tabloları, kağıt refakat kartları ve WhatsApp grupları büyüyen bir fabrikayı artık taşıyamaz.
 
-### Gerçek Sahada Çalışan Çözüm Adımları
+**GKM & MAY-TEKS Tekstil Üretim Takip Sistemi**, sahadaki gerçek makine, kantar ve barkod cihazlarıyla doğrudan konuşan, **tekstil fabrikası yönetimine özel sıfırdan geliştirilmiş** profesyonel bir üretim ve maliyet kontrol platformudur.
 
-1. **Sorun: "Depoda hangi müşterinin kaç top, kaç kilo ham kumaşı kaldı belli değil."**
-   - **Çözüm:** Ham kumaş irsaliyesi girildiği anda kalan kullanılabilir stok (%50 / %70 gibi) ve açılan partiler anlık görünür; tek tıkla yeni parti ve refakat kartı açılır.
+### Fabrikada Anında Çözdüğümüz 5 Kritik Problem
 
-2. **Sorun: "Kağıt refakat kartı boyahanede ıslanıyor, yırtılıyor, barkod okunmuyor."**
-   - **Çözüm:** Fular-Ram sıkma basıncı, Pad-Termosol fikse ısısı ve reçete bilgileriyle birlikte barkodlu/QR kodlu temiz A4 refakat kartı üretilir; 5 barkod cihazı ve cep telefonundan anında okutulur.
+1. **"Depoda Hangi Müşterinin Kaç Kilo Ham Kumaşı Kaldı?" Sorunu:**
+   Ham kumaş irsaliyesi sisteme girildiği anda müşteri bazlı kullanılabilir ham stok (`%50` / `%70` kalan), açılan partiler ve depo fişi anlık görülür. Müşteri aradığında 3 saniyede net stok bilgisi verirsiniz.
 
-3. **Sorun: "Müşteri arayıp malım ne zaman çıkıyor dediğinde net cevap veremiyoruz."**
-   - **Çözüm:** Canlı üretim ekranından müşterinin tüm partilerini (Zorlu, Koton, Mavi vb. bazlı) saniyeler içinde görüp kesin teslim saati verirsiniz.
+2. **"Boya Reçetesi Tutmadı, Parti Yeniden Boyamaya Gitti" Sorunu:**
+   Parti ağırlığı (`500 kg`) ve flotte oranı (`1:8 = 4000 L`) girildiği anda Glauber tuzu, soda, ıslatıcı ve reaktif boyar maddeler gram/kilogram hassasiyetinde otomatik hesaplanır. Operatör hatasından kaynaklanan **yeniden boyama (reprocess) maliyeti sıfırlanır**.
+
+3. **"Kağıt Refakat Kartı Islandı, Barkod Okunmadı, Fular-Ram Ayarı Karıştı" Sorunu:**
+   Sistem her parti için müşterisi, ham/finish en-gramajı (`185 cm / 180 g/m²`), fular sıkma basıncı (`3.5 Bar`), pick-up verimi (`%65-%70`) ve Pad-Termosol fikse sıcaklığı (`180°C-210°C`) yazılı **barkodlu A4 Refakat Kartı** üretir.
+
+4. **"Kantar ve Rolik Sarım Masasında Eksik/Fazla Kilo Yazılıyor" Sorunu:**
+   Demaş D-100, Elit-200 ve Ege kontrol masaları barkod okuyucu ve kantar ile doğrudan haberleşir. Sadece terazi sabitlendiğinde kilo kaydı alır, top etiketini ve **Müşteri Çeki Listesini** tek tıkla yazdırır.
+
+5. **"Patron Fabrikada Yokken Üretimi ve Ciroyu Nasıl Görecek?" Sorunu:**
+   Sistem yerel ağda ve cep telefonunda (`https://192.168.x.x:5180` veya bulut) tam uyumludur. Fabrika Genel Müdürü dilediği yerden canlı TV/Andon ekranını, makine kuyruklarını ve 5/10 tevkifatlı fatura bakiyelerini görür.
+
+### Neden Bizi Tercih Etmelisiniz?
+
+- **Hazır Kalıp Değil, Sizin Makinenize Özel Entegrasyon:** Mevcut kantarınıza, Argox/Zebra barkod yazıcınıza, Effe Pasha Ram fırınınıza ve Demaş rolik sarım masalarınıza birebir bağlanır.
+- **Yıllık Ağır Lisans Ücreti Yok:** Kurumsal ERP firmalarının yüz binlerce liralık karmaşık modülleri yerine, tekstil boyahanesinin birebir dilinden anlayan hızlı ve kârlı çözüm.
+- **Yerinde Kurulum & Operatör Eğitimi:** Sakarya, İstanbul, Bursa, Çorlu/Tekirdağ, Denizli ve tüm Türkiye'ye yerinde devreye alma ve 7/24 teknik destek.

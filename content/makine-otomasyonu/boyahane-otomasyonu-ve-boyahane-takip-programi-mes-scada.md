@@ -8,24 +8,32 @@ date: "2026-12-17"
 reading_time: "10 dk okuma"
 target_audience: "Boyahane Sahipleri, Tekstil Fabrika Müdürleri & Üretim Planlama Ekipleri"
 diagram_type: "default"
-cta_headline: "Boyahaneniz İçin Canlı PLC/SCADA Bağlantılı Takip Programı Kurun"
-cta_text: "Ham kumaş deposundan HT boya kazanına, Effe Pasha Ram fırınından Demaş rolik sarımsaya ve E-Faturaya kadar tüm boyahanenizi tek ekrandan yönetin."
+cta_headline: "Boyahanenizi Tek Ekrandan Yönetin — Canlı Demo İsteyin"
+cta_text: "Ham depodan HT boya kazanına, 8 kamaralı Ram fırınından rolik sarımsa ve 5/10 tevkifatlı e-faturaya kadar tüm boyahanenizi dijitalleştiriyoruz."
 ---
 
-## Boyahanede En Çok Para Kaybettiren 4 Sorun ve Net Çözümü
+## Boyahanede Para Kazandıran Dijital Kontrol Merkezi (MES v2.5)
 
-Bir tekstil boyahanesinde kârı eriten şey iş azlığı değil; **sahadaki takip kopukluğudur**. Kağıt refakat kartı kaybolduğunda, operatör yanlış reçete tarttığında veya ram fırınında parti beklediğinde hem müşteri güveni sarsılır hem de yeniden boyama (reprocess) maliyeti cebinizden çıkar.
+Bir boyahanede günde onlarca parti farklı müşterilere (ör. Zorlu, Koton, Mavi vb.) ait kumaşlar Ön Kasar, HT Boya Kazanı, Ram Fırını ve Rolik Sarım arasında sürekli hareket eder. **Bir partinin bile yanlış kazana girmesi veya ram fırınında fazla beklemesi tek seferde yüz binlerce liralık kumaş zararına yol açabilir.**
 
-### Hangi Sorunu Nasıl Çözüyoruz?
+Yukarıdaki 8 gerçek ekran görüntüsünde inceleyebileceğiniz **GKM & MAY-TEKS Boyahane Programı**, boyahanedeki tüm kontrolü ustaların hafızasından alıp **ölçülebilir, hatasız ve kârlı bir sisteme** dönüştürür.
 
-1. **Sorun: "Müşterinin kumaşı şu an hangi kazanda veya hangi aşamada?"**
-   - **Çözüm (Canlı Süreç Portalı):** Telefon açıp ustaya sormadan ekrandan anlık görün: *Ön Kasar → HT Kazan Boyama → Ram Fırın Kurutma → Rolik Sarım → Kalite Kontrol → Sevkiyat*. Hangi partinin nerede beklediği tek bakışta bellidir.
+### Sistemimizin Boyahaneye Kazandırdığı 6 Somut Avantaj
 
-2. **Sorun: "Boya reçetesi tutmuyor, kimyasal maliyeti sürekli sapıyor."**
-   - **Çözüm (Otomatik Boya Reçetesi):** 500 kg parti ve 1:8 flotte oranı girildiği anda Glauber tuzu, soda ve boyar madde miktarları otomatik hesaplanır; operatör inisiyatifine bağlı hata sıfırlanır.
+1. **6 Adımlı Canlı Parti & Süreç Takip Portalı:**
+   Ham Depo (`5.250 kg`), HT Boyama (`1.100 kg`), Ram Fırını (`840 kg`) ve Rolik Sarım (`1.030 kg`) miktarları anlık görünür. Müşteri aradığında partisinin şu an tam olarak hangi makinede olduğunu saniyesinde söylersiniz.
 
-3. **Sorun: "Ram fırınında sıcaklık düştü, kumaş bozuldu / rolik sarımda metraj tutmadı."**
-   - **Çözüm (Ram Fırın HMI & Demaş Rolik Sarım Entegrasyonu):** 8 kamaralı Ram fırınının tüm kamara sıcaklıkları (`K-1`..`K-8`) canlı izlenir. Demaş ve Ege rolik sarım masalarında barkod okutulup metraj ve net kilo otomatik yazdırılır.
+2. **8 & 6 Kamaralı Ram Fırını Canlı HMI İzleme:**
+   Effe Pasha Stenter gibi Ram fırınlarında `K-1` ile `K-8` arası kamara sıcaklıkları (`141.5°C`–`168.5°C`), hat hızı ve kuyruktaki partiler canlı izlenir. Fular-Ram ve Termosol boyama hesaplayıcıları ile yanlış fikse riski biter.
 
-4. **Sorun: "Sevkiyat bitti ama fason tevkifatlı fatura ve cari hesap karışıyor."**
-   - **Çözüm (Tek Tıkla 5/10 Tevkifatlı E-Fatura & Cari):** Sevkiyattan düşen irsaliyeler anında %20 KDV + 5/10 fason tekstil tevkifatlı resmi faturaya veya dahili cari ekstresine dönüşür.
+3. **5 Barkod Cihazı ile Sıfır Hatalı İstasyon Geçişi:**
+   Depodan çıkan ham kumaş, kazana giren parti ve Demaş D-100 / Elit-200 / Ege rolik sarım masalarından çıkan her top barkod okutularak kaydedilir.
+
+4. **Otomatik Boya Reçetesi & Kimyasal Maliyet Analizi:**
+   1:8 flotte oranına göre Glauber tuzu, soda ve reaktif boya miktarları otomatik hesaplanır; her partinin gerçek kimyasal ve enerji maliyeti kuruşu kuruşuna çıkar.
+
+5. **5/10 Fason Tekstil Tevkifatlı Resmi E-Fatura & Dahili Cari:**
+   Sevkiyatı tamamlanan partilerin irsaliyeleri tek tıkla `%20 KDV + 5/10 Tevkifatlı Resmi E-Fatura` veya dahili cari ekstresine dönüşür; hiçbir boyama hizmeti faturasız unutulmaz.
+
+6. **Rol Bazlı Yetkilendirme & Cep Telefonu Erişimi:**
+   Depocu sadece depo ekranını, boyacı reçeteyi, Genel Müdür ise tüm ciro, alacak bakiyesi ve canlı fabrika TV ekranını cep telefonundan güvenle takip eder.
