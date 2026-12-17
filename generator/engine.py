@@ -915,6 +915,14 @@ def build_homepage(articles):
                 <img src="{SITE_URL}/assets/sakarya-plc-terazi-barkod-entegrasyon.webp" alt="Sakarya PLC Terazi ve Termal Barkod Yazıcı Entegrasyonu" class="w-full h-48 object-cover group-hover:scale-105 transition duration-500" loading="lazy">
                 <div class="p-4"><span class="text-[11px] font-black text-sky-700 uppercase">PLC Veri Entegrasyonu</span><h3 class="font-black text-slate-900 text-sm mt-1">HANA Terazi &amp; Argox Barkod PLC Haberleşmesi</h3></div>
             </a>
+            <a href="{SITE_URL}/makine-otomasyonu/" class="bg-white rounded-2xl border border-slate-200 overflow-hidden hover:border-sky-500 hover:shadow-lg transition group">
+                <img src="{SITE_URL}/assets/sakarya-servo-surucu-pano-montaj-saha.webp" alt="Sakarya Servo Sürücü ve Endüstriyel Otomasyon Panosu Saha Devreye Alma" class="w-full h-48 object-cover group-hover:scale-105 transition duration-500" loading="lazy">
+                <div class="p-4"><span class="text-[11px] font-black text-sky-700 uppercase">Servo &amp; Pano Devreye Alma</span><h3 class="font-black text-slate-900 text-sm mt-1">Çoklu Servo Sürücü Pano Montajı &amp; Saha Ayarı</h3></div>
+            </a>
+            <a href="{SITE_URL}/rehber/kantar-ve-tartim-otomasyonu-terazi-barkod-yazici-entegrasyonu/" class="bg-white rounded-2xl border border-slate-200 overflow-hidden hover:border-sky-500 hover:shadow-lg transition group">
+                <img src="{SITE_URL}/assets/kantar-indikator-pc-ve-epson-fis-yazici-kurulumu.webp" alt="Tır Kantarı İndikatör, Otomasyon Yazılımı ve Fiş Yazıcı Saha Kurulumu" class="w-full h-48 object-cover group-hover:scale-105 transition duration-500" loading="lazy">
+                <div class="p-4"><span class="text-[11px] font-black text-sky-700 uppercase">Kantar &amp; Tartım Otomasyonu</span><h3 class="font-black text-slate-900 text-sm mt-1">Tır Kantarı İndikatör, PC Yazılım &amp; Fiş Yazıcı Kurulumu</h3></div>
+            </a>
         </div>
     </section>
 
@@ -1700,9 +1708,11 @@ def build_article_page(article, all_discussions):
         article_og_img = "assets/tir-kantari-ve-kantar-otomasyon-programi.webp"
         kantar_screens = [
             ("tir-kantari-ve-kantar-otomasyon-programi.webp", "1. Tır Kantarı & Endüstriyel Kantar Otomasyon Programı (1. & 2. Tartım)", "Araç plakası, firma, ürün, irsaliye ve dara kontrolü ile 1. Tartım (Giriş) / 2. Tartım (Çıkış), otomatik kantar fişi basımı ve bekleyen araç takibi."),
-            ("mayteks-tekstil-kantar-etiket-otomasyonu.webp", "2. Terazi Okuma & Otomatik Termal Barkod Etiket Programı", "Kantar veya baskül sabitlendiğinde (stabil) otomatik kilo kaydı alıp Argox/Zebra yazıcıdan barkodlu ürün ve stok etiketi basan yazılım.")
+            ("kantar-indikator-pc-ve-epson-fis-yazici-kurulumu.webp", "2. Saha Kantar Kabini: İndikatör, PC Yazılım & Epson Fiş Yazıcı", "Endüstriyel kantar göstergesi (RS-232), otomasyon bilgisayarı ve Epson LX-350 nokta vuruşlu tartım fişi yazıcısının gerçek saha kurulumu."),
+            ("tir-kantari-otomatik-tartim-fisi-cikti.webp", "3. Otomatik Basılan Tır Kantarı Tartım Fişi (Brüt / Dara / Net)", "2. tartım tamamlandığı anda yazıcıdan otomatik çıkan; fiş no, plaka, şoför, giriş-çıkış saati ve brüt-dara-net ağırlıkları içeren gerçek fiş çıktısı."),
+            ("mayteks-tekstil-kantar-etiket-otomasyonu.webp", "4. Terazi Okuma & Otomatik Termal Barkod Etiket Programı", "Kantar veya baskül sabitlendiğinde (stabil) otomatik kilo kaydı alıp Argox/Zebra yazıcıdan barkodlu ürün ve stok etiketi basan yazılım.")
         ]
-        field_gallery_html = render_zoom_gallery("📸 GERÇEK KANTAR &amp; BARKOD OTOMASYON EKRANLARI (İNCELEMEK İÇİN RESME TIKLAYIN)", "2 Canlı Ekran", kantar_screens)
+        field_gallery_html = render_zoom_gallery("📸 GERÇEK KANTAR &amp; BARKOD OTOMASYON EKRANLARI (İNCELEMEK İÇİN RESME TIKLAYIN)", "4 Canlı Görsel", kantar_screens)
     elif "adaptor-ve-guc-kaynagi" in article["slug"]:
         article_og_img = "assets/adaptor-test-cihazi-otomasyon-yazilimi-pass.webp"
         adaptor_screens = [
