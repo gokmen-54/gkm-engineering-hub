@@ -1664,43 +1664,25 @@ def build_article_page(article, all_discussions):
     is_machine_sakarya = ("makine-otomasyonu-sakarya" in article["slug"])
     if is_cold_storage:
         article_og_img = "assets/sakarya-adapazari-soguk-hava-deposu-otomasyonu.webp"
-        field_gallery_html = f"""
-            <div class="mb-8 grid grid-cols-1 sm:grid-cols-2 gap-4">
-                <figure class="rounded-2xl overflow-hidden border border-slate-200 shadow-sm bg-slate-50">
-                    <img src="{SITE_URL}/assets/sakarya-adapazari-soguk-hava-deposu-otomasyonu.webp" alt="Sakarya Adapazarı Soğuk Hava Otomasyonu PLC ve SCADA Panosu" class="w-full h-56 object-cover" loading="eager">
-                    <figcaption class="p-3 text-xs font-semibold text-slate-600">Sakarya &amp; Adapazarı Endüstriyel Soğuk Hava Deposu PLC Otomasyonu</figcaption>
-                </figure>
-                <figure class="rounded-2xl overflow-hidden border border-slate-200 shadow-sm bg-slate-50">
-                    <img src="{SITE_URL}/assets/sakarya-soguk-oda-plc-scada-otomasyon-panosu.webp" alt="Sakarya Soğuk Oda OTS Uzaktan Sıcaklık Takip ve SCADA Sistemi" class="w-full h-56 object-cover" loading="eager">
-                    <figcaption class="p-3 text-xs font-semibold text-slate-600">Özşekerci Gıda 8 Odalı Soğuk Hava SCADA &amp; Uzaktan Alarm Sistemi</figcaption>
-                </figure>
-            </div>"""
+        cold_screens = [
+            ("sakarya-adapazari-soguk-hava-deposu-otomasyonu.webp", "1. Soğuk Hava Deposu Merkezi PLC & SCADA Sistemi", "Kompresör kaskad kontrolü, akıllı defrost, oda sıcaklık/nem takibi ve telefon/e-posta/WhatsApp alarm altyapısı."),
+            ("sakarya-soguk-oda-plc-scada-otomasyon-panosu.webp", "2. Özşekerci Gıda 8 Odalı Soğuk Hava SCADA & Saha Panosu", "Sahada devreye alınan 8 odalı soğuk hava deposu dokunmatik HMI operatör paneli ve uzaktan izleme sistemi.")
+        ]
+        field_gallery_html = render_zoom_gallery("📸 GERÇEK SOĞUK HAVA &amp; SOĞUK ODA OTOMASYON EKRANLARI (İNCELEMEK İÇİN RESME TIKLAYIN)", "2 Saha Görseli", cold_screens, "bg-slate-900")
     elif is_plc_sakarya:
         article_og_img = "assets/sakarya-plc-otomasyon-boy-kesim-hmi.webp"
-        field_gallery_html = f"""
-            <div class="mb-8 grid grid-cols-1 sm:grid-cols-2 gap-4">
-                <figure class="rounded-2xl overflow-hidden border border-slate-200 shadow-sm bg-slate-50">
-                    <img src="{SITE_URL}/assets/sakarya-plc-otomasyon-boy-kesim-hmi.webp" alt="Sakarya PLC Otomasyon Otomatik Boy Kesim HMI Ekranı" class="w-full h-56 object-cover" loading="eager">
-                    <figcaption class="p-3 text-xs font-semibold text-slate-600">Sakarya PLC Otomasyon — Otomatik Boy Kesim &amp; Operatör HMI Paneli</figcaption>
-                </figure>
-                <figure class="rounded-2xl overflow-hidden border border-slate-200 shadow-sm bg-slate-50">
-                    <img src="{SITE_URL}/assets/adapazari-plc-enkoder-kalibrasyon-hmi.webp" alt="Adapazarı PLC Enkoder Kalibrasyon ve Kesim Motoru HMI" class="w-full h-56 object-cover" loading="eager">
-                    <figcaption class="p-3 text-xs font-semibold text-slate-600">Adapazarı PLC Yüksek Hızlı Enkoder Kalibrasyon &amp; Senkronizasyon Ekranı</figcaption>
-                </figure>
-            </div>"""
+        plc_screens = [
+            ("sakarya-plc-otomasyon-boy-kesim-hmi.webp", "1. Sakarya PLC Otomasyon — Otomatik Boy Kesim HMI", "Yüksek hızlı otomatik boy kesim makinesi operatör HMI ekranı, reçete ve metraj ayar paneli."),
+            ("adapazari-plc-enkoder-kalibrasyon-hmi.webp", "2. Adapazarı PLC Yüksek Hızlı Enkoder Kalibrasyon Ekranı", "Kesim motoru ve enkoder senkronizasyonu için sahada devreye alınan hassas kalibrasyon arayüzü.")
+        ]
+        field_gallery_html = render_zoom_gallery("📸 GERÇEK PLC &amp; HMI OTOMASYON EKRANLARI (İNCELEMEK İÇİN RESME TIKLAYIN)", "2 Saha Görseli", plc_screens, "bg-slate-900")
     elif is_machine_sakarya:
         article_og_img = "assets/sakarya-makine-otomasyonu-kumas-sarim.webp"
-        field_gallery_html = f"""
-            <div class="mb-8 grid grid-cols-1 sm:grid-cols-2 gap-4">
-                <figure class="rounded-2xl overflow-hidden border border-slate-200 shadow-sm bg-slate-50">
-                    <img src="{SITE_URL}/assets/sakarya-makine-otomasyonu-kumas-sarim.webp" alt="Sakarya Makine Otomasyonu Kumaş Sarım ve Metraj Makinesi" class="w-full h-56 object-cover" loading="eager">
-                    <figcaption class="p-3 text-xs font-semibold text-slate-600">Sakarya Makine Otomasyonu — Kumaş Sarım &amp; Metraj Kontrol Hattı</figcaption>
-                </figure>
-                <figure class="rounded-2xl overflow-hidden border border-slate-200 shadow-sm bg-slate-50">
-                    <img src="{SITE_URL}/assets/sakarya-plc-terazi-barkod-entegrasyon.webp" alt="Sakarya PLC Terazi ve Barkod Yazıcı Entegrasyonu" class="w-full h-56 object-cover" loading="eager">
-                    <figcaption class="p-3 text-xs font-semibold text-slate-600">Endüstriyel Terazi &amp; Termal Barkod Yazıcı Doğrudan PLC Entegrasyonu</figcaption>
-                </figure>
-            </div>"""
+        mac_screens = [
+            ("sakarya-makine-otomasyonu-kumas-sarim.webp", "1. Kumaş Sarım & Metraj Kontrol Makinesi", "Sakarya ve Adapazarı bölgesinde PLC/HMI ve hız kontrollü olarak devreye alınan kumaş sarım hattı."),
+            ("sakarya-plc-terazi-barkod-entegrasyon.webp", "2. Endüstriyel Terazi & Termal Barkod Yazıcı Entegrasyonu", "Teraziden canlı kilo okuyup doğrudan termal barkod etiketi basan PLC entegrasyon sistemi.")
+        ]
+        field_gallery_html = render_zoom_gallery("📸 GERÇEK MAKİNE OTOMASYON SAHA FOTOĞRAFLARI (İNCELEMEK İÇİN RESME TIKLAYIN)", "2 Saha Görseli", mac_screens, "bg-slate-900")
     elif "tekstil-boyahane" in article["slug"] or "boyahane-otomasyonu" in article["slug"]:
         article_og_img = "assets/mayteks-canli-mal-surec-takip-portali.webp"
         boya_screens = [
@@ -1740,8 +1722,12 @@ def build_article_page(article, all_discussions):
         topic_img = get_topic_image(article)
         article_og_img = topic_img
         field_gallery_html = f"""
-            <div class="mb-8 rounded-2xl overflow-hidden border border-slate-200 shadow-sm">
-                <img src="{SITE_URL}/{topic_img}" alt="Sakarya Adapazarı {article['title']} - GKM Elektrik Otomasyon" class="w-full h-64 object-cover" loading="eager">
+            <div class="mb-8 rounded-2xl overflow-hidden border border-slate-200 shadow-sm bg-white hover:border-sky-400 transition group cursor-zoom-in" onclick="openLightbox('{SITE_URL}/{topic_img}', '{article['title']}')">
+                <div class="relative bg-slate-900">
+                    <img src="{SITE_URL}/{topic_img}" alt="Sakarya Adapazarı {article['title']} - GKM Elektrik Otomasyon" class="w-full max-h-96 object-contain bg-slate-900 mx-auto group-hover:scale-[1.01] transition duration-300" loading="eager">
+                    <span class="absolute top-3 right-3 bg-slate-950/80 text-white text-[11px] font-bold px-3 py-1 rounded-full">🔍 Tam Ekran İncele</span>
+                </div>
+                <div class="p-3.5 text-xs font-bold text-slate-700 bg-slate-50 border-t border-slate-200">📸 {article['title']} — Görseli büyütmek için üzerine tıklayın</div>
             </div>"""
 
     # Discussions for this article
