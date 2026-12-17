@@ -76,7 +76,7 @@ def get_topic_image(article):
     if "elektrikci-makine-bakimci" in t_key:
         return "assets/sakarya-elektrikci-makine-bakimci-ariza-tamiri.webp"
     if "boyahane-otomasyonu" in t_key:
-        return "assets/mayteks-canli-mal-surec-takip-portali.webp"
+        return "assets/boyahane-takip-programi-canli-mal-surec-izleme.webp"
     if "tekstil-boyahane" in t_key:
         return "assets/tekstil-boyahane-refakat-karti-takip-sistemi.webp"
     if "kantar-ve-tartim-otomasyonu" in t_key:
@@ -1746,16 +1746,16 @@ def build_article_page(article, all_discussions):
                 </div>
             </div>"""
     elif "tekstil-boyahane" in article["slug"] or "boyahane-otomasyonu" in article["slug"]:
-        article_og_img = "assets/mayteks-canli-mal-surec-takip-portali.webp"
+        article_og_img = "assets/boyahane-takip-programi-canli-mal-surec-izleme.webp"
         boya_screens = [
-            ("mayteks-canli-mal-surec-takip-portali.webp", "1. Canlı Mal & Süreç Takip Portalı (SCADA/PLC Aktif)", "Depodaki ham kumaştan (5.250 kg) HT Boyama, Ram Fırını ve Rolik Sarıma kadar 6 adımlı gerçek zamanlı parti ve stok izleme."),
-            ("mayteks-ram-firini-8-kamara-hmi-izleme.webp", "2. 8 Kamaralı Ram Fırın Parkuru İzleme (HMI)", "Effe Pasha 8 & 6 kamara kurutma tünelinde K-1..K-8 sıcaklıkları (141°C-168°C), Fular-Ram/Termosol hesaplayıcı ve barkodla fırına alma."),
-            ("mayteks-rolik-sarim-demas-kontrol-masasi.webp", "3. Demaş & Ege Rolik Sarım Kontrol Masaları", "Demaş D-100, Elit-200 ve Ege masalarında barkod okutup sarıma başlama, metraj/kg kaydı ve tek tıkla müşteri çeki listesi yazdırma."),
-            ("mayteks-ham-kumas-depo-stok-takip.webp", "4. Müşteri Ham Kumaş Deposu & MES v2.5 Kontrolü", "5 barkod cihazı ve cep telefonu (192.168.x.x) erişimiyle ham kumaş girişi, irsaliye eşleştirme ve parti açma paneli."),
+            ("boyahane-takip-programi-canli-mal-surec-izleme.webp", "1. Canlı Mal & Süreç Takip Portalı (SCADA/PLC Aktif)", "Depodaki ham kumaştan (5.250 kg) HT Boyama, Ram Fırını ve Rolik Sarıma kadar 6 adımlı gerçek zamanlı parti ve stok izleme."),
+            ("boyahane-ram-firini-8-kamara-otomasyon-izleme.webp", "2. 8 Kamaralı Ram Fırın Parkuru İzleme (HMI)", "Effe Pasha 8 & 6 kamara kurutma tünelinde K-1..K-8 sıcaklıkları (141°C-168°C), Fular-Ram/Termosol hesaplayıcı ve barkodla fırına alma."),
+            ("tekstil-rolik-sarim-barkod-kontrol-masasi.webp", "3. Demaş & Ege Rolik Sarım Kontrol Masaları", "Demaş D-100, Elit-200 ve Ege masalarında barkod okutup sarıma başlama, metraj/kg kaydı ve tek tıkla müşteri çeki listesi yazdırma."),
+            ("tekstil-ham-kumas-depo-stok-takip-programi.webp", "4. Müşteri Ham Kumaş Deposu & MES v2.5 Kontrolü", "5 barkod cihazı ve cep telefonu (192.168.x.x) erişimiyle ham kumaş girişi, irsaliye eşleştirme ve parti açma paneli."),
             ("tekstil-boyahane-refakat-karti-takip-sistemi.webp", "5. Dijital A4 Boyahane Refakat Kartı & Barkod", "Fular-Ram sıkma/emdirme, Pad-Termosol fikse parametreleri, kimyasal dozaj ve barkodlu A4 refakat kartı yazdırma."),
             ("tekstil-boyahane-boya-recetesi-otomasyonu.webp", "6. Otomatik Boya Reçetesi & Kimyasal Tartım", "1:8 flotte oranı (4000 L su), Glauber tuzu, soda ve reaktif boyar madde miktarlarını otomatik hesaplayan laboratuvar ekranı."),
-            ("mayteks-coklu-parti-istasyon-takip.webp", "7. Çoklu Müşteri & İstasyon Kuyruk Takibi", "Mavi Giyim, Koton ve Zorlu Tekstil partilerinin HT Kazan ve Rolik Sarım istasyonlarındaki canlı kuyruk durumu."),
-            ("mayteks-boyahane-efatura-cari-takip.webp", "8. Boyahane E-Fatura (5/10 Tevkifat) & Cari Bakiye", "Sevkiyattan düşen irsaliyeleri %20 KDV + 5/10 fason tekstil tevkifatlı Resmi E-Fatura ve cari ekstreye dönüştürme ekranı.")
+            ("boyahane-coklu-parti-kazan-kuyruk-takibi.webp", "7. Çoklu Müşteri & İstasyon Kuyruk Takibi", "Mavi Giyim, Koton ve Zorlu Tekstil partilerinin HT Kazan ve Rolik Sarım istasyonlarındaki canlı kuyruk durumu."),
+            ("tekstil-boyahane-fason-efatura-cari-takip.webp", "8. Boyahane E-Fatura (5/10 Tevkifat) & Cari Bakiye", "Sevkiyattan düşen irsaliyeleri %20 KDV + 5/10 fason tekstil tevkifatlı Resmi E-Fatura ve cari ekstreye dönüştürme ekranı.")
         ]
         field_gallery_html = render_zoom_gallery("📸 GERÇEK FABRİKA &amp; BOYAHANE SİSTEM EKRANLARI (İNCELEMEK İÇİN RESME TIKLAYIN)", "8 Canlı Modül", boya_screens, "bg-slate-100")
     elif "kantar-ve-tartim-otomasyonu" in article["slug"]:
@@ -1764,7 +1764,7 @@ def build_article_page(article, all_discussions):
             ("tir-kantari-ve-kantar-otomasyon-programi.webp", "1. Tır Kantarı & Endüstriyel Kantar Otomasyon Programı (1. & 2. Tartım)", "Araç plakası, firma, ürün, irsaliye ve dara kontrolü ile 1. Tartım (Giriş) / 2. Tartım (Çıkış), otomatik kantar fişi basımı ve bekleyen araç takibi."),
             ("kantar-indikator-pc-ve-epson-fis-yazici-kurulumu.webp", "2. Saha Kantar Kabini: İndikatör, PC Yazılım & Epson Fiş Yazıcı", "Endüstriyel kantar göstergesi (RS-232), otomasyon bilgisayarı ve Epson LX-350 nokta vuruşlu tartım fişi yazıcısının gerçek saha kurulumu."),
             ("tir-kantari-otomatik-tartim-fisi-cikti.webp", "3. Otomatik Basılan Tır Kantarı Tartım Fişi (Brüt / Dara / Net)", "2. tartım tamamlandığı anda yazıcıdan otomatik çıkan; fiş no, plaka, şoför, giriş-çıkış saati ve brüt-dara-net ağırlıkları içeren gerçek fiş çıktısı."),
-            ("mayteks-tekstil-kantar-etiket-otomasyonu.webp", "4. Terazi Okuma & Otomatik Termal Barkod Etiket Programı", "Kantar veya baskül sabitlendiğinde (stabil) otomatik kilo kaydı alıp Argox/Zebra yazıcıdan barkodlu ürün ve stok etiketi basan yazılım.")
+            ("terazi-okuma-barkod-etiket-otomasyon-programi.webp", "4. Terazi Okuma & Otomatik Termal Barkod Etiket Programı", "Kantar veya baskül sabitlendiğinde (stabil) otomatik kilo kaydı alıp Argox/Zebra yazıcıdan barkodlu ürün ve stok etiketi basan yazılım.")
         ]
         field_gallery_html = render_zoom_gallery("📸 GERÇEK KANTAR &amp; BARKOD OTOMASYON EKRANLARI (İNCELEMEK İÇİN RESME TIKLAYIN)", "4 Canlı Görsel", kantar_screens)
     elif "adaptor-ve-guc-kaynagi" in article["slug"]:
