@@ -693,6 +693,11 @@ def build_homepage(articles):
     <title>Sakarya &amp; Adapazarı Otomasyon | GKM Elektrik Mühendislik, PLC/SCADA, Soğuk Hava Otomasyonu</title>
     <meta name="description" content="Sakarya ve Adapazarı merkezli GKM Elektrik: Endüstriyel otomasyon, soğuk hava otomasyonu, Siemens/Beckhoff PLC ve SCADA yazılımı, PCB tasarımı ve IEC 61439 pano imalatı.">
     <meta name="keywords" content="sakarya otomasyon, adapazarı otomasyon, soğuk hava otomasyonu, sakarya elektrik pano imalatı, gökmen elektrik, makine otomasyonu, plc programlama, scada yazılımı, arifiye hendek akyazı otomasyon">
+    <link rel="icon" href="{SITE_URL}/favicon.ico" sizes="any">
+    <link rel="icon" type="image/png" sizes="192x192" href="{SITE_URL}/assets/favicon-192.png">
+    <link rel="icon" type="image/png" sizes="96x96" href="{SITE_URL}/assets/favicon-96.png">
+    <link rel="icon" type="image/png" sizes="48x48" href="{SITE_URL}/assets/favicon-48.png">
+    <link rel="apple-touch-icon" href="{SITE_URL}/assets/apple-touch-icon.png">
     <link rel="canonical" href="{SITE_URL}/">
 
     <!-- OpenGraph / Social Metadata -->
@@ -709,6 +714,7 @@ def build_homepage(articles):
       "@context": "https://schema.org",
       "@type": "LocalBusiness",
       "name": "Gökmen Elektrik & Mühendislik Otomasyon Sistemleri",
+      "logo": "{SITE_URL}/assets/favicon-192.png",
       "image": "{SITE_URL}/assets/ots_soguk_hava_deposu_otomasyonu.webp",
       "telephone": "+90 537 702 99 54",
       "url": "{SITE_URL}",
@@ -1340,6 +1346,9 @@ def build_category_page(cat_key, articles):
     <meta name="description" content="{cat_info['desc']}">
     <meta name="keywords" content="{cat_info['title']}, sakarya otomasyon, adapazarı otomasyon, gkm elektrik, sakarya plc scada, endüstriyel pano imalatı">
     <meta property="og:image" content="{SITE_URL}/{cat_info['img']}">
+    <link rel="icon" href="{SITE_URL}/favicon.ico" sizes="any">
+    <link rel="icon" type="image/png" sizes="192x192" href="{SITE_URL}/assets/favicon-192.png">
+    <link rel="apple-touch-icon" href="{SITE_URL}/assets/apple-touch-icon.png">
     <link rel="canonical" href="{SITE_URL}/{cat_key}/">
     <script type="application/ld+json">
     {{
@@ -1856,6 +1865,9 @@ def build_article_page(article, all_discussions):
     <title>{article['title']} | GKM Elektrik &amp; Mühendislik</title>
     <meta name="description" content="{article['summary']}">
     <meta name="keywords" content="{article['title']}, {article.get('category_title', 'Otomasyon')}, sakarya otomasyon, adapazarı otomasyon, soğuk hava otomasyonu, plc scada, gkm elektrik">
+    <link rel="icon" href="{SITE_URL}/favicon.ico" sizes="any">
+    <link rel="icon" type="image/png" sizes="192x192" href="{SITE_URL}/assets/favicon-192.png">
+    <link rel="apple-touch-icon" href="{SITE_URL}/assets/apple-touch-icon.png">
     <link rel="canonical" href="{SITE_URL}/rehber/{article['slug']}/">
 
     <!-- Security Headers -->
@@ -2385,6 +2397,9 @@ def compile_site():
         f.write("google-site-verification: googleceb8f1f96e0d3c24.html")
     with open(os.path.join(DIST_DIR, "a7f9c2e4b8d14f6a9c3e5b7d2a4f6c8e.txt"), "w", encoding="utf-8") as f:
         f.write("a7f9c2e4b8d14f6a9c3e5b7d2a4f6c8e")
+    fav_src = os.path.join(ASSETS_DIR, "favicon.ico")
+    if os.path.exists(fav_src):
+        shutil.copy2(fav_src, os.path.join(DIST_DIR, "favicon.ico"))
 
     # 9. Mirror to /docs for GitHub Pages
     if os.path.exists(DOCS_DIR):
