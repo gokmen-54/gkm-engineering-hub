@@ -1699,7 +1699,7 @@ def build_article_page(article, all_discussions):
     elif "kantar-ve-tartim-otomasyonu" in article["slug"]:
         article_og_img = "assets/ozsekerci-kantar-tartim-otomasyonu-scada.webp"
         kantar_screens = [
-            ("ozsekerci-kantar-tartim-otomasyonu-scada.webp", "1. Gökmen Kantar & Tartım Otomasyonu V2.4 PRO", "Teraziden RS-232/TCP üzerinden canlı kilo çekme, brüt-dara-net hesabı, firma bazlı kayıt ve geçmiş tartım tablosu."),
+            ("ozsekerci-kantar-tartim-otomasyonu-scada.webp", "1. Özşekerci Gıda — Kantar Otomasyon Sistemi (Profesyonel Sürüm)", "1. Tartım (Giriş), 2. Tartım (Çıkış & Fiş Bas), Dara Kontrolleri, Seri Sniffer ve Kantar İçinde Bekleyen Araçlar canlı takip ekranı."),
             ("mayteks-tekstil-kantar-etiket-otomasyonu.webp", "2. Terazi Okuma & Otomatik Termal Barkod Etiket Sistemi", "Kantar sabitlendiğinde (stabil) otomatik kayıt alıp Argox/Zebra yazıcıdan barkodlu ürün/top etiketi basan masaüstü yazılımı.")
         ]
         field_gallery_html = render_zoom_gallery("📸 GERÇEK KANTAR &amp; BARKOD OTOMASYON EKRANLARI (İNCELEMEK İÇİN RESME TIKLAYIN)", "2 Canlı Ekran", kantar_screens)
