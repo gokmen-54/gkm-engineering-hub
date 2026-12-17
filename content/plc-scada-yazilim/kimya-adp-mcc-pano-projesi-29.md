@@ -12,32 +12,14 @@ cta_headline: "Kimya ve Proses Tesislerinde Otomasyon veya Pano Projeniz mi Var?
 cta_text: "GKM Elektrik uzman mühendis kadrosuyla projenizin elektrik şeması, pano imalatı ve yazılım devreye alma süreçlerini anahtar teslim üstlenir. WhatsApp'tan danışın."
 ---
 
-## Endüstriyel Saha Standartları ve Mühendislik Yaklaşımı
+## Kimya ve Proses Tesislerinde IEC 61439 Tip Testli Ana Dağıtım (ADP) ve MCC Pano Projelendirmesi
 
-Bu teknik rehber, **GKM Elektrik & Mühendislik** saha tecrübeleri, Türk sanayisindeki fiili fabrika uygulamaları ve uluslararası mühendislik standartları (IEC 61439, ISO 13849, IPC-A-610) doğrultusunda hazırlanmıştır.
+Kimya ve Proses Tesislerinde üretim verimliliğini artıran, duruş sürelerini sıfıra indiren ve uluslararası endüstriyel normlara uygun teknik mühendislik ve otomasyon çözümleri.
 
-Sanayi tesislerinde yaşanan plansız üretim duruşları, yüksek reaktif enerji faturaları ve makine yazılım kararsızlıkları doğru mühendislik analizi ve kaliteli şalt/otomasyon komponentleri ile tamamen önlenebilir.
+Üretim hatlarında Plansız duruşların ve pano içi ark arızalarının en büyük nedeni; ısınma hesabı yapılmamış bara kesitleri, zayıf klemens bağlantıları ve dokümantasyonsuz dağınık kablo montajıdır.
 
----
+### IEC 61439 Standartlarında Gelişmiş Pano İmalatı Sürecimiz
 
-### Temel Tasarım ve Uygulama Kriterleri:
-
-1. **Uluslararası Standartlara Tam Uyum:**
-   Panolarda IEC 61439 tip testli hücre yapısı, klemenslerde yay baskılı titreşime dayanıklı bağlantılar, yazılımda ise IEC 61131-3 SCL programlama disiplini.
-
-2. **Termal ve Elektromanyetik Uyumluluk (EMC/EMI):**
-   Servo sürücü ve motor kablolarında 360 derece zırh topraklaması, kontrol sinyalleri ile güç kabloları arasında minimum 20 cm ayırma mesafesi ve pano içi zorlamalı fanlı/klimalı havalandırma.
-
-3. **Gözlemlenebilirlik ve Hızlı Arıza Teşhisi:**
-   SCADA ve operatör panellerinde (HMI) operatörü doğrudan arızalı sensör ve sigortaya yönlendiren Türkçe alarm ağacı ve olay günlüğü (event logger).
-
----
-
-### GKM Elektrik İle Projelendirme Süreci:
-
-- **1. Saha ve Keşif Analizi:** Tesisinizde veya makinenizde motor güçleri, I/O listesi ve haberleşme gereksinimleri yerinde tespit edilir.
-- **2. EPLAN Projelendirme & Şematik Çizim:** Tüm pano ve kablaj şemaları uluslararası normlarda çizilerek onayınıza sunulur.
-- **3. Atölye İmalatı & Fabrika Kabul Testi (FAT):** Tip testli karkaslarda montajı tamamlanan panolar gerilim ve fonksiyon testlerinden geçirilir.
-- **4. Saha Devreye Alma (SAT) & 7/24 Teknik Destek:** Uzman otomasyon ekibimiz hattı sahada devreye alır ve operatör eğitimlerini tamamlar.
-
-> **Mühendislik Tavsiyesi:** Projelerinizde revizyon maliyetlerini düşürmek için mutlaka gerber, EPLAN veya tek hat şemanızı önceden mühendislerimize inceletiniz.
+1. **EPLAN Projelendirme & Kısa Devre / Termal Hesap:** Tesis Müdürleri, Fabrika Bakım Şefleri ve Makine İmalatçıları için tüm tek hat, kumanda ve yerleşim şemaları uluslararası normlarda çizilir; bara akım yoğunluğu ve pano içi soğutma debisi doğrulanır.
+2. **Tip Testli Karkas & Form 4b Bölümlendirme:** Çekmeceli MCC ve Ana Dağıtım Panolarında (ADP) yüksek kısa devre dayanımı ve güvenli müdahale bölmeleri uygulanır.
+3. **Fabrika Kabul Testi (FAT) & Etiketli Teslimat:** Her kablo ucu yüksüklü ve numaralıdır; pano sevk edilmeden önce gerilim, izolasyon (Megger) ve fonksiyon testlerinden geçirilir.

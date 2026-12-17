@@ -12,18 +12,14 @@ cta_headline: "Makinanızın CE ve Emniyet Uyumluluğu İçin Destek mi Gerekiyo
 cta_text: "GKM Elektrik ISO 13849-1 standartlarına uygun emniyet devresi projelendirmesi ve SISTEMA hesaplamalarını anahtar teslim yapar. Projenizi danışın."
 ---
 
+## ISO 13849-1 Standardına Göre Makine Emniyet Devresi Tasarımı: Performance Level (PLr) ve SIL Hesabı
 
-## Endüstriyel Mühendislik ve Uygulama Kriterleri
+Pres, robot hücresi ve ambalaj hatlarında acil stop, ışık bariyeri ve çift kanal emniyet rölesi mimarisi ile SISTEMA üzerinde PL ve SIL doğrulama rehberi.
 
-Fabrika ve makine sahalarında uygulanan elektrik ve otomasyon projelerinde standartlara tam uyum, işletme güvenliği ve kesintisiz çalışma esastır. 
+Mekanik kam, zincir veya klasik asenkron tahrikli makinelerde ürün değişimi uzun sürer, yüksek hızda senkron kayması oluşur ve fire oranı artar.
 
-**GKM Elektrik & Mühendislik**, Sakarya, Kocaeli ve Marmara Bölgesi başta olmak üzere Türkiye genelinde endüstriyel tesisler, makine imalatçıları ve teknoloji firmaları için anahtar teslim projeler üretmektedir.
+### Gelişmiş Servo, PLC & Makine Otomasyon Mimari Avantajlarımız
 
----
-
-## Temel Mühendislik Standartlarımız
-
-1. **Elektriksel Güvenlik ve Tip Testi (IEC 61439-1/2):** Panolarımızda kısa devre dayanımı, sıcaklık artış hesapları ve dielektrik izolasyon testleri eksiksiz uygulanır.
-2. **Endüstriyel Yazılım Güvenilirliği (IEC 61131-3):** PLC ve SCADA yazılımlarımız temiz kod mimarisi, hata yakalama rutinleri ve kapsamlı alarm hiyerarşisi ile teslim edilir.
-3. **Dokümantasyon ve EPLAN:** Her projenin EPLAN P8 elektrik projeleri, klemens planları ve malzeme listeleri müşteriye eksiksiz devredilir.
-
+1. **Elektronik Kam & Çok Eksenli Senkronizasyon:** EtherCAT / PROFINET üzerinden milisaniye altı (1 ms) çevrim hızıyla uçan testere, boy kesim ve döner bıçak senkronizasyonu kurulur.
+2. **Touch Probe / Fast DI Enkoder Kalibrasyonu:** Fotosel ve enkoder sinyalleri doğrudan servo sürücü donanım girişinden yakalanarak milimetrik kesim hassasiyeti elde edilir.
+3. **ISO 13849-1 Emniyet & Türkçe HMI Reçete Ekranı:** Çift kanallı acil stop/ışık bariyeri güvenliği ve operatörün tek tuşla ürün değiştirebildiği reçete arayüzüyle Makine İmalatçıları & İş Güvenliği Mühendisleri için maksimum üretim hızı sağlanır.

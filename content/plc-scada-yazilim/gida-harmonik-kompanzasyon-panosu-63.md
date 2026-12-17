@@ -12,38 +12,14 @@ cta_headline: "Gıda ve İçecek Üretim Tesislerinde Otomasyon veya Pano Projen
 cta_text: "GKM Elektrik uzman mühendis kadrosuyla projenizin elektrik şeması, pano imalatı ve yazılım devreye alma süreçlerini anahtar teslim üstlenir. WhatsApp'tan danışın."
 ---
 
+## Gıda ve İçecek Üretim Tesislerinde 189 Hz %7 De-Tuned Reaktörlü Harmonik Kompanzasyon Panosu İmalatı
 
-## Reaktif Güç ve Harmonik Rezonansın Tehlikeleri
+Gıda ve İçecek Üretim Tesislerinde üretim verimliliğini artıran, duruş sürelerini sıfıra indiren ve uluslararası endüstriyel normlara uygun teknik mühendislik ve otomasyon çözümleri.
 
-Modern fabrikalarda inverterler (VFD motor sürücüleri), indüksiyon ocakları, UPS kesintisiz güç kaynakları ve LED aydınlatmalar gibi non-lineer yükler şebekeden saf sinüs şeklinde akım çekmez. Bu durum şebekede **3., 5., 7., 11. ve 13. harmonik akımlarının** oluşmasına sebep olur.
+Sanayi tesislerinde inverter (VFD), UPS ve kaynak makinelerinin oluşturduğu akım harmonikleri standart kondansatörleri kısa sürede şişirir; devre dışı kalan kademeler ise ay sonunda yüksek **endüktif (%20)** veya **kapasitif (%15)** reaktif güç cezasına yol açar.
 
-Klasik (filtresiz) kompanzasyon panolarında kullanılan kondansatörler, şebeke trafosunun endüktansı ile belirli bir harmonik frekansında (çoğunlukla 5. harmonik olan 250 Hz civarında) **paralel rezonansa** girer. Rezonans anında:
-- Gerilim dalgası aşırı bozulur,
-- Kondansatörler aşırı ısınır, şişer veya patlar,
-- Elektronik kartlar, PLC'ler ve sensörler arızalanır,
-- Faturada yüksek endüktif/kapasitif cezalar yazılır.
+### Gelişmiş Harmonik Filtreli Kompanzasyon & İzleme Çözümümüz
 
----
-
-## De-Tuned (Harmonik Filtreli) Kompanzasyon Çözümü
-
-GKM Elektrik olarak ürettiğimiz kompanzasyon panolarında, her kondansatör kademesinin önüne seri olarak **De-Tuned Harmonik Filtre Reaktörü** yerleştirilir.
-
-### Neden %7 (189 Hz) Reaktör?
-- Şebeke temel frekansı: 50 Hz.
-- Şebekede en tehlikeli harmonik: 5. harmonik (250 Hz).
-- Rezonans frekansı: fr = 50 / sqrt(p) = 50 / sqrt(0.07) ≈ 189 Hz.
-
-Rezonans frekansı (189 Hz), sistemdeki hiçbir harmonik frekansıyla (150 Hz, 250 Hz, 350 Hz) çakışmadığı için sistem rezonansa giremez. 189 Hz'in üzerindeki tüm frekanslarda sistem **endüktif** davrandığından, kondansatörler harmonik akımlarından korunur.
-
----
-
-## Tristörlü (Hızlı) Kompanzasyon Ne Zaman Gereklidir?
-
-Punta kaynak makineleri, presler, asansörler ve vinçler gibi yüklerin saniyeler içinde devreye girip çıktığı dinamik tesislerde mekanik kontaktörler yetersiz kalır (kontaktör çekme süresi 100-200 ms, deşarj süresi ise dakikalar alır).
-
-**Tristörlü dinamik kompanzasyon panolarımız:**
-- Sıfır geçişli (Zero-Crossing) anahtarlama yapar.
-- Şebekeye ark ve darbe bindirmeden **20 milisaniye (1 periyot)** içinde devreye girip çıkar.
-- Sonsuz anahtarlama ömrü sunar ve reaktif cezayı kesin olarak sıfırlar.
-
+1. **%7 / %14 De-Tuned Harmonik Filtre Reaktörleri:** 189 Hz / 134 Hz reaktörlü tasarım ile rezonans riski ortadan kaldırılır ve kondansatör ömrü katlanır.
+2. **Hızlı Tristörlü & SVC Kademe Kontrolü:** Kaynak, pres ve vinç gibi milisaniyelik yük değişimlerinde kontaktör gecikmesi olmadan anlık reaktif dengeleme yapılır.
+3. **Canlı Reaktif Ceza Erken Uyarı Sistemi:** Güç faktörü (PF) 0.980 hedefinin altına indiğinde sistem ceza gelmeden önce bakım ekibini uyarır (Tesis Müdürleri, Fabrika Bakım Şefleri ve Makine İmalatçıları için tam fatura koruması).

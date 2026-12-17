@@ -420,27 +420,28 @@ def markdown_to_html(md):
             code_buffer.append(line)
             continue
 
+        def fmt_inline(s):
+            s = re.sub(r"\*\*(.*?)\*\*", r"<strong class='font-black text-slate-900'>\1</strong>", s)
+            return re.sub(r"`(.*?)`", r"<code class='bg-slate-100 text-sky-700 font-mono text-xs px-1.5 py-0.5 rounded border border-slate-200'>\1</code>", s)
+
         # Headings
         if line.startswith("### "):
-            html_lines.append(f'<h3 class="text-xl font-black text-slate-900 mt-8 mb-3 flex items-center gap-2"><span class="w-2 h-2 rounded-full bg-sky-500"></span>{line[4:].strip()}</h3>')
+            html_lines.append(f'<h3 class="text-xl font-black text-slate-900 mt-8 mb-3 flex items-center gap-2"><span class="w-2 h-2 rounded-full bg-sky-500"></span>{fmt_inline(line[4:].strip())}</h3>')
         elif line.startswith("## "):
-            html_lines.append(f'<h2 class="text-2xl sm:text-3xl font-black text-slate-950 mt-10 mb-4 pb-2 border-b border-slate-200">{line[3:].strip()}</h2>')
+            html_lines.append(f'<h2 class="text-2xl sm:text-3xl font-black text-slate-950 mt-10 mb-4 pb-2 border-b border-slate-200">{fmt_inline(line[3:].strip())}</h2>')
         elif line.startswith("# "):
-            html_lines.append(f'<h1 class="text-3xl sm:text-4xl font-black text-slate-950 mb-6">{line[2:].strip()}</h1>')
+            html_lines.append(f'<h1 class="text-3xl sm:text-4xl font-black text-slate-950 mb-6">{fmt_inline(line[2:].strip())}</h1>')
         elif line.startswith("> "):
-            html_lines.append(f'<blockquote class="border-l-4 border-sky-500 bg-sky-50/70 text-slate-800 p-4 my-6 rounded-r-2xl text-sm font-medium leading-relaxed italic">{line[2:].strip()}</blockquote>')
+            html_lines.append(f'<blockquote class="border-l-4 border-sky-500 bg-sky-50/70 text-slate-800 p-4 my-6 rounded-r-2xl text-sm font-medium leading-relaxed italic">{fmt_inline(line[2:].strip())}</blockquote>')
         elif line.startswith("- "):
-            html_lines.append(f'<li class="text-slate-700 text-sm sm:text-base leading-relaxed ml-4 list-disc mb-1.5">{line[2:].strip()}</li>')
+            html_lines.append(f'<li class="text-slate-700 text-sm sm:text-base leading-relaxed ml-4 list-disc mb-1.5">{fmt_inline(line[2:].strip())}</li>')
         elif re.match(r"^\d+\.\s", line):
             content = re.sub(r"^\d+\.\s", "", line)
-            html_lines.append(f'<li class="text-slate-700 text-sm sm:text-base leading-relaxed ml-4 list-decimal mb-1.5">{content.strip()}</li>')
+            html_lines.append(f'<li class="text-slate-700 text-sm sm:text-base leading-relaxed ml-4 list-decimal mb-1.5">{fmt_inline(content.strip())}</li>')
         elif line.strip() == "":
             html_lines.append('<div class="h-3"></div>')
         else:
-            p_text = line
-            p_text = re.sub(r"\*\*(.*?)\*\*", r"<strong class='font-black text-slate-900'>\1</strong>", p_text)
-            p_text = re.sub(r"`(.*?)`", r"<code class='bg-slate-100 text-sky-700 font-mono text-xs px-1.5 py-0.5 rounded border border-slate-200'>\1</code>", p_text)
-            html_lines.append(f'<p class="text-slate-700 text-sm sm:text-base leading-relaxed mb-4">{p_text}</p>')
+            html_lines.append(f'<p class="text-slate-700 text-sm sm:text-base leading-relaxed mb-4">{fmt_inline(line)}</p>')
 
     return "\n".join(html_lines)
 

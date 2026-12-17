@@ -12,18 +12,14 @@ cta_headline: "Tip Testli Çekmeceli Pano İmalatında Çözüm Ortağınız"
 cta_text: "Uluslararası tip testli pano karkaslarımız ve orijinal şalt ekipmanlarımızla projenizi anahtar teslim üretiyoruz."
 ---
 
+## IEC 61439-2 Form 4b Standardında Çekmeceli MCC Panosu Tasarım ve İmalat Kriterleri
 
-## Endüstriyel Mühendislik ve Uygulama Kriterleri
+Kesintisiz üretim yapan çimento, cam ve kimya tesislerinde enerjiyi kesmeden çekmece modülü değiştirme, dahili ark koruması ve bara boyutlandırma.
 
-Fabrika ve makine sahalarında uygulanan elektrik ve otomasyon projelerinde standartlara tam uyum, işletme güvenliği ve kesintisiz çalışma esastır. 
+Üretim hatlarında Plansız duruşların ve pano içi ark arızalarının en büyük nedeni; ısınma hesabı yapılmamış bara kesitleri, zayıf klemens bağlantıları ve dokümantasyonsuz dağınık kablo montajıdır.
 
-**GKM Elektrik & Mühendislik**, Sakarya, Kocaeli ve Marmara Bölgesi başta olmak üzere Türkiye genelinde endüstriyel tesisler, makine imalatçıları ve teknoloji firmaları için anahtar teslim projeler üretmektedir.
+### IEC 61439 Standartlarında Gelişmiş Pano İmalatı Sürecimiz
 
----
-
-## Temel Mühendislik Standartlarımız
-
-1. **Elektriksel Güvenlik ve Tip Testi (IEC 61439-1/2):** Panolarımızda kısa devre dayanımı, sıcaklık artış hesapları ve dielektrik izolasyon testleri eksiksiz uygulanır.
-2. **Endüstriyel Yazılım Güvenilirliği (IEC 61131-3):** PLC ve SCADA yazılımlarımız temiz kod mimarisi, hata yakalama rutinleri ve kapsamlı alarm hiyerarşisi ile teslim edilir.
-3. **Dokümantasyon ve EPLAN:** Her projenin EPLAN P8 elektrik projeleri, klemens planları ve malzeme listeleri müşteriye eksiksiz devredilir.
-
+1. **EPLAN Projelendirme & Kısa Devre / Termal Hesap:** Elektrik Proje Mühendisleri & Ağır Sanayi Tesis Şefleri için tüm tek hat, kumanda ve yerleşim şemaları uluslararası normlarda çizilir; bara akım yoğunluğu ve pano içi soğutma debisi doğrulanır.
+2. **Tip Testli Karkas & Form 4b Bölümlendirme:** Çekmeceli MCC ve Ana Dağıtım Panolarında (ADP) yüksek kısa devre dayanımı ve güvenli müdahale bölmeleri uygulanır.
+3. **Fabrika Kabul Testi (FAT) & Etiketli Teslimat:** Her kablo ucu yüksüklü ve numaralıdır; pano sevk edilmeden önce gerilim, izolasyon (Megger) ve fonksiyon testlerinden geçirilir.

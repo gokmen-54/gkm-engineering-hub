@@ -12,18 +12,14 @@ cta_headline: "Piyasada Bulamadığınız Özel Bir Kontrol Kartına mı İhtiya
 cta_text: "İhtiyacınız olan giriş/çıkış ve haberleşme gereksinimlerini WhatsApp'tan iletin; şematikten seri üretime kadar anahtar teslim elektronik çözüm üretelim."
 ---
 
+## STM32 ARM Cortex-M Serisi ile Endüstriyel Dijital I/O ve RS-485 Modbus RTU Tasarımı
 
-## Endüstriyel Mühendislik ve Uygulama Kriterleri
+Optokuplör izolasyonlu 24V dijital girişler, transistörlü korumalı çıkışlar ve galvanik izoleli RS-485 haberleşme portu içeren STM32F4/G0 tabanlı özel mikrodenetleyici kart geliştirme aşamaları.
 
-Fabrika ve makine sahalarında uygulanan elektrik ve otomasyon projelerinde standartlara tam uyum, işletme güvenliği ve kesintisiz çalışma esastır. 
+Endüstriyel ortamlarda çalışan elektronik kontrol kartları; kontaktör arkları, motor sürücü gürültüsü (EMI) ve yüksek akım geçişleri nedeniyle sahada kilitlenebilir veya yanabilir.
 
-**GKM Elektrik & Mühendislik**, Sakarya, Kocaeli ve Marmara Bölgesi başta olmak üzere Türkiye genelinde endüstriyel tesisler, makine imalatçıları ve teknoloji firmaları için anahtar teslim projeler üretmektedir.
+### Endüstriyel Donanım & Çok Katmanlı PCB Tasarım Standartlarımız
 
----
-
-## Temel Mühendislik Standartlarımız
-
-1. **Elektriksel Güvenlik ve Tip Testi (IEC 61439-1/2):** Panolarımızda kısa devre dayanımı, sıcaklık artış hesapları ve dielektrik izolasyon testleri eksiksiz uygulanır.
-2. **Endüstriyel Yazılım Güvenilirliği (IEC 61131-3):** PLC ve SCADA yazılımlarımız temiz kod mimarisi, hata yakalama rutinleri ve kapsamlı alarm hiyerarşisi ile teslim edilir.
-3. **Dokümantasyon ve EPLAN:** Her projenin EPLAN P8 elektrik projeleri, klemens planları ve malzeme listeleri müşteriye eksiksiz devredilir.
-
+1. **4/6-Katmanlı EMC Korumalı Stackup & Topraklama:** Kesintisiz referans GND düzlemi, diferansiyel empedans kontrolü ve TVS/ESD koruma diyotları ile saha gürültüsüne tam bağışıklık sağlanır.
+2. **Yüksek Akım & Termal Yönetim (IPC-2152):** Güç yollarında kalın bakır, thermal via dizilimi ve geniş soğutma adalarıyla sıcaklık artışı kontrol altında tutulur.
+3. **Opto-İzoleli I/O & Saha Haberleşmesi:** STM32/ARM tabanlı kartlarda RS-485 Modbus ve CAN-Bus hatları izole edilerek CPU güvenliği korunur (Elektronik Ar-Ge Mühendisleri & Donanım Girişimcileri için seri üretime hazır Gerber/BOM teslimi).
