@@ -1,6 +1,6 @@
 ---
-title: "Tekstil Fabrika ve Boyahane Üretim Takip Sistemi: Dijital Refakat Kartı, Boya Reçetesi ve Barkodlu Parti Takibi"
-summary: "Tekstil boyahane ve terbiye fabrikaları için otomatik kimyasal reçete hesabı, flotte oranı, fular-ram parametreleri ve barkod/QR kodlu dijital refakat kartı üretim takip yazılımı."
+title: "Tekstil Üretim Takip Programı: Ham Kumaş Girişi, Refakat Kartı, Boya Reçetesi ve Barkodlu Sevkiyat"
+summary: "Tekstil fabrikalarında ham depo stok karışıklığı, kaybolan refakat kartı ve hatalı top tartımını bitiren gerçek üretim takip programı. Mobil erişim, barkod ve canlı makine takibi."
 category: "makine-otomasyonu"
 category_title: "Makine Otomasyonu"
 slug: "tekstil-boyahane-uretim-takip-yazilimi-refakat-karti-recete-sistemi"
@@ -12,17 +12,17 @@ cta_headline: "Tekstil Fabrikanız İçin Özel Üretim & Reçete Takip Yazılı
 cta_text: "Boyahane refakat kartı, otomatik kimyasal tartım ve barkodlu parti takip sistemini işletmenize özel kuruyoruz. Canlı demo ve teklif alın."
 ---
 
-## Tekstil Boyahane ve Terbiye Tesislerinde Dijital Refakat Kartı & Üretim Takibi
+## Tekstil Fabrikasında Üretim Neden Tıkanır, Nasıl Hızlanır?
 
-Tekstil boyahanelerinde manuel kağıt refakat kartları, hatalı kimyasal tartımlar ve kaybolan parti fişleri yüksek reprocess (yeniden boyama) maliyetine yol açar. **GKM Elektrik & Mühendislik** tarafından geliştirilen dijital refakat kartı ve boya reçetesi sistemi, laboratuvardan fular-ram ve rolik sarım hattına kadar tüm süreci tek ekrandan yönetir.
+Tekstil işletmelerinde en büyük zaman ve para kaybı; **ham kumaş deposunda ne kadar kullanılabilir stok kaldığının bilinmemesi**, el yazısı refakat kartlarının okunmaması ve sevkiyatta eksik/yanlış top gönderilmesidir.
 
-### Öne Çıkan Yazılım Modülleri
+### Gerçek Sahada Çalışan Çözüm Adımları
 
-1. **Otomatik Boya Reçetesi & Kimyasal Tartım Hesabı:**
-   Parti ağırlığı (ör. 500 kg) ve flotte oranı (ör. 1:8 = 4000 L su) girildiğinde Glauber tuzu, soda, ıslatıcı ve reaktif boyar madde miktarları gram/kilogram hassasiyetinde otomatik hesaplanır.
+1. **Sorun: "Depoda hangi müşterinin kaç top, kaç kilo ham kumaşı kaldı belli değil."**
+   - **Çözüm:** Ham kumaş irsaliyesi girildiği anda kalan kullanılabilir stok (%50 / %70 gibi) ve açılan partiler anlık görünür; tek tıkla yeni parti ve refakat kartı açılır.
 
-2. **Gerçek Boyahane Formatında A4 Refakat Kartı & Barkod:**
-   Müşteri, parti no, ham/finish en-gramaj, pus/fein, fular-ram sıkma basıncı (Bar / Pick-Up %) ve Pad-Termosol fikse sıcaklıkları tek tıkla A4 refakat kartı ve barkodlu fiş olarak yazdırılır.
+2. **Sorun: "Kağıt refakat kartı boyahanede ıslanıyor, yırtılıyor, barkod okunmuyor."**
+   - **Çözüm:** Fular-Ram sıkma basıncı, Pad-Termosol fikse ısısı ve reçete bilgileriyle birlikte barkodlu/QR kodlu temiz A4 refakat kartı üretilir; 5 barkod cihazı ve cep telefonundan anında okutulur.
 
-3. **Kantar, Terazi & Rolik Sarım Entegrasyonu:**
-   Kumaş top tartımları RS-232 / TCP üzerinden kantar yazılımından otomatik çekilir, Argox/Zebra barkod yazıcıdan anında top etiketi basılır.
+3. **Sorun: "Müşteri arayıp malım ne zaman çıkıyor dediğinde net cevap veremiyoruz."**
+   - **Çözüm:** Canlı üretim ekranından müşterinin tüm partilerini (Zorlu, Koton, Mavi vb. bazlı) saniyeler içinde görüp kesin teslim saati verirsiniz.

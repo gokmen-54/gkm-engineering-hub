@@ -1,6 +1,6 @@
 ---
-title: "Endüstriyel Adaptör ve Güç Kaynağı Test Sistemi: Seri Port, Akım-Gerilim Ölçümü ve Otomatik Kalite Kontrol Yazılımı"
-summary: "Elektronik üretim hatları için akım/voltaj yük testi, 24V aşırı voltaj MOSFET koruması, vardiya raporlama ve anlık PASS/FAIL kalite kontrol test cihazı ve yazılımı."
+title: "Adaptör ve Güç Kaynağı Test Cihazı: Üretim Hattında Arızalı Ürünü Anında Ayıklayan Otomatik Test Sistemi"
+summary: "9W/12W adaptör ve güç kaynağı üretiminde yük altında voltaj/akım ölçen, 24V aşırı voltajda devreyi koruyan ve PASS/FAIL sonucu veren otomatik kalite kontrol test yazılımı."
 category: "pcb-elektronik-tasarim"
 category_title: "PCB & Elektronik Tasarım"
 slug: "adaptor-ve-guc-kaynagi-otomatik-test-cihazi-yazilimi"
@@ -12,17 +12,14 @@ cta_headline: "Üretim Hattınıza Özel Donanım + Test Yazılımı Yaptırın"
 cta_text: "Adaptör, LED sürücü, PCB kart ve güç kaynakları için sensörlü otomatik test istasyonu ve masaüstü raporlama yazılımı geliştiriyoruz."
 ---
 
-## Seri Üretim Hatları İçin Donanım + Masaüstü Adaptör Test Sistemi
+## Üretim Hattında Hızlı ve Güvenli Adaptör Kalite Kontrolü
 
-Güç kaynağı, adaptör ve LED sürücü imalatında her ürünün yük altında voltaj kararlılığı, akım çekişi ve kısa devre/aşırı voltaj davranışının operatör hatası olmadan doğrulanması gerekir. **GKM Elektrik & Mühendislik**, seri port (COM) üzerinden haberleşen sensörlü test donanımını ve masaüstü kalite kontrol yazılımını anahtar teslim geliştirir.
+Elektronik üretiminde ürünlerin multimetre ile tek tek elle ölçülmesi hem çok yavaştır hem de yanlış voltaj takıldığında test kartlarının yanmasına yol açar.
 
-### Teknik Mimari ve Koruma Katmanları
+### Sorun & Çözüm
 
-1. **Canlı Yük Testi ve Otomatik PASS / FAIL Kararı:**
-   Taş direnç / elektronik yük üzerinden geçen akım (ör. 1.46A) ve bara gerilimi (10.32V / 9W sınıfı) INA219 hassas akım-gerilim sensörü ile okunur; tolerans içindeyse ekranda anında **PASS (GEÇTİ)** sonucu verilir.
+1. **Sorun: "Test sırasında yanlışlıkla 24V adaptör takılınca cihaz ve sensörler yanıyor."**
+   - **Çözüm:** Sistem 17V üstü aşırı voltajı mikrosaniyede algılayıp MOSFET yükünü keser (`0.00A`) ve ekranda **24V KORUMA** uyarısı vererek donanımı korur.
 
-2. **24V Aşırı Voltaj Tespiti & MOSFET Donanım Koruması:**
-   Test istasyonuna yanlışlıkla yüksek voltajlı (ör. 24V) adaptör bağlandığında devre anında korumaya alınır, MOSFET yükü tetiklenmez (0.00A) ve ölçüm kartları yanmaktan korunur.
-
-3. **Operatör, Vardiya ve Seri Port Telemetri Kaydı:**
-   Her test operatör kodu, vardiya ve canlı COM port günlüğü ile veritabanına işlenir.
+2. **Sorun: "Operatör sağlam ve arızalı ürünü karıştırabiliyor."**
+   - **Çözüm:** Yük altında akım ve voltaj toleransı otomatik ölçülür; operatörün ekranında net yeşil **PASS (GEÇTİ)** veya kırmızı hata uyarısı çıkar, her test vardiya ve operatör bazlı kaydedilir.

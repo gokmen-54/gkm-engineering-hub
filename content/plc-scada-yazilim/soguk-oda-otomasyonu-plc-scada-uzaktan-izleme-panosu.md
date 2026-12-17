@@ -1,6 +1,6 @@
 ---
-title: "Soğuk Oda Otomasyonu: PLC & SCADA Kontrollü Merkezi İzleme, Kompresör Kaskad ve HACCP Sıcaklık Takip Sistemleri"
-summary: "Soğuk oda otomasyonu ile et, süt, meyve ve donuk muhafaza odalarında %30'a varan enerji tasarrufu, akıllı defrost, SMS/WhatsApp arıza alarmı ve 7/24 HACCP sıcaklık kaydı."
+title: "Soğuk Oda Otomasyonu ve Sıcaklık Takip Sistemi: %30 Elektrik Tasarrufu & Anlık Arıza Alarmı"
+summary: "Soğuk odalarda yüksek elektrik faturasını düşüren, gece kompresör arızasında mal bozulmasını önleyen telefon/WhatsApp alarmlı soğuk oda otomasyon panosu ve SCADA sistemi."
 category: "plc-scada-yazilim"
 category_title: "PLC & SCADA Yazılım"
 slug: "soguk-oda-otomasyonu-plc-scada-uzaktan-izleme-panosu"
@@ -12,20 +12,14 @@ cta_headline: "Soğuk Oda Otomasyonu & SCADA Panosu İçin Anahtar Teslim Teklif
 cta_text: "Mevcut veya yeni kurulacak soğuk odalarınız için PLC/SCADA otomasyon panosu, akıllı defrost yazılımı ve uzaktan alarm sistemi projelendiriyoruz."
 ---
 
-## Soğuk Oda Otomasyonu Neden Standart Termostatlardan Üstündür?
+## Soğuk Odalarda Gece Mal Bozulması ve Yüksek Elektrik Faturası Sorununa Son
 
-Et, süt, meyve-sebze ve donuk muhafaza tesislerinde (+4°C ve -18°C / -24°C) klasik dijital termostatlarla çalıştırılan soğutma grupları yüksek demeraj akımı, gereksiz defrost çevrimleri ve fark edilmeyen sıcaklık sapmaları nedeniyle hem elektrik faturasını şişirir hem de ürün bozulma riski doğurur.
+Et, süt, meyve ve donuk gıda depolarında gece yarısı kapının açık kalması, kompresörün termik atması veya elektrik fazının düşmesi sabaha kadar tonlarca ürünün bozulmasına neden olabilir.
 
-### Sistem Özellikleri ve Kazanımlar
+### Soğuk Oda Otomasyonu Neyi Çözer?
 
-1. **Kompresör Kaskad & Eşit Yaşlandırma Kontrolü:**
-   PLC üzerinden kompresörler çalışma saatine göre otomatik sırayla devreye alınır; inverter/VFD sürücülü sistemlerde soğutma yüküne göre oransal devir kontrolü sağlanır.
+1. **Sorun: "Elektrik faturası çok yüksek geliyor."**
+   - **Çözüm (Akıllı Defrost & Kaskad):** Gereksiz zaman saatli defrost yerine yalnızca buzlanma oluştuğunda defrost yapılır; kompresörler eşit yaşlandırma ile çalıştırılarak **%22–%30 elektrik tasarrufu** sağlanır.
 
-2. **Talep Bazlı Akıllı Defrost (Buz Çözme):**
-   Zaman saatli kör defrost yerine evaporatör serpantin sıcaklığı ve fark basınç izlenerek yalnızca buzlanma oluştuğunda defrost başlatılır; **%22-%30 arası enerji tasarrufu** elde edilir.
-
-3. **7/24 HACCP Kayıt & Anlık Telefon/SMS/WhatsApp Alarmı:**
-   Kapı açık kalma, yüksek basınç (HP), faz hatası veya sıcaklık limiti aşımında bakım şefine anında alarm gider; tüm veriler HACCP denetimleri için otomatik arşivlenir.
-
-4. **Mevcut Dixell / Carel Cihazlarla Modbus SCADA Entegrasyonu:**
-   Mevcut kontrol cihazlarınız RS-485 Modbus RTU destekliyorsa panonuzu sökmeden hepsini tek bir merkezi SCADA ekranında topluyoruz.
+2. **Sorun: "Gece arıza olunca kimsenin haberi olmuyor, ürünler bozuluyor."**
+   - **Çözüm (7/24 Telefon/SMS/WhatsApp Alarmı):** Sıcaklık yükseldiğinde, yüksek basınç (HP) hatası geldiğinde veya kapı uzun süre açık kaldığında anında cep telefonunuza alarm gelir; tüm sıcaklık geçmişi denetimler için otomatik kaydedilir.

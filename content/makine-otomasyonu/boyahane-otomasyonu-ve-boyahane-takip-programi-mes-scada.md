@@ -1,6 +1,6 @@
 ---
-title: "Boyahane Otomasyonu ve Boyahane Takip Programı (MES v2.5): HT Kazan, Ram Fırını, Rolik Sarım & E-Fatura"
-summary: "Boyahane fabrikaları için canlı SCADA/PLC bağlantılı mal ve süreç takibi, 8 kamaralı Ram fırın izleme, Demaş rolik sarım barkod kontrolü, otomatik boya reçetesi ve 5/10 tevkifatlı E-Fatura yazılımı."
+title: "Boyahane Programı ve Takip Sistemi: Parti Kaybı, Reçete Hatası ve Fason Fatura Sorununa Kesin Çözüm"
+summary: "Boyahanede kumaş partisi nerede kaldı, reçete tutmadı, boya maliyeti kaçtı derdine son! Canlı kazan/ram fırını takibi, rolik sarım barkod ve 5/10 tevkifatlı fatura kesen boyahane programı."
 category: "makine-otomasyonu"
 category_title: "Makine Otomasyonu"
 slug: "boyahane-otomasyonu-ve-boyahane-takip-programi-mes-scada"
@@ -12,24 +12,20 @@ cta_headline: "Boyahaneniz İçin Canlı PLC/SCADA Bağlantılı Takip Programı
 cta_text: "Ham kumaş deposundan HT boya kazanına, Effe Pasha Ram fırınından Demaş rolik sarımsaya ve E-Faturaya kadar tüm boyahanenizi tek ekrandan yönetin."
 ---
 
-## Boyahane Otomasyonu & Kumaş Boyama MES v2.5 Neleri Yönetir?
+## Boyahanede En Çok Para Kaybettiren 4 Sorun ve Net Çözümü
 
-Bir tekstil boyahanesinde kârlılığı belirleyen en kritik unsur; **ham kumaşın depoya girişinden sevkiyat faturasına kadar hiçbir partinin kaybolmaması**, reçete hatalarının sıfırlanması ve makinelerin (HT Boya Kazanları, Ram Fırınları, Rolik Sarım Masaları) boş bekleme sürelerinin azaltılmasıdır.
+Bir tekstil boyahanesinde kârı eriten şey iş azlığı değil; **sahadaki takip kopukluğudur**. Kağıt refakat kartı kaybolduğunda, operatör yanlış reçete tarttığında veya ram fırınında parti beklediğinde hem müşteri güveni sarsılır hem de yeniden boyama (reprocess) maliyeti cebinizden çıkar.
 
-Yukarıdaki gerçek ekran görüntülerinde inceleyebileceğiniz **GKM & MAY-TEKS Boyahane Otomasyon Sistemi**, tüm fabrika operasyonunu tek bir canlı web ve kantar/barkod platformunda toplar:
+### Hangi Sorunu Nasıl Çözüyoruz?
 
-### 1. Canlı Mal & Süreç Takip Portalı (6 Adımlı Parti İzleme)
-- Ham depo stokları (`kg`), HT boyamadaki partiler, Ram fırınındaki kumaşlar, rolik sarımdaki toplar ve sevkiyata hazır mallar anlık özet kartlarda görülür.
-- Her parti (**Ön Kasar & Yıkama → HT Kazan Boyama → Ram Fırın Kurutma → Rolik Sarım & Muayene → Kalite Kontrol → Sevkiyat**) adım adım yeşil/kırmızı/turuncu durum rozetleriyle takip edilir.
+1. **Sorun: "Müşterinin kumaşı şu an hangi kazanda veya hangi aşamada?"**
+   - **Çözüm (Canlı Süreç Portalı):** Telefon açıp ustaya sormadan ekrandan anlık görün: *Ön Kasar → HT Kazan Boyama → Ram Fırın Kurutma → Rolik Sarım → Kalite Kontrol → Sevkiyat*. Hangi partinin nerede beklediği tek bakışta bellidir.
 
-### 2. Marka Bazlı Ram Fırın Parkuru Otomasyon İzleme (HMI)
-- **8 Kamaralı & 6 Kamaralı Ram Fırınları** (`Effe Pasha Stenter` vb.) üzerinde `K-1` ile `K-8` arası tüm kamara sıcaklıkları (`141.5°C`–`168.5°C`), hat hızı, en (`185 cm`), gramaj (`180 g/m²`) ve apre bilgisi canlı olarak izlenir.
-- **Fular-Ram** ve **Termosol Boyama Hesaplayıcıları** ile sıkma verimi ve kimyasal `g/L` hesabı anında yapılır; kuyruktaki parti barkod okutularak fırına alınır.
+2. **Sorun: "Boya reçetesi tutmuyor, kimyasal maliyeti sürekli sapıyor."**
+   - **Çözüm (Otomatik Boya Reçetesi):** 500 kg parti ve 1:8 flotte oranı girildiği anda Glauber tuzu, soda ve boyar madde miktarları otomatik hesaplanır; operatör inisiyatifine bağlı hata sıfırlanır.
 
-### 3. Demaş & Ege Rolik Sarım Kontrol Masaları + Barkod Kiosk
-- `Demaş D-100`, `Demaş Elit-200` ve `Ege Kontrol Masası` istasyonları barkod okuyucu ile doğrudan entegredir.
-- Sarılan top adedi, toplam metraj (`m`) ve net kilo (`kg`) kantar/enkoder verisiyle kaydedilir; tek tıkla **Müşteri Çeki Listesi** yazdırılır.
+3. **Sorun: "Ram fırınında sıcaklık düştü, kumaş bozuldu / rolik sarımda metraj tutmadı."**
+   - **Çözüm (Ram Fırın HMI & Demaş Rolik Sarım Entegrasyonu):** 8 kamaralı Ram fırınının tüm kamara sıcaklıkları (`K-1`..`K-8`) canlı izlenir. Demaş ve Ege rolik sarım masalarında barkod okutulup metraj ve net kilo otomatik yazdırılır.
 
-### 4. Müşteri Ham Kumaş Deposu, Refakat Kartı, Boya Reçetesi & E-Fatura
-- 5 barkod cihazı ve mobil telefon/tablet erişimiyle depodan tek tıkla parti açılır, 1:8 flotte oranına göre Glauber tuzu, soda ve boyar madde miktarları otomatik hesaplanır.
-- Sevkiyattan düşen irsaliyeler **%20 KDV + 5/10 Fason Tekstil Tevkifatlı Resmi E-Fatura** veya cari hesap ekstresi olarak doğrudan kesilir.
+4. **Sorun: "Sevkiyat bitti ama fason tevkifatlı fatura ve cari hesap karışıyor."**
+   - **Çözüm (Tek Tıkla 5/10 Tevkifatlı E-Fatura & Cari):** Sevkiyattan düşen irsaliyeler anında %20 KDV + 5/10 fason tekstil tevkifatlı resmi faturaya veya dahili cari ekstresine dönüşür.

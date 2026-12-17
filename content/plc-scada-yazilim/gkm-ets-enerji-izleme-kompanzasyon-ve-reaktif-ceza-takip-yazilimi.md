@@ -1,6 +1,6 @@
 ---
-title: "Enerji İzleme ve Reaktif Ceza Takip Sistemi (GKM ETS): Anlık Endüktif/Kapasitif Oran, PF Riski ve Kompanzasyon SCADA Yazılımı"
-summary: "Fabrika ve işletmeler için kWh tüketim, Max Demand, güç faktörü (PF) trend analizi, %20 endüktif / %15 kapasitif sınır uyarıları ve reaktif ceza önleme enerji takip yazılımı."
+title: "Reaktif Ceza Nasıl Önlenir? Kompanzasyon ve Enerji İzleme Programı (GKM ETS) ile Sıfır Ceza"
+summary: "Ay sonunda gelen sürpriz endüktif (%20) ve kapasitif (%15) reaktif elektrik cezasını önleyin! Anlık güç faktörü (PF) takibi, telefon/web alarmı ve fatura koruma yazılımı."
 category: "plc-scada-yazilim"
 category_title: "PLC & SCADA Yazılım"
 slug: "gkm-ets-enerji-izleme-kompanzasyon-ve-reaktif-ceza-takip-yazilimi"
@@ -12,17 +12,14 @@ cta_headline: "Reaktif Cezayı Sıfırlayan GKM ETS Enerji İzleme Sistemini Kur
 cta_text: "Mevcut sayaç ve enerji analizörlerinizi GKM ETS yazılımına bağlayarak endüktif/kapasitif ceza riskini anlık telefon/web ekranından takip edin."
 ---
 
-## GKM ETS: Reaktif Ceza Yemeden Önce Müdahale Eden Enerji İzleme & Kompanzasyon Yazılımı
+## Elektrik Faturasında Reaktif Ceza Neden Gelir ve Nasıl Durdurulur?
 
-Sanayi ve ticari tesislerde ay sonunda gelen sürpriz **endüktif (%20 sınırı)** ve **kapasitif (%15 sınırı)** reaktif güç cezaları, anlık izleme ve erken uyarı sistemi ile tamamen önlenebilir. **GKM ETS**, elektrik panolarınızdaki enerji analizörlerini ve sayaçları tek bir canlı web/SCADA panelinde birleştirir.
+Fabrikalarda ve işletmelerde ay sonunda karşılaşılan binlerce liralık **reaktif güç cezası**, genelde arızalanan bir kondansatörün veya bozulan bir kontaktörün **haftalarca fark edilmemesinden** kaynaklanır.
 
-### GKM ETS Panelinde Neler İzlenir?
+### GKM ETS ile Cezayı Gelmeden Yakalayın
 
-1. **Endüktif & Kapasitif Anlık Risk İbreleri:**
-   Aylık ve günlük kVArh/kWh oranları (%11.8 endüktif, %3.8 kapasitif gibi) canlı kadranlarla izlenir; limitlere yaklaşıldığında sistem otomatik alarm üretir.
+1. **Sorun: "Cezaya girdiğimizi ancak ay sonunda fatura gelince öğreniyoruz."**
+   - **Çözüm:** GKM ETS yazılımı sayacınızı/analizörünüzü 7/24 okur; **%20 endüktif** ve **%15 kapasitif** sınırlarına yaklaşıldığı anda (`pf_low` uyarısı) telefonunuza ve ekranınıza alarm düşer.
 
-2. **PF Trend Analizi & Tahmini Reaktif Bedel Hesabı:**
-   Güç faktörü (PF) 0.980 hedefinin altına düştüğünde (`pf_low`) veya Max Demand (kW) aşıldığında (`kw_high`) kritik uyarı kaydı açılır ve tahmini günlük/aylık reaktif ceza tutarı (TRY) anlık hesaplanır.
-
-3. **Çoklu Pano, Oda ve Hat Bazlı Tüketim Sıralaması:**
-   En çok enerji tüketen hatlar/makineler anlık olarak sıralanarak enerji verimliliği ve bakım kararları veriye dayalı alınır.
+2. **Sorun: "Hangi makine veya bölüm elektriği daha çok harcıyor göremiyoruz."**
+   - **Çözüm:** Oda ve hat bazlı anlık kWh tüketimi ve Max Demand (kW) sıralaması ile gizli elektrik kaçaklarını ve pik yükleri hemen tespit edersiniz.
