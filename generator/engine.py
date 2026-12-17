@@ -75,6 +75,8 @@ def get_topic_image(article):
     t_key = (article["slug"] + " " + article["title"]).lower()
     if "tekstil-boyahane" in t_key:
         return "assets/tekstil-boyahane-refakat-karti-takip-sistemi.webp"
+    if "kantar-ve-tartim-otomasyonu" in t_key:
+        return "assets/ozsekerci-kantar-tartim-otomasyonu-scada.webp"
     if "adaptor-ve-guc-kaynagi" in t_key:
         return "assets/adaptor-test-cihazi-otomasyon-yazilimi-pass.webp"
     if "gkm-ets-enerji-izleme" in t_key:
@@ -1545,6 +1547,7 @@ CATEGORY_PILLAR_TARGETS = {
     ],
     "makine-otomasyonu": [
         ("/makine-otomasyonu/", "Makine Otomasyonu & Servo Sistemleri (Ana Kategori)"),
+        ("/rehber/kantar-ve-tartim-otomasyonu-terazi-barkod-yazici-entegrasyonu/", "Endüstriyel Kantar, Tartım & Barkod Etiket Otomasyonu"),
         ("/rehber/tekstil-boyahane-uretim-takip-yazilimi-refakat-karti-recete-sistemi/", "Tekstil Boyahane Üretim & Refakat Kartı Takip Yazılımı"),
         ("/rehber/makine-otomasyonu-ozel-makine-servo-hmi-yazilim-cozumleri/", "Özel Makine Otomasyonu, Servo & HMI Yazılım Çözümleri"),
         ("/rehber/beckhoff-twincat-3-ile-ethercat-cok-eksenli-hareket-kontrolu/", "Beckhoff TwinCAT 3 & EtherCAT Çok Eksenli Hareket Kontrolü"),
@@ -1636,14 +1639,31 @@ def build_article_page(article, all_discussions):
     elif "tekstil-boyahane" in article["slug"]:
         article_og_img = "assets/tekstil-boyahane-refakat-karti-takip-sistemi.webp"
         field_gallery_html = f"""
-            <div class="mb-8 grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div class="mb-8 grid grid-cols-1 sm:grid-cols-3 gap-4">
                 <figure class="rounded-2xl overflow-hidden border border-slate-200 shadow-sm bg-slate-50">
-                    <img src="{SITE_URL}/assets/tekstil-boyahane-refakat-karti-takip-sistemi.webp" alt="Tekstil Fabrika Boyahane Refakat Kartı ve Barkodlu Parti Takip Yazılımı" class="w-full h-56 object-cover" loading="eager">
-                    <figcaption class="p-3 text-xs font-semibold text-slate-600">Endüstriyel Fabrika Dijital Refakat Kartı, Fular-Ram &amp; Barkod Takip Ekranı</figcaption>
+                    <img src="{SITE_URL}/assets/tekstil-boyahane-refakat-karti-takip-sistemi.webp" alt="Tekstil Fabrika Boyahane Refakat Kartı ve Barkodlu Parti Takip Yazılımı" class="w-full h-48 object-cover" loading="eager">
+                    <figcaption class="p-3 text-xs font-semibold text-slate-600">Dijital Refakat Kartı, Fular-Ram &amp; Barkod Takip Ekranı</figcaption>
                 </figure>
                 <figure class="rounded-2xl overflow-hidden border border-slate-200 shadow-sm bg-slate-50">
-                    <img src="{SITE_URL}/assets/tekstil-boyahane-boya-recetesi-otomasyonu.webp" alt="Tekstil Boyahane Kimyasal Tartım ve Boya Reçetesi Otomasyon Yazılımı" class="w-full h-56 object-cover" loading="eager">
-                    <figcaption class="p-3 text-xs font-semibold text-slate-600">Otomatik Flotte Oranı (1:8), Glauber Tuzu &amp; Reaktif Boya Reçetesi Hesabı</figcaption>
+                    <img src="{SITE_URL}/assets/tekstil-boyahane-boya-recetesi-otomasyonu.webp" alt="Tekstil Boyahane Kimyasal Tartım ve Boya Reçetesi Otomasyon Yazılımı" class="w-full h-48 object-cover" loading="eager">
+                    <figcaption class="p-3 text-xs font-semibold text-slate-600">Otomatik Flotte (1:8) &amp; Boya Reçetesi Hesabı</figcaption>
+                </figure>
+                <figure class="rounded-2xl overflow-hidden border border-slate-200 shadow-sm bg-slate-50">
+                    <img src="{SITE_URL}/assets/mayteks-tekstil-kantar-etiket-otomasyonu.webp" alt="Mayteks Tekstil Boyahane Kantar ve Etiket Otomasyon Sistemi" class="w-full h-48 object-cover" loading="eager">
+                    <figcaption class="p-3 text-xs font-semibold text-slate-600">Tekstil Boyahane Kantar, Terazi &amp; Etiket Otomasyon Yazılımı</figcaption>
+                </figure>
+            </div>"""
+    elif "kantar-ve-tartim-otomasyonu" in article["slug"]:
+        article_og_img = "assets/ozsekerci-kantar-tartim-otomasyonu-scada.webp"
+        field_gallery_html = f"""
+            <div class="mb-8 grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <figure class="rounded-2xl overflow-hidden border border-slate-200 shadow-sm bg-slate-50">
+                    <img src="{SITE_URL}/assets/ozsekerci-kantar-tartim-otomasyonu-scada.webp" alt="Özşekerci Gökmen Kantar ve Tartım Otomasyonu V2.4 PRO Ekranı" class="w-full h-56 object-cover" loading="eager">
+                    <figcaption class="p-3 text-xs font-semibold text-slate-600">Gökmen Kantar &amp; Tartım Otomasyonu V2.4 PRO (Brüt/Dara/Net &amp; Firma Takibi)</figcaption>
+                </figure>
+                <figure class="rounded-2xl overflow-hidden border border-slate-200 shadow-sm bg-slate-50">
+                    <img src="{SITE_URL}/assets/mayteks-tekstil-kantar-etiket-otomasyonu.webp" alt="Endüstriyel Terazi RS-232 Okuma ve Barkod Etiket Basım Otomasyonu" class="w-full h-56 object-cover" loading="eager">
+                    <figcaption class="p-3 text-xs font-semibold text-slate-600">RS-232 / Modbus Terazi Okuma &amp; Termal Barkod Etiket Yazılımı</figcaption>
                 </figure>
             </div>"""
     elif "adaptor-ve-guc-kaynagi" in article["slug"]:

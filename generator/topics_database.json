@@ -1,5 +1,18 @@
 [
   {
+    "slug": "kantar-ve-tartim-otomasyonu-terazi-barkod-yazici-entegrasyonu",
+    "category": "makine-otomasyonu",
+    "category_title": "Makine Otomasyonu",
+    "title": "Endüstriyel Kantar ve Tartım Otomasyonu: RS-232/Modbus Terazi Okuma, Barkod Etiket Yazıcı ve Fabrika Stok Takip Yazılımı",
+    "summary": "Gıda, tekstil ve lojistik tesisleri için endüstriyel kantar RS-232/TCP veri okuma, dara/net/brüt hesaplama, termal barkod etiket basımı ve veritabanı entegreli tartım otomasyonu.",
+    "target_audience": "Gıda & Tekstil Fabrikaları, Soğuk Depo İşletmeleri & Lojistik Merkezleri",
+    "reading_time": "8 dk okuma",
+    "diagram_type": "default",
+    "cta_headline": "İşletmenize Özel Kantar, Terazi & Barkod Otomasyonu Kurun",
+    "cta_text": "Mevcut kantar veya baskülünüzü RS-232/Modbus üzerinden bilgisayar/PLC sistemine bağlayıp otomatik barkod etiket ve stok takibi yapıyoruz.",
+    "date": "2026-12-17"
+  },
+  {
     "slug": "tekstil-boyahane-uretim-takip-yazilimi-refakat-karti-recete-sistemi",
     "category": "makine-otomasyonu",
     "category_title": "Makine Otomasyonu",

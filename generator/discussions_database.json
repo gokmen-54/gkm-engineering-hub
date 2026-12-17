@@ -971,5 +971,39 @@
         }
       ]
     }
+  ],
+  "kantar-ve-tartim-otomasyonu-terazi-barkod-yazici-entegrasyonu": [
+    {
+      "id": "q-kn-1",
+      "author_name": "Orhan Çelik",
+      "company": "Marmara Gıda Soğuk Depo - Sevkiyat Sorumlusu",
+      "date": "17.12.2026",
+      "question": "Kantar veya baskülümüzden RS-232 seri port ile ağırlığı otomatik çekip brüt-dara-net hesabı yaptıktan sonra anında termal barkod etiketi basabiliyor muyuz?",
+      "replies": [
+        {
+          "author": "Gökmen Elektrik & Mühendislik Ekibi",
+          "role": "Endüstriyel Tartım & Otomasyon Mühendisi",
+          "date": "17.12.2026",
+          "text": "Evet Orhan Bey. Geliştirdiğimiz Gökmen Kantar & Tartım Otomasyonu yazılımı COM port (RS-232 / USB) veya TCP/Modbus üzerinden teraziden anlık kilo bilgisini okur, dara düşümünü otomatik yapar, veritabanına firma/parti bazlı kaydeder ve Argox/Zebra barkod yazıcıdan anında etiket çıkarır.",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "q-kn-2",
+      "author_name": "Levent Şahin",
+      "company": "Sakarya Tekstil Boyahane - Üretim Müdürü",
+      "date": "17.12.2026",
+      "question": "Kumaş topu veya kasa tartımında operatörün elle kilo girmesini engelleyip sadece kantar sabitlendiğinde (stabil olduğunda) kayıt almasını sağlayabilir miyiz?",
+      "replies": [
+        {
+          "author": "Gökmen Elektrik & Mühendislik Ekibi",
+          "role": "PLC & Seri Haberleşme Uzmanı",
+          "date": "17.12.2026",
+          "text": "Kesinlikle. Yazılımımız teraziden gelen stabilite bayrağını (ST/US) kontrol eder ve sadece yük sabitlendiğinde otomatik veya tek tuşla kayıt alıp etiket basar; böylece elle müdahale ve hatalı tartım tamamen ortadan kalkar.",
+          "verified": true
+        }
+      ]
+    }
   ]
 }
