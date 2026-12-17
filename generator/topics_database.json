@@ -1,5 +1,44 @@
 [
   {
+    "slug": "tekstil-boyahane-uretim-takip-yazilimi-refakat-karti-recete-sistemi",
+    "category": "makine-otomasyonu",
+    "category_title": "Makine Otomasyonu",
+    "title": "Tekstil Fabrika ve Boyahane Üretim Takip Sistemi: Dijital Refakat Kartı, Boya Reçetesi ve Barkodlu Parti Takibi",
+    "summary": "Tekstil boyahane ve terbiye fabrikaları için otomatik kimyasal reçete hesabı, flotte oranı, fular-ram parametreleri ve barkod/QR kodlu dijital refakat kartı üretim takip yazılımı.",
+    "target_audience": "Tekstil Fabrikası Sahipleri, Boyahane Müdürleri & Üretim Planlama",
+    "reading_time": "9 dk okuma",
+    "diagram_type": "default",
+    "cta_headline": "Tekstil Fabrikanız İçin Özel Üretim & Reçete Takip Yazılımı",
+    "cta_text": "Boyahane refakat kartı, otomatik kimyasal tartım ve barkodlu parti takip sistemini işletmenize özel kuruyoruz. Canlı demo ve teklif alın.",
+    "date": "2026-12-17"
+  },
+  {
+    "slug": "adaptor-ve-guc-kaynagi-otomatik-test-cihazi-yazilimi",
+    "category": "pcb-elektronik-tasarim",
+    "category_title": "PCB & Elektronik Tasarım",
+    "title": "Endüstriyel Adaptör ve Güç Kaynağı Test Sistemi: Seri Port, Akım-Gerilim Ölçümü ve Otomatik Kalite Kontrol Yazılımı",
+    "summary": "Elektronik üretim hatları için akım/voltaj yük testi, 24V aşırı voltaj MOSFET koruması, vardiya raporlama ve anlık PASS/FAIL kalite kontrol test cihazı ve yazılımı.",
+    "target_audience": "Elektronik Üreticileri, Ar-Ge & Kalite Kontrol Mühendisleri",
+    "reading_time": "8 dk okuma",
+    "diagram_type": "pcb_stackup",
+    "cta_headline": "Üretim Hattınıza Özel Donanım + Test Yazılımı Yaptırın",
+    "cta_text": "Adaptör, LED sürücü, PCB kart ve güç kaynakları için sensörlü otomatik test istasyonu ve masaüstü raporlama yazılımı geliştiriyoruz.",
+    "date": "2026-12-17"
+  },
+  {
+    "slug": "gkm-ets-enerji-izleme-kompanzasyon-ve-reaktif-ceza-takip-yazilimi",
+    "category": "plc-scada-yazilim",
+    "category_title": "PLC & SCADA Yazılım",
+    "title": "Enerji İzleme ve Reaktif Ceza Takip Sistemi (GKM ETS): Anlık Endüktif/Kapasitif Oran, PF Riski ve Kompanzasyon SCADA Yazılımı",
+    "summary": "Fabrika ve işletmeler için kWh tüketim, Max Demand, güç faktörü (PF) trend analizi, %20 endüktif / %15 kapasitif sınır uyarıları ve reaktif ceza önleme enerji takip yazılımı.",
+    "target_audience": "Fabrika Yöneticileri, Elektrik Bakım Şefleri & Enerji Yöneticileri",
+    "reading_time": "9 dk okuma",
+    "diagram_type": "scada_iot",
+    "cta_headline": "Reaktif Cezayı Sıfırlayan GKM ETS Enerji İzleme Sistemini Kurun",
+    "cta_text": "Mevcut sayaç ve enerji analizörlerinizi GKM ETS yazılımına bağlayarak endüktif/kapasitif ceza riskini anlık telefon/web ekranından takip edin.",
+    "date": "2026-12-17"
+  },
+  {
     "slug": "soguk-oda-otomasyonu-plc-scada-uzaktan-izleme-panosu",
     "category": "plc-scada-yazilim",
     "category_title": "PLC & SCADA Yazılım",

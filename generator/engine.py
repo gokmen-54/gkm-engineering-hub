@@ -73,6 +73,12 @@ CATEGORIES = {
 def get_topic_image(article):
     """Return a distinct, topic-matched image path for an article card and page."""
     t_key = (article["slug"] + " " + article["title"]).lower()
+    if "tekstil-boyahane" in t_key:
+        return "assets/tekstil-boyahane-refakat-karti-takip-sistemi.webp"
+    if "adaptor-ve-guc-kaynagi" in t_key:
+        return "assets/adaptor-test-cihazi-otomasyon-yazilimi-pass.webp"
+    if "gkm-ets-enerji-izleme" in t_key:
+        return "assets/gkm-ets-enerji-izleme-ozet-paneli.webp"
     if any(k in t_key for k in ("soguk", "soğuk", "ots")):
         return "assets/sakarya-adapazari-soguk-hava-deposu-otomasyonu.webp"
     if "plc-otomasyon-sakarya" in t_key:
@@ -1534,10 +1540,12 @@ CATEGORY_PILLAR_TARGETS = {
         ("/rehber/soguk-hava-deposu-merkezi-plc-ve-scada-sicaklik-takip-otomasyonu/", "Soğuk Hava Deposu Merkezi PLC & SCADA Otomasyonu"),
         ("/rehber/siemens-s7-1200-ve-s7-1500-scl-programlama-standartlari/", "Siemens S7-1200 / S7-1500 SCL & SCADA Programlama"),
         ("/rehber/scada-sistemleri-turkiye-geneli-endustriyel-iot-izleme/", "SCADA Sistemleri & Endüstriyel Enerji İzleme"),
+        ("/rehber/gkm-ets-enerji-izleme-kompanzasyon-ve-reaktif-ceza-takip-yazilimi/", "GKM ETS Enerji İzleme & Reaktif Ceza Takip Yazılımı"),
         ("/rehber/plc-otomasyon-sistemleri-siemens-delta-schneider-programlama/", "PLC Otomasyon Sistemleri (Siemens, Delta, Schneider)"),
     ],
     "makine-otomasyonu": [
         ("/makine-otomasyonu/", "Makine Otomasyonu & Servo Sistemleri (Ana Kategori)"),
+        ("/rehber/tekstil-boyahane-uretim-takip-yazilimi-refakat-karti-recete-sistemi/", "Tekstil Boyahane Üretim & Refakat Kartı Takip Yazılımı"),
         ("/rehber/makine-otomasyonu-ozel-makine-servo-hmi-yazilim-cozumleri/", "Özel Makine Otomasyonu, Servo & HMI Yazılım Çözümleri"),
         ("/rehber/beckhoff-twincat-3-ile-ethercat-cok-eksenli-hareket-kontrolu/", "Beckhoff TwinCAT 3 & EtherCAT Çok Eksenli Hareket Kontrolü"),
         ("/rehber/iso-13849-1-makine-emniyet-devresi-tasarimi-sil-pl-hesabi/", "ISO 13849-1 Makine Emniyet Devresi & PLr / SIL Hesabı"),
@@ -1545,6 +1553,7 @@ CATEGORY_PILLAR_TARGETS = {
     ],
     "pcb-elektronik-tasarim": [
         ("/pcb-elektronik-tasarim/", "Endüstriyel PCB & Elektronik Tasarım (Ana Kategori)"),
+        ("/rehber/adaptor-ve-guc-kaynagi-otomatik-test-cihazi-yazilimi/", "Adaptör & Güç Kaynağı Otomatik Test Sistemi ve Yazılımı"),
         ("/rehber/endustriyel-ortamlar-icin-4-katmanli-pcb-tasarim-kurallari/", "Endüstriyel Ortamlar İçin 4-Katmanlı EMC Korumalı PCB Tasarımı"),
         ("/rehber/altium-designer-ile-yuksek-akim-ve-sicaklik-yonetimi-pcb/", "Altium Designer Yüksek Akım & Termal PCB Tasarımı"),
         ("/hesaplama/", "Mühendislik Hesaplama Araçları (Kablo Kesiti, Gerilim Düşümü, Kompanzasyon)"),
@@ -1622,6 +1631,49 @@ def build_article_page(article, all_discussions):
                 <figure class="rounded-2xl overflow-hidden border border-slate-200 shadow-sm bg-slate-50">
                     <img src="{SITE_URL}/assets/sakarya-plc-terazi-barkod-entegrasyon.webp" alt="Sakarya PLC Terazi ve Barkod Yazıcı Entegrasyonu" class="w-full h-56 object-cover" loading="eager">
                     <figcaption class="p-3 text-xs font-semibold text-slate-600">Endüstriyel Terazi &amp; Termal Barkod Yazıcı Doğrudan PLC Entegrasyonu</figcaption>
+                </figure>
+            </div>"""
+    elif "tekstil-boyahane" in article["slug"]:
+        article_og_img = "assets/tekstil-boyahane-refakat-karti-takip-sistemi.webp"
+        field_gallery_html = f"""
+            <div class="mb-8 grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <figure class="rounded-2xl overflow-hidden border border-slate-200 shadow-sm bg-slate-50">
+                    <img src="{SITE_URL}/assets/tekstil-boyahane-refakat-karti-takip-sistemi.webp" alt="Tekstil Fabrika Boyahane Refakat Kartı ve Barkodlu Parti Takip Yazılımı" class="w-full h-56 object-cover" loading="eager">
+                    <figcaption class="p-3 text-xs font-semibold text-slate-600">Endüstriyel Fabrika Dijital Refakat Kartı, Fular-Ram &amp; Barkod Takip Ekranı</figcaption>
+                </figure>
+                <figure class="rounded-2xl overflow-hidden border border-slate-200 shadow-sm bg-slate-50">
+                    <img src="{SITE_URL}/assets/tekstil-boyahane-boya-recetesi-otomasyonu.webp" alt="Tekstil Boyahane Kimyasal Tartım ve Boya Reçetesi Otomasyon Yazılımı" class="w-full h-56 object-cover" loading="eager">
+                    <figcaption class="p-3 text-xs font-semibold text-slate-600">Otomatik Flotte Oranı (1:8), Glauber Tuzu &amp; Reaktif Boya Reçetesi Hesabı</figcaption>
+                </figure>
+            </div>"""
+    elif "adaptor-ve-guc-kaynagi" in article["slug"]:
+        article_og_img = "assets/adaptor-test-cihazi-otomasyon-yazilimi-pass.webp"
+        field_gallery_html = f"""
+            <div class="mb-8 grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <figure class="rounded-2xl overflow-hidden border border-slate-200 shadow-sm bg-slate-50">
+                    <img src="{SITE_URL}/assets/adaptor-test-cihazi-otomasyon-yazilimi-pass.webp" alt="Endüstriyel Adaptör Test Sistemi Seri Port Akım Voltaj PASS Ekranı" class="w-full h-56 object-cover" loading="eager">
+                    <figcaption class="p-3 text-xs font-semibold text-slate-600">Otomatik Yük Testi (1.46A / 9W PASS) &amp; Canlı Seri Port Telemetri Yazılımı</figcaption>
+                </figure>
+                <figure class="rounded-2xl overflow-hidden border border-slate-200 shadow-sm bg-slate-50">
+                    <img src="{SITE_URL}/assets/adaptor-test-sistemi-24v-asiri-voltaj-koruma.webp" alt="Adaptör Test Sistemi 24V Aşırı Voltaj MOSFET Koruma Devresi" class="w-full h-56 object-cover" loading="eager">
+                    <figcaption class="p-3 text-xs font-semibold text-slate-600">24V Aşırı Voltaj Tespiti &amp; Donanımsal MOSFET Yük Koruma Ekranı</figcaption>
+                </figure>
+            </div>"""
+    elif "gkm-ets-enerji-izleme" in article["slug"]:
+        article_og_img = "assets/gkm-ets-enerji-izleme-ozet-paneli.webp"
+        field_gallery_html = f"""
+            <div class="mb-8 grid grid-cols-1 sm:grid-cols-3 gap-4">
+                <figure class="rounded-2xl overflow-hidden border border-slate-200 shadow-sm bg-slate-50">
+                    <img src="{SITE_URL}/assets/gkm-ets-enerji-izleme-ozet-paneli.webp" alt="GKM ETS Enerji İzleme Sistemi Toplam kWh Max Demand ve PF Riski" class="w-full h-48 object-cover" loading="eager">
+                    <figcaption class="p-3 text-xs font-semibold text-slate-600">GKM ETS — Toplam kWh, Max Demand &amp; PF Riski İzleme</figcaption>
+                </figure>
+                <figure class="rounded-2xl overflow-hidden border border-slate-200 shadow-sm bg-slate-50">
+                    <img src="{SITE_URL}/assets/gkm-ets-reaktif-ceza-enduktif-kapasitif-takip.webp" alt="GKM ETS Endüktif Yüzde 20 ve Kapasitif Yüzde 15 Reaktif Ceza Takibi" class="w-full h-48 object-cover" loading="eager">
+                    <figcaption class="p-3 text-xs font-semibold text-slate-600">Endüktif (%20) &amp; Kapasitif (%15) Reaktif Ceza Göstergeleri</figcaption>
+                </figure>
+                <figure class="rounded-2xl overflow-hidden border border-slate-200 shadow-sm bg-slate-50">
+                    <img src="{SITE_URL}/assets/gkm-ets-kompanzasyon-pf-trend-izleme.webp" alt="GKM ETS Kompanzasyon Güç Faktörü PF Trend Grafiği" class="w-full h-48 object-cover" loading="eager">
+                    <figcaption class="p-3 text-xs font-semibold text-slate-600">Kompanzasyon PF Trend Analizi &amp; Tahmini Reaktif Bedel</figcaption>
                 </figure>
             </div>"""
     else:

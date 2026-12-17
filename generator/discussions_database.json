@@ -917,5 +917,59 @@
         }
       ]
     }
+  ],
+  "tekstil-boyahane-uretim-takip-yazilimi-refakat-karti-recete-sistemi": [
+    {
+      "id": "q-tx-1",
+      "author_name": "Kemal Özkan",
+      "company": "Özkan Tekstil Boyahane - Üretim Planlama Şefi",
+      "date": "17.12.2026",
+      "question": "500 kg parti için 1:8 flotte oranında Glauber tuzu, soda ve reaktif boyar madde miktarlarını operatör hatası olmadan otomatik hesaplayıp A4 refakat kartı ve barkod basabiliyor mu?",
+      "replies": [
+        {
+          "author": "Gökmen Elektrik & Mühendislik Ekibi",
+          "role": "Endüstriyel MES & Tekstil Yazılım Mühendisi",
+          "date": "17.12.2026",
+          "text": "Evet Kemal Bey, sistemimiz parti ağırlığını ve flotte oranını (ör. 1:8 = 4000 L su) girdiğiniz anda tüm ön işlem ve boya kimyasallarını gram/kilogram hassasiyetinde otomatik hesaplar. Tek tıkla A4 boyahane refakat kartını, fular-ram sıkma/fikse parametrelerini ve barkod/QR kodlu parti fişini yazdırır.",
+          "verified": true
+        }
+      ]
+    }
+  ],
+  "adaptor-ve-guc-kaynagi-otomatik-test-cihazi-yazilimi": [
+    {
+      "id": "q-ad-1",
+      "author_name": "Emre Aksoy",
+      "company": "Aksoy Güç Elektroniği - Kalite Kontrol Mühendisi",
+      "date": "17.12.2026",
+      "question": "Seri üretimde 9W/12W adaptörleri test ederken yanlışlıkla 24V adaptör takılırsa test cihazı veya INA219 sensörü yanar mı?",
+      "replies": [
+        {
+          "author": "Gökmen Elektrik & Mühendislik Ekibi",
+          "role": "Gömülü Sistem & Donanım Test Mühendisi",
+          "date": "17.12.2026",
+          "text": "Hayır Emre Bey, geliştirdiğimiz test sisteminde donanımsal ve yazılımsal aşırı voltaj koruması bulunur. 24V giriş tespit edildiğinde (ör. 17.18V üstü) sistem anında devre korumaya geçer, MOSFET yükünü tetiklemez (0.00A) ve ekranda 24V KORUMA uyarısı vererek kartları ve sensörleri korur.",
+          "verified": true
+        }
+      ]
+    }
+  ],
+  "gkm-ets-enerji-izleme-kompanzasyon-ve-reaktif-ceza-takip-yazilimi": [
+    {
+      "id": "q-ets-1",
+      "author_name": "Serdar Aydın",
+      "company": "Aydın Gıda Sanayi - Elektrik Bakım Şefi",
+      "date": "17.12.2026",
+      "question": "GKM ETS enerji izleme yazılımı faturada reaktif ceza gelmeden önce endüktif (%20) ve kapasitif (%15) sınırlarını takip edip alarm veriyor mu?",
+      "replies": [
+        {
+          "author": "Gökmen Elektrik & Mühendislik Ekibi",
+          "role": "Enerji Kalitesi & SCADA Mühendisi",
+          "date": "17.12.2026",
+          "text": "Evet Serdar Bey. GKM ETS panelinde aylık ve günlük endüktif (%20 sınır) ile kapasitif (%15 sınır) oranları anlık ibrelerle takip edilir. Güç faktörü (PF) 0.980 hedefinin altına düştüğünde (pf_low) veya talep gücü yükseldiğinde (kw_high) anında kritik alarm üretir ve tahmini reaktif bedeli hesaplayarak ceza yemeden müdahale etmenizi sağlar.",
+          "verified": true
+        }
+      ]
+    }
   ]
 }
