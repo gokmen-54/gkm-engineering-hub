@@ -37,3 +37,7 @@ Yukarıdaki 8 gerçek ekran görüntüsünde inceleyebileceğiniz **GKM & MAY-TE
 
 6. **Rol Bazlı Yetkilendirme & Cep Telefonu Erişimi:**
    Depocu sadece depo ekranını, boyacı reçeteyi, Genel Müdür ise tüm ciro, alacak bakiyesi ve canlı fabrika TV ekranını cep telefonundan güvenle takip eder.
+
+### Yerinde Keşif, Kurulum ve 7/24 Teknik Servis Bölgelerimiz
+
+**Sakarya** (Adapazarı, Geyve, 1./2./3. OSB, Hendek, Arifiye, Akyazı), **Düzce** (1. & 2. OSB, Gümüşova, Çilimli), **Bolu** (Merkez & Gerede OSB), **Kocaeli** (İzmit, Kartepe, Gebze, Dilovası, Çayırova) ve **İstanbul** sanayi bölgelerindeki tüm fabrika, tekstil boyahanesi ve soğuk hava depolarına aynı gün yerinde keşif, pano montajı ve yazılım devreye alma hizmeti veriyoruz.

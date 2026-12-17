@@ -40,3 +40,7 @@ Tekstil boyahane ve terbiye işletmelerinde kârı eriten en büyük sebep iş e
 - **Hazır Kalıp Değil, Sizin Makinenize Özel Entegrasyon:** Mevcut kantarınıza, Argox/Zebra barkod yazıcınıza, Effe Pasha Ram fırınınıza ve Demaş rolik sarım masalarınıza birebir bağlanır.
 - **Yıllık Ağır Lisans Ücreti Yok:** Kurumsal ERP firmalarının yüz binlerce liralık karmaşık modülleri yerine, tekstil boyahanesinin birebir dilinden anlayan hızlı ve kârlı çözüm.
 - **Yerinde Kurulum & Operatör Eğitimi:** Sakarya, İstanbul, Bursa, Çorlu/Tekirdağ, Denizli ve tüm Türkiye'ye yerinde devreye alma ve 7/24 teknik destek.
+
+### Yerinde Keşif, Kurulum ve 7/24 Teknik Servis Bölgelerimiz
+
+**Sakarya** (Adapazarı, Geyve, 1./2./3. OSB, Hendek, Arifiye, Akyazı), **Düzce** (1. & 2. OSB, Gümüşova, Çilimli), **Bolu** (Merkez & Gerede OSB), **Kocaeli** (İzmit, Kartepe, Gebze, Dilovası, Çayırova) ve **İstanbul** sanayi bölgelerindeki tüm fabrika, tekstil boyahanesi ve soğuk hava depolarına aynı gün yerinde keşif, pano montajı ve yazılım devreye alma hizmeti veriyoruz.

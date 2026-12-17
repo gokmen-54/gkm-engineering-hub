@@ -34,3 +34,7 @@ cta_text: "Makineniz durduysa veya panoda arıza varsa hemen arayın / WhatsApp'
 - **Adres:** Gazi Süleyman Paşa Mah. Hacı Mecit Efendi Sk. No:8 Kat:2, 54700 Geyve / Sakarya
 - **Telefon / WhatsApp:** +90 537 702 99 54
 - **Harita Konumu:** [Google Haritalar'da Aç & Yol Tarifi Al](https://www.google.com/maps/search/?api=1&query=Gazi+S%C3%BCleyman+Pa%C5%9Fa+Mah.+Hac%C4%B1+Mecit+Efendi+Sk.+No+8+Geyve+Sakarya)
+
+### Yerinde Keşif, Kurulum ve 7/24 Teknik Servis Bölgelerimiz
+
+**Sakarya** (Adapazarı, Geyve, 1./2./3. OSB, Hendek, Arifiye, Akyazı), **Düzce** (1. & 2. OSB, Gümüşova, Çilimli), **Bolu** (Merkez & Gerede OSB), **Kocaeli** (İzmit, Kartepe, Gebze, Dilovası, Çayırova) ve **İstanbul** sanayi bölgelerindeki tüm fabrika, tekstil boyahanesi ve soğuk hava depolarına aynı gün yerinde keşif, pano montajı ve yazılım devreye alma hizmeti veriyoruz.

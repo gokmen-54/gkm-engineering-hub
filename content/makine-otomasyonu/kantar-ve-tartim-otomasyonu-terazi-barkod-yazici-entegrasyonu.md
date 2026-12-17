@@ -26,3 +26,7 @@ Soğuk hava depolarında, tekstil boyahanelerinde ve sevkiyat merkezlerinde tart
 
 3. **Sorun: "Gün sonunda hangi firmaya kaç kilo mal tartıldığı raporlanamıyor."**
    - **Çözüm:** Tüm tartımlar veritabanında firma ve tarih bazlı tutulur; tek tıkla günlük sevkiyat ve vardiya dökümü alınır.
+
+### Yerinde Keşif, Kurulum ve 7/24 Teknik Servis Bölgelerimiz
+
+**Sakarya** (Adapazarı, Geyve, 1./2./3. OSB, Hendek, Arifiye, Akyazı), **Düzce** (1. & 2. OSB, Gümüşova, Çilimli), **Bolu** (Merkez & Gerede OSB), **Kocaeli** (İzmit, Kartepe, Gebze, Dilovası, Çayırova) ve **İstanbul** sanayi bölgelerindeki tüm fabrika, tekstil boyahanesi ve soğuk hava depolarına aynı gün yerinde keşif, pano montajı ve yazılım devreye alma hizmeti veriyoruz.

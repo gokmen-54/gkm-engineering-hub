@@ -728,7 +728,7 @@ def build_homepage(articles):
         "addressCountry": "TR"
       }},
       "hasMap": "https://www.google.com/maps/search/?api=1&query=Gazi+S%C3%BCleyman+Pa%C5%9Fa+Mah.+Hac%C4%B1+Mecit+Efendi+Sk.+No+8+Geyve+Sakarya",
-      "areaServed": ["Geyve", "Adapazarı", "Sakarya", "Arifiye", "Hendek", "Akyazı", "Erenler", "Serdivan", "Pamukova", "Sapanca", "Kocaeli", "İzmit", "Kartepe", "Gebze", "Dilovası", "Düzce"],
+      "areaServed": ["Sakarya", "Adapazarı", "Geyve", "Arifiye", "Hendek", "Akyazı", "Erenler", "Serdivan", "Pamukova", "Sapanca", "Düzce", "Bolu", "Kocaeli", "İzmit", "Kartepe", "Gebze", "Dilovası", "İstanbul", "Tuzla", "Bursa", "Bilecik"],
       "geo": {{
         "@type": "GeoCoordinates",
         "latitude": 40.7731,
@@ -943,7 +943,7 @@ def build_homepage(articles):
                 <h3 class="text-xl sm:text-2xl font-black text-slate-950 mb-3">Elektrikçi Sakarya &amp; Makine Bakımcı (Geyve • Adapazarı • Kocaeli)</h3>
                 <p class="text-sm text-slate-600 font-medium leading-relaxed mb-4">
                     <strong>Merkez Adres:</strong> Gazi Süleyman Paşa Mah. Hacı Mecit Efendi Sk. No:8 Kat:2, 54700 Geyve / Sakarya<br>
-                    <strong>Aynı Gün Saha Servisi:</strong> Geyve, Adapazarı, Sakarya 1./2./3. OSB, Arifiye, Hendek, Akyazı, Pamukova, Sapanca ve Kocaeli (İzmit, Kartepe, Gebze, Dilovası).
+                    <strong>Aynı Gün Saha Servisi:</strong> Sakarya (Geyve, Adapazarı, 1./2./3. OSB, Arifiye, Hendek, Akyazı), Düzce (OSB), Bolu, Kocaeli (İzmit, Kartepe, Gebze, Dilovası) ve İstanbul Anadolu/Avrupa sanayi bölgeleri.
                 </p>
                 <div class="flex flex-wrap gap-3">
                     <a href="https://www.google.com/maps/search/?api=1&query=Gazi+S%C3%BCleyman+Pa%C5%9Fa+Mah.+Hac%C4%B1+Mecit+Efendi+Sk.+No+8+Geyve+Sakarya" target="_blank" rel="noopener" class="bg-sky-600 hover:bg-sky-500 text-white font-black text-xs px-5 py-3 rounded-xl shadow transition">📍 Google Haritalar'da Konumu Aç ➔</a>
@@ -1659,7 +1659,8 @@ def get_contextual_pillar_links(cat_key, current_slug=""):
     items.append(f'<li><a href="{SITE_URL}/hesaplama/" class="text-sky-700 hover:text-sky-900 underline decoration-sky-300 underline-offset-4 font-bold">Online Elektrik &amp; Otomasyon Hesaplayıcıları</a></li>')
     return f"""
             <aside class="mt-10 p-6 rounded-2xl bg-sky-50/80 border border-sky-200">
-                <div class="text-xs font-black uppercase tracking-wider text-sky-800 mb-3">Bu Alandaki Temel Mühendislik Rehberleri &amp; Çözüm Sayfaları</div>
+                <div class="text-xs font-black uppercase tracking-wider text-sky-800 mb-2">Bu Alandaki Temel Mühendislik Rehberleri &amp; Çözüm Sayfaları</div>
+                <p class="text-[11px] font-bold text-slate-600 mb-3">📍 Yerinde Keşif, Pano İmalatı &amp; 7/24 Saha Servis Bölgemiz: Sakarya • Düzce • Bolu • Kocaeli (Gebze / İzmit) • İstanbul • Bilecik</p>
                 <ul class="space-y-2 text-sm">
                     {''.join(items)}
                 </ul>
@@ -1865,7 +1866,7 @@ def build_article_page(article, all_discussions):
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>{article['title']} | GKM Elektrik &amp; Mühendislik</title>
     <meta name="description" content="{article['summary']}">
-    <meta name="keywords" content="{article['title']}, {article.get('category_title', 'Otomasyon')}, sakarya otomasyon, adapazarı otomasyon, soğuk hava otomasyonu, plc scada, gkm elektrik">
+    <meta name="keywords" content="{article['title']}, {article.get('category_title', 'Otomasyon')}, sakarya otomasyon, adapazarı otomasyon, düzce otomasyon, bolu otomasyon, kocaeli otomasyon, istanbul otomasyon, soğuk hava otomasyonu, plc scada, gkm elektrik">
     <link rel="icon" href="{SITE_URL}/favicon.ico" sizes="any">
     <link rel="icon" type="image/png" sizes="192x192" href="{SITE_URL}/assets/favicon-192.png">
     <link rel="apple-touch-icon" href="{SITE_URL}/assets/apple-touch-icon.png">

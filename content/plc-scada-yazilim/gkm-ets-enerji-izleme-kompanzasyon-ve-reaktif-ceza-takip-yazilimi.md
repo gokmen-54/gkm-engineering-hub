@@ -23,3 +23,7 @@ Fabrikalarda ve işletmelerde ay sonunda karşılaşılan binlerce liralık **re
 
 2. **Sorun: "Hangi makine veya bölüm elektriği daha çok harcıyor göremiyoruz."**
    - **Çözüm:** Oda ve hat bazlı anlık kWh tüketimi ve Max Demand (kW) sıralaması ile gizli elektrik kaçaklarını ve pik yükleri hemen tespit edersiniz.
+
+### Yerinde Keşif, Kurulum ve 7/24 Teknik Servis Bölgelerimiz
+
+**Sakarya** (Adapazarı, Geyve, 1./2./3. OSB, Hendek, Arifiye, Akyazı), **Düzce** (1. & 2. OSB, Gümüşova, Çilimli), **Bolu** (Merkez & Gerede OSB), **Kocaeli** (İzmit, Kartepe, Gebze, Dilovası, Çayırova) ve **İstanbul** sanayi bölgelerindeki tüm fabrika, tekstil boyahanesi ve soğuk hava depolarına aynı gün yerinde keşif, pano montajı ve yazılım devreye alma hizmeti veriyoruz.

@@ -23,3 +23,7 @@ Et, süt, meyve ve donuk gıda depolarında gece yarısı kapının açık kalma
 
 2. **Sorun: "Gece arıza olunca kimsenin haberi olmuyor, ürünler bozuluyor."**
    - **Çözüm (7/24 Telefon/SMS/WhatsApp Alarmı):** Sıcaklık yükseldiğinde, yüksek basınç (HP) hatası geldiğinde veya kapı uzun süre açık kaldığında anında cep telefonunuza alarm gelir; tüm sıcaklık geçmişi denetimler için otomatik kaydedilir.
+
+### Yerinde Keşif, Kurulum ve 7/24 Teknik Servis Bölgelerimiz
+
+**Sakarya** (Adapazarı, Geyve, 1./2./3. OSB, Hendek, Arifiye, Akyazı), **Düzce** (1. & 2. OSB, Gümüşova, Çilimli), **Bolu** (Merkez & Gerede OSB), **Kocaeli** (İzmit, Kartepe, Gebze, Dilovası, Çayırova) ve **İstanbul** sanayi bölgelerindeki tüm fabrika, tekstil boyahanesi ve soğuk hava depolarına aynı gün yerinde keşif, pano montajı ve yazılım devreye alma hizmeti veriyoruz.
