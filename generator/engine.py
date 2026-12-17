@@ -73,6 +73,8 @@ CATEGORIES = {
 def get_topic_image(article):
     """Return a distinct, topic-matched image path for an article card and page."""
     t_key = (article["slug"] + " " + article["title"]).lower()
+    if "elektrikci-makine-bakimci" in t_key:
+        return "assets/sakarya-elektrikci-makine-bakimci-ariza-tamiri.webp"
     if "boyahane-otomasyonu" in t_key:
         return "assets/mayteks-canli-mal-surec-takip-portali.webp"
     if "tekstil-boyahane" in t_key:
@@ -712,12 +714,14 @@ def build_homepage(articles):
       "url": "{SITE_URL}",
       "address": {{
         "@type": "PostalAddress",
-        "addressLocality": "Adapazarı, Sakarya",
+        "streetAddress": "Gazi Süleyman Paşa Mah. Hacı Mecit Efendi Sk. No:8 Kat:2",
+        "addressLocality": "Geyve / Adapazarı, Sakarya",
         "addressRegion": "Sakarya",
-        "postalCode": "54100",
+        "postalCode": "54700",
         "addressCountry": "TR"
       }},
-      "areaServed": ["Sakarya", "Adapazarı", "Arifiye", "Hendek", "Akyazı", "Geyve", "Erenler", "Serdivan", "Kocaeli", "Düzce"],
+      "hasMap": "https://www.google.com/maps/search/?api=1&query=Gazi+S%C3%BCleyman+Pa%C5%9Fa+Mah.+Hac%C4%B1+Mecit+Efendi+Sk.+No+8+Geyve+Sakarya",
+      "areaServed": ["Geyve", "Adapazarı", "Sakarya", "Arifiye", "Hendek", "Akyazı", "Erenler", "Serdivan", "Pamukova", "Sapanca", "Kocaeli", "İzmit", "Kartepe", "Gebze", "Dilovası", "Düzce"],
       "geo": {{
         "@type": "GeoCoordinates",
         "latitude": 40.7731,
@@ -915,14 +919,33 @@ def build_homepage(articles):
                 <img src="{SITE_URL}/assets/sakarya-plc-terazi-barkod-entegrasyon.webp" alt="Sakarya PLC Terazi ve Termal Barkod Yazıcı Entegrasyonu" class="w-full h-48 object-cover group-hover:scale-105 transition duration-500" loading="lazy">
                 <div class="p-4"><span class="text-[11px] font-black text-sky-700 uppercase">PLC Veri Entegrasyonu</span><h3 class="font-black text-slate-900 text-sm mt-1">HANA Terazi &amp; Argox Barkod PLC Haberleşmesi</h3></div>
             </a>
-            <a href="{SITE_URL}/makine-otomasyonu/" class="bg-white rounded-2xl border border-slate-200 overflow-hidden hover:border-sky-500 hover:shadow-lg transition group">
-                <img src="{SITE_URL}/assets/sakarya-servo-surucu-pano-montaj-saha.webp" alt="Sakarya Servo Sürücü ve Endüstriyel Otomasyon Panosu Saha Devreye Alma" class="w-full h-48 object-cover group-hover:scale-105 transition duration-500" loading="lazy">
-                <div class="p-4"><span class="text-[11px] font-black text-sky-700 uppercase">Servo &amp; Pano Devreye Alma</span><h3 class="font-black text-slate-900 text-sm mt-1">Çoklu Servo Sürücü Pano Montajı &amp; Saha Ayarı</h3></div>
+            <a href="{SITE_URL}/rehber/elektrikci-makine-bakimci-sakarya-adapazari-geyve-kocaeli/" class="bg-white rounded-2xl border border-slate-200 overflow-hidden hover:border-sky-500 hover:shadow-lg transition group">
+                <img src="{SITE_URL}/assets/sakarya-elektrikci-makine-bakimci-ariza-tamiri.webp" alt="Elektrikçi Sakarya & Makine Bakımcı Adapazarı Geyve Kocaeli Pano Arıza" class="w-full h-48 object-cover group-hover:scale-105 transition duration-500" loading="lazy">
+                <div class="p-4"><span class="text-[11px] font-black text-sky-700 uppercase">Elektrikçi &amp; Makine Bakımcı</span><h3 class="font-black text-slate-900 text-sm mt-1">Sakarya, Adapazarı, Geyve &amp; Kocaeli Acil Pano / Servo Bakım</h3></div>
             </a>
             <a href="{SITE_URL}/rehber/kantar-ve-tartim-otomasyonu-terazi-barkod-yazici-entegrasyonu/" class="bg-white rounded-2xl border border-slate-200 overflow-hidden hover:border-sky-500 hover:shadow-lg transition group">
                 <img src="{SITE_URL}/assets/kantar-indikator-pc-ve-epson-fis-yazici-kurulumu.webp" alt="Tır Kantarı İndikatör, Otomasyon Yazılımı ve Fiş Yazıcı Saha Kurulumu" class="w-full h-48 object-cover group-hover:scale-105 transition duration-500" loading="lazy">
                 <div class="p-4"><span class="text-[11px] font-black text-sky-700 uppercase">Kantar &amp; Tartım Otomasyonu</span><h3 class="font-black text-slate-900 text-sm mt-1">Tır Kantarı İndikatör, PC Yazılım &amp; Fiş Yazıcı Kurulumu</h3></div>
             </a>
+        </div>
+
+        <!-- Google Maps Konumu & Saha Servis Bölgesi (Geyve - Adapazarı - Sakarya - Kocaeli) -->
+        <div class="mt-8 bg-white rounded-3xl border border-slate-200 p-6 sm:p-8 shadow-sm grid grid-cols-1 lg:grid-cols-2 gap-6 items-center">
+            <div>
+                <span class="text-xs font-black text-sky-700 uppercase tracking-widest block mb-2">📍 HARİTA KONUMU &amp; 7/24 SAHA SERVİS AĞI</span>
+                <h3 class="text-xl sm:text-2xl font-black text-slate-950 mb-3">Elektrikçi Sakarya &amp; Makine Bakımcı (Geyve • Adapazarı • Kocaeli)</h3>
+                <p class="text-sm text-slate-600 font-medium leading-relaxed mb-4">
+                    <strong>Merkez Adres:</strong> Gazi Süleyman Paşa Mah. Hacı Mecit Efendi Sk. No:8 Kat:2, 54700 Geyve / Sakarya<br>
+                    <strong>Aynı Gün Saha Servisi:</strong> Geyve, Adapazarı, Sakarya 1./2./3. OSB, Arifiye, Hendek, Akyazı, Pamukova, Sapanca ve Kocaeli (İzmit, Kartepe, Gebze, Dilovası).
+                </p>
+                <div class="flex flex-wrap gap-3">
+                    <a href="https://www.google.com/maps/search/?api=1&query=Gazi+S%C3%BCleyman+Pa%C5%9Fa+Mah.+Hac%C4%B1+Mecit+Efendi+Sk.+No+8+Geyve+Sakarya" target="_blank" rel="noopener" class="bg-sky-600 hover:bg-sky-500 text-white font-black text-xs px-5 py-3 rounded-xl shadow transition">📍 Google Haritalar'da Konumu Aç ➔</a>
+                    <a href="{SITE_URL}/rehber/elektrikci-makine-bakimci-sakarya-adapazari-geyve-kocaeli/" class="bg-slate-900 hover:bg-slate-800 text-white font-black text-xs px-5 py-3 rounded-xl transition">🔧 Makine Bakımcı &amp; Elektrikçi Sayfası</a>
+                </div>
+            </div>
+            <div class="rounded-2xl overflow-hidden border border-slate-200 h-64 bg-slate-100">
+                <iframe title="GKM Elektrik Geyve Sakarya Harita Konumu" src="https://maps.google.com/maps?q=Gazi%20S%C3%BCleyman%20Pa%C5%9Fa%20Mah.%20Hac%C4%B1%20Mecit%20Efendi%20Sk.%20No%208%20Geyve%20Sakarya&t=&z=14&ie=UTF8&iwloc=&output=embed" class="w-full h-full border-0" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
         </div>
     </section>
 
@@ -1595,6 +1618,7 @@ CATEGORY_PILLAR_TARGETS = {
     ],
     "makine-otomasyonu": [
         ("/makine-otomasyonu/", "Makine Otomasyonu & Servo Sistemleri (Ana Kategori)"),
+        ("/rehber/elektrikci-makine-bakimci-sakarya-adapazari-geyve-kocaeli/", "Elektrikçi Sakarya & Makine Bakımcı (Adapazarı, Geyve, Kocaeli)"),
         ("/rehber/boyahane-otomasyonu-ve-boyahane-takip-programi-mes-scada/", "Boyahane Otomasyonu & Boyahane Takip Programı (MES v2.5)"),
         ("/rehber/kantar-ve-tartim-otomasyonu-terazi-barkod-yazici-entegrasyonu/", "Endüstriyel Kantar, Tartım & Barkod Etiket Otomasyonu"),
         ("/rehber/tekstil-boyahane-uretim-takip-yazilimi-refakat-karti-recete-sistemi/", "Tekstil Boyahane Üretim & Refakat Kartı Takip Yazılımı"),
@@ -1691,6 +1715,25 @@ def build_article_page(article, all_discussions):
             ("sakarya-plc-terazi-barkod-entegrasyon.webp", "2. Endüstriyel Terazi & Termal Barkod Yazıcı Entegrasyonu", "Teraziden canlı kilo okuyup doğrudan termal barkod etiketi basan PLC entegrasyon sistemi.")
         ]
         field_gallery_html = render_zoom_gallery("📸 GERÇEK MAKİNE OTOMASYON SAHA FOTOĞRAFLARI (İNCELEMEK İÇİN RESME TIKLAYIN)", "2 Saha Görseli", mac_screens, "bg-slate-900")
+    elif "elektrikci-makine-bakimci" in article["slug"]:
+        article_og_img = "assets/sakarya-elektrikci-makine-bakimci-ariza-tamiri.webp"
+        bakim_screens = [
+            ("sakarya-elektrikci-makine-bakimci-ariza-tamiri.webp", "1. Sakarya, Adapazarı, Geyve & Kocaeli Acil Elektrikçi & Makine Bakımcı", "Çoklu servo sürücü, PLC ve fabrika otomasyon panolarında yerinde arıza tespiti, kablaj düzenleme ve devreye alma."),
+            ("sakarya-plc-otomasyon-boy-kesim-hmi.webp", "2. Saha Makine Revizyonu & PLC/HMI Arıza Çözümü", "Duran üretim makinelerinde PLC, sürücü, enkoder ve operatör paneli arızalarına aynı gün müdahale.")
+        ]
+        field_gallery_html = render_zoom_gallery("📸 GERÇEK SAHA ELEKTRİKÇİ &amp; MAKİNE BAKIM MÜDAHALELERİ (BÜYÜTMEK İÇİN TIKLAYIN)", "2 Saha Görseli", bakim_screens) + """
+            <div class="mb-10 rounded-2xl overflow-hidden border border-slate-200 bg-slate-50 p-5">
+                <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 mb-3">
+                    <div>
+                        <span class="text-xs font-black text-sky-700 uppercase">📍 HARİTA KONUMUMUZ (GEYVE • ADAPAZARI • SAKARYA • KOCAELİ)</span>
+                        <div class="text-sm font-bold text-slate-800 mt-0.5">Gazi Süleyman Paşa Mah. Hacı Mecit Efendi Sk. No:8 Kat:2, 54700 Geyve / Sakarya</div>
+                    </div>
+                    <a href="https://www.google.com/maps/search/?api=1&query=Gazi+S%C3%BCleyman+Pa%C5%9Fa+Mah.+Hac%C4%B1+Mecit+Efendi+Sk.+No+8+Geyve+Sakarya" target="_blank" rel="noopener" class="bg-sky-600 hover:bg-sky-500 text-white font-black text-xs px-4 py-2.5 rounded-xl text-center">📍 Haritada Aç</a>
+                </div>
+                <div class="rounded-xl overflow-hidden border border-slate-200 h-60">
+                    <iframe title="GKM Elektrik Harita Konumu" src="https://maps.google.com/maps?q=Gazi%20S%C3%BCleyman%20Pa%C5%9Fa%20Mah.%20Hac%C4%B1%20Mecit%20Efendi%20Sk.%20No%208%20Geyve%20Sakarya&t=&z=14&ie=UTF8&iwloc=&output=embed" class="w-full h-full border-0" loading="lazy"></iframe>
+                </div>
+            </div>"""
     elif "tekstil-boyahane" in article["slug"] or "boyahane-otomasyonu" in article["slug"]:
         article_og_img = "assets/mayteks-canli-mal-surec-takip-portali.webp"
         boya_screens = [
@@ -1973,6 +2016,7 @@ def build_article_page(article, all_discussions):
                     <a href="{SITE_URL}/rehber/soguk-oda-otomasyonu-plc-scada-uzaktan-izleme-panosu/" class="px-3.5 py-2 rounded-xl bg-white border border-slate-200 text-slate-800 hover:border-sky-500 hover:text-sky-700 transition">Soğuk Oda Otomasyonu</a>
                     <a href="{SITE_URL}/rehber/plc-otomasyon-sakarya-adapazari-endustriyel-scada/" class="px-3.5 py-2 rounded-xl bg-white border border-slate-200 text-slate-800 hover:border-sky-500 hover:text-sky-700 transition">PLC Otomasyon Sakarya</a>
                     <a href="{SITE_URL}/rehber/adapazari-otomasyon-sakarya-endustriyel-plc-scada-firmalari/" class="px-3.5 py-2 rounded-xl bg-white border border-slate-200 text-slate-800 hover:border-sky-500 hover:text-sky-700 transition">Adapazarı Otomasyon Firmaları</a>
+                    <a href="{SITE_URL}/rehber/elektrikci-makine-bakimci-sakarya-adapazari-geyve-kocaeli/" class="px-3.5 py-2 rounded-xl bg-white border border-slate-200 text-slate-800 hover:border-sky-500 hover:text-sky-700 transition">Elektrikçi Sakarya &amp; Makine Bakımcı (Geyve / Adapazarı / Kocaeli)</a>
                     <a href="{SITE_URL}/rehber/elektrik-panosu-imalati-sakarya-adp-mcc-kumanda-panosu/" class="px-3.5 py-2 rounded-xl bg-white border border-slate-200 text-slate-800 hover:border-sky-500 hover:text-sky-700 transition">Elektrik Panosu İmalatı Sakarya</a>
                     <a href="{SITE_URL}/rehber/kompanzasyon-panosu-bakimi-sakarya-reaktif-ceza-onleme/" class="px-3.5 py-2 rounded-xl bg-white border border-slate-200 text-slate-800 hover:border-sky-500 hover:text-sky-700 transition">Kompanzasyon Panosu &amp; Bakımı Sakarya</a>
                     <a href="{SITE_URL}/rehber/kocaeli-gebze-otomasyon-inverter-surucu-plc-ariza-tamiri/" class="px-3.5 py-2 rounded-xl bg-white border border-slate-200 text-slate-800 hover:border-sky-500 hover:text-sky-700 transition">Kocaeli &amp; Gebze Otomasyon / Sürücü Tamiri</a>

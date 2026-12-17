@@ -1039,5 +1039,39 @@
         }
       ]
     }
+  ],
+  "elektrikci-makine-bakimci-sakarya-adapazari-geyve-kocaeli": [
+    {
+      "id": "q-el-1",
+      "author_name": "Hasan Yıldırım",
+      "company": "Adapazarı 1. OSB Metal İşleme - İşletme Sahibi",
+      "date": "17.12.2026",
+      "question": "Sakarya, Adapazarı ve Geyve bölgesinde makinemiz aniden durduğunda veya sürücü/PLC hatası verdiğinde aynı gün yerinde makine bakımcı ve elektrikçi servisi veriyor musunuz?",
+      "replies": [
+        {
+          "author": "Gökmen Elektrik & Mühendislik Ekibi",
+          "role": "Sakarya – Kocaeli Saha Elektrik & Makine Bakım Uzmanı",
+          "date": "17.12.2026",
+          "text": "Evet Hasan Bey. Merkezimiz Sakarya Geyve'de olup Adapazarı, Arifiye, 1./2./3. OSB, Hendek, Akyazı ve Kocaeli/Gebze hattına aynı gün sahaya çıkıyoruz. Servo sürücü arızası, kontaktör/sigorta atması, sensör/enkoder kopması ve pano kablaj hatalarını yerinde tespit edip makineyi tekrar üretime alıyoruz.",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "q-el-2",
+      "author_name": "Mustafa Aydın",
+      "company": "Kocaeli Kartepe Ambalaj - Bakım Sorumlusu",
+      "date": "17.12.2026",
+      "question": "Kocaeli ve Sakarya arası fabrikalarda hem elektrik pano arızası hem de mekanik/elektronik makine bakım işleri için yerinizi haritada nasıl bulabiliriz?",
+      "replies": [
+        {
+          "author": "Gökmen Elektrik & Mühendislik Ekibi",
+          "role": "Saha Operasyon Ekibi",
+          "date": "17.12.2026",
+          "text": "Adresimiz: Gazi Süleyman Paşa Mah. Hacı Mecit Efendi Sk. No:8 Kat:2, 54700 Geyve / Sakarya. Sayfadaki 'Google Haritalar Konumu' butonundan doğrudan yol tarifi alabilir veya +90 537 702 99 54 numaralı hattımızdan konum isteyebilirsiniz.",
+          "verified": true
+        }
+      ]
+    }
   ]
 }
