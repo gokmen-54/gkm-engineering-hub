@@ -1530,6 +1530,7 @@ CATEGORY_PILLAR_TARGETS = {
     ],
     "plc-scada-yazilim": [
         ("/plc-scada-yazilim/", "PLC & SCADA Yazılım Otomasyonu (Ana Kategori)"),
+        ("/rehber/soguk-oda-otomasyonu-plc-scada-uzaktan-izleme-panosu/", "Soğuk Oda Otomasyonu (PLC & SCADA Uzaktan İzleme)"),
         ("/rehber/soguk-hava-deposu-merkezi-plc-ve-scada-sicaklik-takip-otomasyonu/", "Soğuk Hava Deposu Merkezi PLC & SCADA Otomasyonu"),
         ("/rehber/siemens-s7-1200-ve-s7-1500-scl-programlama-standartlari/", "Siemens S7-1200 / S7-1500 SCL & SCADA Programlama"),
         ("/rehber/scada-sistemleri-turkiye-geneli-endustriyel-iot-izleme/", "SCADA Sistemleri & Endüstriyel Enerji İzleme"),
@@ -1861,6 +1862,7 @@ def build_article_page(article, all_discussions):
                     <a href="{SITE_URL}/plc-scada-yazilim/" class="px-3.5 py-2 rounded-xl bg-white border border-slate-200 text-slate-800 hover:border-sky-500 hover:text-sky-700 transition">Sakarya PLC &amp; SCADA Programlama</a>
                     <a href="{SITE_URL}/elektrik-panosu-salt/" class="px-3.5 py-2 rounded-xl bg-white border border-slate-200 text-slate-800 hover:border-sky-500 hover:text-sky-700 transition">Sakarya Elektrik Pano İmalatı</a>
                     <a href="{SITE_URL}/rehber/soguk-hava-deposu-merkezi-plc-ve-scada-sicaklik-takip-otomasyonu/" class="px-3.5 py-2 rounded-xl bg-white border border-slate-200 text-slate-800 hover:border-sky-500 hover:text-sky-700 transition">Sakarya Soğuk Hava Otomasyonu</a>
+                    <a href="{SITE_URL}/rehber/soguk-oda-otomasyonu-plc-scada-uzaktan-izleme-panosu/" class="px-3.5 py-2 rounded-xl bg-white border border-slate-200 text-slate-800 hover:border-sky-500 hover:text-sky-700 transition">Soğuk Oda Otomasyonu</a>
                     <a href="{SITE_URL}/rehber/plc-otomasyon-sakarya-adapazari-endustriyel-scada/" class="px-3.5 py-2 rounded-xl bg-white border border-slate-200 text-slate-800 hover:border-sky-500 hover:text-sky-700 transition">PLC Otomasyon Sakarya</a>
                     <a href="{SITE_URL}/rehber/adapazari-otomasyon-sakarya-endustriyel-plc-scada-firmalari/" class="px-3.5 py-2 rounded-xl bg-white border border-slate-200 text-slate-800 hover:border-sky-500 hover:text-sky-700 transition">Adapazarı Otomasyon Firmaları</a>
                     <a href="{SITE_URL}/rehber/elektrik-panosu-imalati-sakarya-adp-mcc-kumanda-panosu/" class="px-3.5 py-2 rounded-xl bg-white border border-slate-200 text-slate-800 hover:border-sky-500 hover:text-sky-700 transition">Elektrik Panosu İmalatı Sakarya</a>

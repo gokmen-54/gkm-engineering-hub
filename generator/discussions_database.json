@@ -883,5 +883,39 @@
         }
       ]
     }
+  ],
+  "soguk-oda-otomasyonu-plc-scada-uzaktan-izleme-panosu": [
+    {
+      "id": "q-so-1",
+      "author_name": "Murat Demirtaş",
+      "company": "Sakarya Et & Süt Entegre Tesisi - İşletme Müdürü",
+      "date": "17.12.2026",
+      "question": "6 adet +4°C ve 2 adet -18°C donuk soğuk odamızda klasik dijital termostatlar yerine merkezi PLC ve SCADA soğuk oda otomasyonuna geçersek ne kadar enerji tasarrufu ve güvenlik sağlarız?",
+      "replies": [
+        {
+          "author": "Gökmen Elektrik & Mühendislik Ekibi",
+          "role": "Endüstriyel Soğutma & SCADA Mühendisi",
+          "date": "17.12.2026",
+          "text": "Murat Bey merhaba. Klasik termostatlarda kompresörler gereksiz sık dur-kalk yapar ve zaman saatli sabit defrost nedeniyle serpantinler boşuna ısıtılır. Merkezi PLC & SCADA soğuk oda otomasyonunda kompresörleri eşit yaşlandırmalı (kaskad/inverter) çalıştırıp talep bazlı akıllı defrost uygulayarak %22-%30 arası elektrik tasarrufu sağlıyoruz. Ayrıca kapı açık kalma, yüksek basınç (HP), faz sırası ve sıcaklık sapmalarında anında telefon/SMS/WhatsApp alarmı alırsınız; tüm veriler HACCP denetimleri için otomatik kaydedilir.",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "q-so-2",
+      "author_name": "Serkan Kaya",
+      "company": "Marmara Lojistik Soğuk Depo - Bakım Şefi",
+      "date": "17.12.2026",
+      "question": "Mevcut soğutma grubumuzdaki Dixell veya Carel kontrol cihazlarını değiştirmeden hepsini tek bir soğuk oda SCADA ekranında toplayabilir miyiz?",
+      "replies": [
+        {
+          "author": "Gökmen Elektrik & Mühendislik Ekibi",
+          "role": "PLC & Modbus Haberleşme Uzmanı",
+          "date": "17.12.2026",
+          "text": "Evet, mevcut soğuk oda kontrolörleriniz RS-485 Modbus RTU destekliyorsa panonuzu sökmeden hepsini merkezi bir HMI/SCADA ağ geçidine bağlayıp tek ekrandan set değeri değiştirme, defrost başlatma ve grafiksel raporlama imkanı sunuyoruz. Eski cihazlarda haberleşme yoksa yerine endüstriyel PLC ve PT100/NTC sensörlü yeni nesil otomasyon panosu kuruyoruz.",
+          "verified": true
+        }
+      ]
+    }
   ]
 }

@@ -1,5 +1,18 @@
 [
   {
+    "slug": "soguk-oda-otomasyonu-plc-scada-uzaktan-izleme-panosu",
+    "category": "plc-scada-yazilim",
+    "category_title": "PLC & SCADA Yazılım",
+    "title": "Soğuk Oda Otomasyonu: PLC & SCADA Kontrollü Merkezi İzleme, Kompresör Kaskad ve HACCP Sıcaklık Takip Sistemleri",
+    "summary": "Soğuk oda otomasyonu ile et, süt, meyve ve donuk muhafaza odalarında %30'a varan enerji tasarrufu, akıllı defrost, SMS/WhatsApp arıza alarmı ve 7/24 HACCP sıcaklık kaydı.",
+    "target_audience": "Soğuk Hava Tesisi Sahipleri, Gıda Fabrikaları & Soğutma Müteahhitleri",
+    "reading_time": "9 dk okuma",
+    "diagram_type": "scada_iot",
+    "cta_headline": "Soğuk Oda Otomasyonu & SCADA Panosu İçin Anahtar Teslim Teklif Alın",
+    "cta_text": "Mevcut veya yeni kurulacak soğuk odalarınız için PLC/SCADA otomasyon panosu, akıllı defrost yazılımı ve uzaktan alarm sistemi projelendiriyoruz.",
+    "date": "2026-12-17"
+  },
+  {
     "slug": "paketleme-makinesi-plc-servo-yazilim-revizyonu",
     "category": "makine-otomasyonu",
     "category_title": "Makine Otomasyonu",
