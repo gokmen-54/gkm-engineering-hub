@@ -55,61 +55,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://muhendislik.gkmelektrik.com/rehber/makine-otomasyonu-ozel-makine-servo-hmi-yazilim-cozumleri/</loc>
-    <lastmod>2026-12-16</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://muhendislik.gkmelektrik.com/rehber/paketleme-harmonik-kompanzasyon-panosu-51/</loc>
-    <lastmod>2026-12-16</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://muhendislik.gkmelektrik.com/rehber/kocaeli-gebze-otomasyon-inverter-surucu-plc-ariza-tamiri/</loc>
-    <lastmod>2026-12-16</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://muhendislik.gkmelektrik.com/rehber/otomasyon-firmalari-turkiye-endustriyel-muhendislik-cozum-ortagi/</loc>
-    <lastmod>2026-12-16</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://muhendislik.gkmelektrik.com/rehber/adapazari-otomasyon-sakarya-endustriyel-plc-scada-firmalari/</loc>
-    <lastmod>2026-12-16</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://muhendislik.gkmelektrik.com/rehber/plc-otomasyon-sistemleri-siemens-delta-schneider-programlama/</loc>
-    <lastmod>2026-12-16</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://muhendislik.gkmelektrik.com/rehber/otomasyon-nedir-endustriyel-plc-scada-makine-otomasyon-rehberi/</loc>
-    <lastmod>2026-12-16</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://muhendislik.gkmelektrik.com/rehber/endustriyel-otomasyon-fabrika-hat-modernizasyonu-anahtar-teslim/</loc>
-    <lastmod>2026-12-16</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://muhendislik.gkmelektrik.com/rehber/scada-sistemleri-turkiye-geneli-endustriyel-iot-izleme/</loc>
-    <lastmod>2026-12-16</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://muhendislik.gkmelektrik.com/rehber/kompanzasyon-panosu-fiyatlari-harmonik-filtreli-reaktif-guc/</loc>
+    <loc>https://muhendislik.gkmelektrik.com/rehber/elektrik-panosu-imalati-iec-61439-adp-mcc-tip-testli-pano/</loc>
     <lastmod>2026-12-16</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
@@ -127,13 +73,67 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://muhendislik.gkmelektrik.com/rehber/kompanzasyon-panosu-fiyatlari-harmonik-filtreli-reaktif-guc/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://muhendislik.gkmelektrik.com/rehber/metal-emc-kontrol-karti-60/</loc>
     <lastmod>2026-12-16</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://muhendislik.gkmelektrik.com/rehber/elektrik-panosu-imalati-iec-61439-adp-mcc-tip-testli-pano/</loc>
+    <loc>https://muhendislik.gkmelektrik.com/rehber/kocaeli-gebze-otomasyon-inverter-surucu-plc-ariza-tamiri/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://muhendislik.gkmelektrik.com/rehber/makine-otomasyonu-ozel-makine-servo-hmi-yazilim-cozumleri/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://muhendislik.gkmelektrik.com/rehber/otomasyon-firmalari-turkiye-endustriyel-muhendislik-cozum-ortagi/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://muhendislik.gkmelektrik.com/rehber/paketleme-harmonik-kompanzasyon-panosu-51/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://muhendislik.gkmelektrik.com/rehber/adapazari-otomasyon-sakarya-endustriyel-plc-scada-firmalari/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://muhendislik.gkmelektrik.com/rehber/endustriyel-otomasyon-fabrika-hat-modernizasyonu-anahtar-teslim/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://muhendislik.gkmelektrik.com/rehber/otomasyon-nedir-endustriyel-plc-scada-makine-otomasyon-rehberi/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://muhendislik.gkmelektrik.com/rehber/plc-otomasyon-sistemleri-siemens-delta-schneider-programlama/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://muhendislik.gkmelektrik.com/rehber/scada-sistemleri-turkiye-geneli-endustriyel-iot-izleme/</loc>
     <lastmod>2026-12-16</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
@@ -199,7 +199,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://muhendislik.gkmelektrik.com/rehber/kimya-optoizole-io-modul-94/</loc>
+    <loc>https://muhendislik.gkmelektrik.com/rehber/metal-optoizole-io-modul-71/</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
@@ -211,7 +211,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://muhendislik.gkmelektrik.com/rehber/metal-optoizole-io-modul-71/</loc>
+    <loc>https://muhendislik.gkmelektrik.com/rehber/kimya-optoizole-io-modul-94/</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
@@ -235,13 +235,13 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://muhendislik.gkmelektrik.com/rehber/konveyor-harmonik-kompanzasyon-panosu-66/</loc>
+    <loc>https://muhendislik.gkmelektrik.com/rehber/metal-siemens-scada-entegrasyonu-95/</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://muhendislik.gkmelektrik.com/rehber/kimya-optoizole-io-modul-36/</loc>
+    <loc>https://muhendislik.gkmelektrik.com/rehber/konveyor-harmonik-kompanzasyon-panosu-66/</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
@@ -253,31 +253,13 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://muhendislik.gkmelektrik.com/rehber/metal-siemens-scada-entegrasyonu-95/</loc>
+    <loc>https://muhendislik.gkmelektrik.com/rehber/kimya-optoizole-io-modul-36/</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://muhendislik.gkmelektrik.com/rehber/paketleme-harmonik-kompanzasyon-panosu-40/</loc>
-    <lastmod>2026-12-01</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://muhendislik.gkmelektrik.com/rehber/konveyor-emc-kontrol-karti-91/</loc>
-    <lastmod>2026-12-01</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://muhendislik.gkmelektrik.com/rehber/kimya-iot-veri-toplama-15/</loc>
-    <lastmod>2026-12-01</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://muhendislik.gkmelektrik.com/rehber/gida-optoizole-io-modul-55/</loc>
+    <loc>https://muhendislik.gkmelektrik.com/rehber/metal-harmonik-kompanzasyon-panosu-51/</loc>
     <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
@@ -289,7 +271,25 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://muhendislik.gkmelektrik.com/rehber/metal-harmonik-kompanzasyon-panosu-51/</loc>
+    <loc>https://muhendislik.gkmelektrik.com/rehber/konveyor-emc-kontrol-karti-91/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://muhendislik.gkmelektrik.com/rehber/paketleme-harmonik-kompanzasyon-panosu-40/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://muhendislik.gkmelektrik.com/rehber/gida-optoizole-io-modul-55/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://muhendislik.gkmelektrik.com/rehber/kimya-iot-veri-toplama-15/</loc>
     <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
@@ -373,13 +373,13 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://muhendislik.gkmelektrik.com/rehber/gida-harmonik-kompanzasyon-panosu-39/</loc>
+    <loc>https://muhendislik.gkmelektrik.com/rehber/metal-iot-veri-toplama-36/</loc>
     <lastmod>2026-11-19</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://muhendislik.gkmelektrik.com/rehber/metal-iot-veri-toplama-36/</loc>
+    <loc>https://muhendislik.gkmelektrik.com/rehber/gida-harmonik-kompanzasyon-panosu-39/</loc>
     <lastmod>2026-11-19</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
@@ -391,13 +391,13 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://muhendislik.gkmelektrik.com/rehber/beckhoff-twincat-3-ile-ethercat-cok-eksenli-hareket-kontrolu/</loc>
+    <loc>https://muhendislik.gkmelektrik.com/rehber/reaktif-guc-cezasi-nasil-onlenir-hizli-tristorlu-kompanzasyon/</loc>
     <lastmod>2026-11-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://muhendislik.gkmelektrik.com/rehber/reaktif-guc-cezasi-nasil-onlenir-hizli-tristorlu-kompanzasyon/</loc>
+    <loc>https://muhendislik.gkmelektrik.com/rehber/beckhoff-twincat-3-ile-ethercat-cok-eksenli-hareket-kontrolu/</loc>
     <lastmod>2026-11-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
@@ -421,6 +421,12 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://muhendislik.gkmelektrik.com/rehber/mcc-motor-kontrol-panosu-soft-starter-ve-vfd-secim-rehberi/</loc>
+    <lastmod>2026-11-14</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://muhendislik.gkmelektrik.com/rehber/kumas-kontrol-ve-otomatik-boy-kesme-makinesi-plc-otomasyonu/</loc>
     <lastmod>2026-11-14</lastmod>
     <changefreq>weekly</changefreq>
@@ -428,12 +434,6 @@
   </url>
   <url>
     <loc>https://muhendislik.gkmelektrik.com/rehber/soguk-hava-deposu-scada-ve-uzaktan-sicaklik-takip-sistemi-ots/</loc>
-    <lastmod>2026-11-14</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://muhendislik.gkmelektrik.com/rehber/mcc-motor-kontrol-panosu-soft-starter-ve-vfd-secim-rehberi/</loc>
     <lastmod>2026-11-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
