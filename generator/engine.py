@@ -1624,6 +1624,30 @@ def get_contextual_pillar_links(cat_key, current_slug=""):
             </aside>"""
 
 
+def render_zoom_gallery(badge_title, count_label, screens, bg_cls="bg-slate-900"):
+    """Render an uncropped, clickable fullscreen-zoom screenshot gallery."""
+    cards = "".join([f"""
+                <figure class="rounded-2xl overflow-hidden border border-slate-200 shadow-sm bg-white hover:border-sky-400 transition group cursor-zoom-in" onclick="openLightbox('{SITE_URL}/assets/{fn}', '{ttl} — {desc}')">
+                    <div class="relative overflow-hidden {bg_cls}">
+                        <img src="{SITE_URL}/assets/{fn}" alt="{ttl}" class="w-full h-64 object-contain {bg_cls} group-hover:scale-[1.02] transition duration-300" loading="eager">
+                        <span class="absolute top-2.5 right-2.5 bg-slate-950/80 text-white text-[10px] font-bold px-2.5 py-1 rounded-full">🔍 Büyüt</span>
+                    </div>
+                    <figcaption class="p-4">
+                        <div class="text-sm font-black text-slate-900 mb-1">{ttl}</div>
+                        <p class="text-xs text-slate-600 leading-relaxed font-medium">{desc}</p>
+                    </figcaption>
+                </figure>""" for fn, ttl, desc in screens])
+    return f"""
+            <div class="mb-10">
+                <div class="flex items-center justify-between mb-4">
+                    <span class="text-xs font-black uppercase tracking-wider text-sky-700">{badge_title}</span>
+                    <span class="text-[11px] font-bold text-slate-500">{count_label}</span>
+                </div>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">{cards}
+                </div>
+            </div>"""
+
+
 def build_article_page(article, all_discussions):
     header = get_base_header(active_nav=article["category"])
     footer = get_base_footer()
@@ -1689,69 +1713,29 @@ def build_article_page(article, all_discussions):
             ("mayteks-coklu-parti-istasyon-takip.webp", "7. Çoklu Müşteri & İstasyon Kuyruk Takibi", "Mavi Giyim, Koton ve Zorlu Tekstil partilerinin HT Kazan ve Rolik Sarım istasyonlarındaki canlı kuyruk durumu."),
             ("mayteks-boyahane-efatura-cari-takip.webp", "8. Boyahane E-Fatura (5/10 Tevkifat) & Cari Bakiye", "Sevkiyattan düşen irsaliyeleri %20 KDV + 5/10 fason tekstil tevkifatlı Resmi E-Fatura ve cari ekstreye dönüştürme ekranı.")
         ]
-        cards_boya = "".join([f"""
-                <figure class="rounded-2xl overflow-hidden border border-slate-200 shadow-sm bg-white hover:border-sky-400 transition group cursor-zoom-in" onclick="openLightbox('{SITE_URL}/assets/{fn}', '{ttl} — {desc}')">
-                    <div class="relative overflow-hidden bg-slate-100">
-                        <img src="{SITE_URL}/assets/{fn}" alt="{ttl} - Boyahane ve Tekstil Otomasyon Sistemi" class="w-full h-56 object-cover object-top group-hover:scale-[1.02] transition duration-300" loading="eager">
-                        <span class="absolute top-2.5 right-2.5 bg-slate-950/75 text-white text-[10px] font-bold px-2.5 py-1 rounded-full">🔍 Büyüt</span>
-                    </div>
-                    <figcaption class="p-4">
-                        <div class="text-sm font-black text-slate-900 mb-1">{ttl}</div>
-                        <p class="text-xs text-slate-600 leading-relaxed font-medium">{desc}</p>
-                    </figcaption>
-                </figure>""" for fn, ttl, desc in boya_screens])
-        field_gallery_html = f"""
-            <div class="mb-10">
-                <div class="flex items-center justify-between mb-4">
-                    <span class="text-xs font-black uppercase tracking-wider text-sky-700">📸 GERÇEK FABRİKA &amp; BOYAHANE SİSTEM EKRANLARI (İNCELEMEK İÇİN RESME TIKLAYIN)</span>
-                    <span class="text-[11px] font-bold text-slate-500">8 Canlı Modül</span>
-                </div>
-                <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">{cards_boya}
-                </div>
-            </div>"""
+        field_gallery_html = render_zoom_gallery("📸 GERÇEK FABRİKA &amp; BOYAHANE SİSTEM EKRANLARI (İNCELEMEK İÇİN RESME TIKLAYIN)", "8 Canlı Modül", boya_screens, "bg-slate-100")
     elif "kantar-ve-tartim-otomasyonu" in article["slug"]:
         article_og_img = "assets/ozsekerci-kantar-tartim-otomasyonu-scada.webp"
-        field_gallery_html = f"""
-            <div class="mb-8 grid grid-cols-1 sm:grid-cols-2 gap-4">
-                <figure class="rounded-2xl overflow-hidden border border-slate-200 shadow-sm bg-slate-50">
-                    <img src="{SITE_URL}/assets/ozsekerci-kantar-tartim-otomasyonu-scada.webp" alt="Özşekerci Gökmen Kantar ve Tartım Otomasyonu V2.4 PRO Ekranı" class="w-full h-56 object-cover" loading="eager">
-                    <figcaption class="p-3 text-xs font-semibold text-slate-600">Gökmen Kantar &amp; Tartım Otomasyonu V2.4 PRO (Brüt/Dara/Net &amp; Firma Takibi)</figcaption>
-                </figure>
-                <figure class="rounded-2xl overflow-hidden border border-slate-200 shadow-sm bg-slate-50">
-                    <img src="{SITE_URL}/assets/mayteks-tekstil-kantar-etiket-otomasyonu.webp" alt="Endüstriyel Terazi RS-232 Okuma ve Barkod Etiket Basım Otomasyonu" class="w-full h-56 object-cover" loading="eager">
-                    <figcaption class="p-3 text-xs font-semibold text-slate-600">RS-232 / Modbus Terazi Okuma &amp; Termal Barkod Etiket Yazılımı</figcaption>
-                </figure>
-            </div>"""
+        kantar_screens = [
+            ("ozsekerci-kantar-tartim-otomasyonu-scada.webp", "1. Gökmen Kantar & Tartım Otomasyonu V2.4 PRO", "Teraziden RS-232/TCP üzerinden canlı kilo çekme, brüt-dara-net hesabı, firma bazlı kayıt ve geçmiş tartım tablosu."),
+            ("mayteks-tekstil-kantar-etiket-otomasyonu.webp", "2. Terazi Okuma & Otomatik Termal Barkod Etiket Sistemi", "Kantar sabitlendiğinde (stabil) otomatik kayıt alıp Argox/Zebra yazıcıdan barkodlu ürün/top etiketi basan masaüstü yazılımı.")
+        ]
+        field_gallery_html = render_zoom_gallery("📸 GERÇEK KANTAR &amp; BARKOD OTOMASYON EKRANLARI (İNCELEMEK İÇİN RESME TIKLAYIN)", "2 Canlı Ekran", kantar_screens)
     elif "adaptor-ve-guc-kaynagi" in article["slug"]:
         article_og_img = "assets/adaptor-test-cihazi-otomasyon-yazilimi-pass.webp"
-        field_gallery_html = f"""
-            <div class="mb-8 grid grid-cols-1 sm:grid-cols-2 gap-4">
-                <figure class="rounded-2xl overflow-hidden border border-slate-200 shadow-sm bg-slate-50">
-                    <img src="{SITE_URL}/assets/adaptor-test-cihazi-otomasyon-yazilimi-pass.webp" alt="Endüstriyel Adaptör Test Sistemi Seri Port Akım Voltaj PASS Ekranı" class="w-full h-56 object-cover" loading="eager">
-                    <figcaption class="p-3 text-xs font-semibold text-slate-600">Otomatik Yük Testi (1.46A / 9W PASS) &amp; Canlı Seri Port Telemetri Yazılımı</figcaption>
-                </figure>
-                <figure class="rounded-2xl overflow-hidden border border-slate-200 shadow-sm bg-slate-50">
-                    <img src="{SITE_URL}/assets/adaptor-test-sistemi-24v-asiri-voltaj-koruma.webp" alt="Adaptör Test Sistemi 24V Aşırı Voltaj MOSFET Koruma Devresi" class="w-full h-56 object-cover" loading="eager">
-                    <figcaption class="p-3 text-xs font-semibold text-slate-600">24V Aşırı Voltaj Tespiti &amp; Donanımsal MOSFET Yük Koruma Ekranı</figcaption>
-                </figure>
-            </div>"""
+        adaptor_screens = [
+            ("adaptor-test-cihazi-otomasyon-yazilimi-pass.webp", "1. Otomatik Yük Testi — PASS (GEÇTİ) Ekranı", "9W yük altında taş dirençten geçen akım (1.46A) ve bara gerilimi (10.32V) INA219 sensörüyle canlı okunup seri port günlüğüne işlenir."),
+            ("adaptor-test-sistemi-24v-asiri-voltaj-koruma.webp", "2. 24V Aşırı Voltaj Tespiti & MOSFET Koruma", "Test hattına yanlışlıkla 24V adaptör takıldığında devre 17.18V üzerinde korumaya geçer, MOSFET yükü açılmaz (0.00A) ve kartlar yanmaz.")
+        ]
+        field_gallery_html = render_zoom_gallery("📸 GERÇEK ADAPTÖR TEST SİSTEMİ EKRANLARI (İNCELEMEK İÇİN RESME TIKLAYIN)", "2 Canlı Ekran", adaptor_screens)
     elif "gkm-ets-enerji-izleme" in article["slug"]:
         article_og_img = "assets/gkm-ets-enerji-izleme-ozet-paneli.webp"
-        field_gallery_html = f"""
-            <div class="mb-8 grid grid-cols-1 sm:grid-cols-3 gap-4">
-                <figure class="rounded-2xl overflow-hidden border border-slate-200 shadow-sm bg-slate-50">
-                    <img src="{SITE_URL}/assets/gkm-ets-enerji-izleme-ozet-paneli.webp" alt="GKM ETS Enerji İzleme Sistemi Toplam kWh Max Demand ve PF Riski" class="w-full h-48 object-cover" loading="eager">
-                    <figcaption class="p-3 text-xs font-semibold text-slate-600">GKM ETS — Toplam kWh, Max Demand &amp; PF Riski İzleme</figcaption>
-                </figure>
-                <figure class="rounded-2xl overflow-hidden border border-slate-200 shadow-sm bg-slate-50">
-                    <img src="{SITE_URL}/assets/gkm-ets-reaktif-ceza-enduktif-kapasitif-takip.webp" alt="GKM ETS Endüktif Yüzde 20 ve Kapasitif Yüzde 15 Reaktif Ceza Takibi" class="w-full h-48 object-cover" loading="eager">
-                    <figcaption class="p-3 text-xs font-semibold text-slate-600">Endüktif (%20) &amp; Kapasitif (%15) Reaktif Ceza Göstergeleri</figcaption>
-                </figure>
-                <figure class="rounded-2xl overflow-hidden border border-slate-200 shadow-sm bg-slate-50">
-                    <img src="{SITE_URL}/assets/gkm-ets-kompanzasyon-pf-trend-izleme.webp" alt="GKM ETS Kompanzasyon Güç Faktörü PF Trend Grafiği" class="w-full h-48 object-cover" loading="eager">
-                    <figcaption class="p-3 text-xs font-semibold text-slate-600">Kompanzasyon PF Trend Analizi &amp; Tahmini Reaktif Bedel</figcaption>
-                </figure>
-            </div>"""
+        ets_screens = [
+            ("gkm-ets-reaktif-ceza-enduktif-kapasitif-takip.webp", "1. Endüktif (%20) & Kapasitif (%15) Reaktif Ceza İbreleri", "Aylık ve günlük endüktif/kapasitif oranlar canlı kadranlarla izlenir; limitlere yaklaşıldığında pf_low kritik alarmı üretilir."),
+            ("gkm-ets-enerji-izleme-ozet-paneli.webp", "2. GKM ETS Canlı Özet Paneli (kWh, Max Demand & PF Riski)", "Toplam enerji tüketimi, Max Demand (kW), Güç Faktörü (PF) riski, maliyet (TRY) ve en çok tüketen bölümler tek ekranda sıralanır."),
+            ("gkm-ets-kompanzasyon-pf-trend-izleme.webp", "3. Kompanzasyon PF Trend Grafiği & Tahmini Ceza Analizi", "Güç faktörü (0.980 hedefi) saatlik trend grafiğiyle izlenir; son 1 saat / 24 saat reaktif riski ve tahmini günlük ceza bedeli hesaplanır.")
+        ]
+        field_gallery_html = render_zoom_gallery("📸 GERÇEK GKM ETS ENERJİ &amp; REAKTİF CEZA EKRANLARI (İNCELEMEK İÇİN RESME TIKLAYIN)", "3 Canlı Ekran", ets_screens)
     else:
         topic_img = get_topic_image(article)
         article_og_img = topic_img
