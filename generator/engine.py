@@ -78,7 +78,7 @@ def get_topic_image(article):
     if "tekstil-boyahane" in t_key:
         return "assets/tekstil-boyahane-refakat-karti-takip-sistemi.webp"
     if "kantar-ve-tartim-otomasyonu" in t_key:
-        return "assets/ozsekerci-kantar-tartim-otomasyonu-scada.webp"
+        return "assets/tir-kantari-ve-kantar-otomasyon-programi.webp"
     if "adaptor-ve-guc-kaynagi" in t_key:
         return "assets/adaptor-test-cihazi-otomasyon-yazilimi-pass.webp"
     if "gkm-ets-enerji-izleme" in t_key:
@@ -1697,10 +1697,10 @@ def build_article_page(article, all_discussions):
         ]
         field_gallery_html = render_zoom_gallery("📸 GERÇEK FABRİKA &amp; BOYAHANE SİSTEM EKRANLARI (İNCELEMEK İÇİN RESME TIKLAYIN)", "8 Canlı Modül", boya_screens, "bg-slate-100")
     elif "kantar-ve-tartim-otomasyonu" in article["slug"]:
-        article_og_img = "assets/ozsekerci-kantar-tartim-otomasyonu-scada.webp"
+        article_og_img = "assets/tir-kantari-ve-kantar-otomasyon-programi.webp"
         kantar_screens = [
-            ("ozsekerci-kantar-tartim-otomasyonu-scada.webp", "1. Özşekerci Gıda — Kantar Otomasyon Sistemi (Profesyonel Sürüm)", "1. Tartım (Giriş), 2. Tartım (Çıkış & Fiş Bas), Dara Kontrolleri, Seri Sniffer ve Kantar İçinde Bekleyen Araçlar canlı takip ekranı."),
-            ("mayteks-tekstil-kantar-etiket-otomasyonu.webp", "2. Terazi Okuma & Otomatik Termal Barkod Etiket Sistemi", "Kantar sabitlendiğinde (stabil) otomatik kayıt alıp Argox/Zebra yazıcıdan barkodlu ürün/top etiketi basan masaüstü yazılımı.")
+            ("tir-kantari-ve-kantar-otomasyon-programi.webp", "1. Tır Kantarı & Endüstriyel Kantar Otomasyon Programı (1. & 2. Tartım)", "Araç plakası, firma, ürün, irsaliye ve dara kontrolü ile 1. Tartım (Giriş) / 2. Tartım (Çıkış), otomatik kantar fişi basımı ve bekleyen araç takibi."),
+            ("mayteks-tekstil-kantar-etiket-otomasyonu.webp", "2. Terazi Okuma & Otomatik Termal Barkod Etiket Programı", "Kantar veya baskül sabitlendiğinde (stabil) otomatik kilo kaydı alıp Argox/Zebra yazıcıdan barkodlu ürün ve stok etiketi basan yazılım.")
         ]
         field_gallery_html = render_zoom_gallery("📸 GERÇEK KANTAR &amp; BARKOD OTOMASYON EKRANLARI (İNCELEMEK İÇİN RESME TIKLAYIN)", "2 Canlı Ekran", kantar_screens)
     elif "adaptor-ve-guc-kaynagi" in article["slug"]:
