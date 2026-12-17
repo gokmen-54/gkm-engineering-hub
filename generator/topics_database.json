@@ -1,5 +1,18 @@
 [
   {
+    "slug": "boyahane-otomasyonu-ve-boyahane-takip-programi-mes-scada",
+    "category": "makine-otomasyonu",
+    "category_title": "Makine Otomasyonu",
+    "title": "Boyahane Otomasyonu ve Boyahane Takip Programı (MES v2.5): HT Kazan, Ram Fırını, Rolik Sarım & E-Fatura",
+    "summary": "Boyahane fabrikaları için canlı SCADA/PLC bağlantılı mal ve süreç takibi, 8 kamaralı Ram fırın izleme, Demaş rolik sarım barkod kontrolü, otomatik boya reçetesi ve 5/10 tevkifatlı E-Fatura yazılımı.",
+    "target_audience": "Boyahane Sahipleri, Tekstil Fabrika Müdürleri & Üretim Planlama Ekipleri",
+    "reading_time": "10 dk okuma",
+    "diagram_type": "default",
+    "cta_headline": "Boyahaneniz İçin Canlı PLC/SCADA Bağlantılı Takip Programı Kurun",
+    "cta_text": "Ham kumaş deposundan HT boya kazanına, Effe Pasha Ram fırınından Demaş rolik sarımsaya ve E-Faturaya kadar tüm boyahanenizi tek ekrandan yönetin.",
+    "date": "2026-12-17"
+  },
+  {
     "slug": "kantar-ve-tartim-otomasyonu-terazi-barkod-yazici-entegrasyonu",
     "category": "makine-otomasyonu",
     "category_title": "Makine Otomasyonu",

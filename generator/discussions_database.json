@@ -1005,5 +1005,39 @@
         }
       ]
     }
+  ],
+  "boyahane-otomasyonu-ve-boyahane-takip-programi-mes-scada": [
+    {
+      "id": "q-by-1",
+      "author_name": "Turgut Demir",
+      "company": "Demir Tekstil Boyahane - Fabrika Genel Müdürü",
+      "date": "17.12.2026",
+      "question": "Boyahane takip programı mevcut Ram fırınlarımızın (ör. 8 kamaralı Effe Pasha) kamara sıcaklıklarını, HT kazan kuyruğunu ve rolik sarım masalarını tek panelden canlı gösterebiliyor mu?",
+      "replies": [
+        {
+          "author": "Gökmen Elektrik & Mühendislik Ekibi",
+          "role": "Tekstil Boyahane MES & SCADA Mühendisi",
+          "date": "17.12.2026",
+          "text": "Evet Turgut Bey. MAY-TEKS Boyahane MES v2.5 yazılımımız PLC/SCADA bağlantısı ile 8 ve 6 kamaralı Ram fırınlarının (K-1..K-8) sıcaklıklarını, hat hızını (m/dk), HT boya kazanı kuyruklarını ve Demaş/Ege rolik sarım masalarını gerçek zamanlı izler. Ayrıca her partiyi barkod okutarak 6 adımda (Ön Kasar → HT Kazan → Ram Kurutma → Rolik Sarım → Kalite Kontrol → Sevkiyat) canlı takip edersiniz.",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "q-by-2",
+      "author_name": "Selim Karaca",
+      "company": "Karaca Örme & Boya A.Ş. - Mali İşler",
+      "date": "17.12.2026",
+      "question": "Sevkiyatı yapılan boyalı kumaşlar için 5/10 fason tekstil tevkifatlı Resmi E-Fatura ve müşteri mal bakiye takibi de sistem içinde var mı?",
+      "replies": [
+        {
+          "author": "Gökmen Elektrik & Mühendislik Ekibi",
+          "role": "Kurumsal Yazılım & MES Mimarı",
+          "date": "17.12.2026",
+          "text": "Evet Selim Bey. Müşteri Mal Bakiye modülümüzde sevkiyattan düşen irsaliyeleri tek tıkla 5/10 fason tekstil tevkifatlı Resmi E-Fatura veya dahili cari hesap ekstresine dönüştürebilir, cep telefonundan (192.168.x.x yerel ağ veya bulut) anlık ciro ve alacak bakiyesini takip edebilirsiniz.",
+          "verified": true
+        }
+      ]
+    }
   ]
 }

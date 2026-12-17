@@ -73,6 +73,8 @@ CATEGORIES = {
 def get_topic_image(article):
     """Return a distinct, topic-matched image path for an article card and page."""
     t_key = (article["slug"] + " " + article["title"]).lower()
+    if "boyahane-otomasyonu" in t_key:
+        return "assets/mayteks-canli-mal-surec-takip-portali.webp"
     if "tekstil-boyahane" in t_key:
         return "assets/tekstil-boyahane-refakat-karti-takip-sistemi.webp"
     if "kantar-ve-tartim-otomasyonu" in t_key:
@@ -1080,6 +1082,25 @@ def build_homepage(articles):
         </div>
     </div>
 
+    <!-- Fullscreen Image Zoom Lightbox Modal -->
+    <div id="lightbox-modal" class="fixed inset-0 bg-slate-950/95 backdrop-blur-md z-50 flex items-center justify-center p-4 hidden" onclick="closeLightbox()">
+        <div class="max-w-6xl w-full max-h-[92vh] flex flex-col items-center justify-center relative" onclick="event.stopPropagation()">
+            <button onclick="closeLightbox()" class="absolute -top-11 right-0 text-white hover:text-sky-400 text-lg font-black">✕ Kapat</button>
+            <img id="lightbox-img" src="" alt="Büyütülmüş Ekran Görüntüsü" class="max-w-full max-h-[82vh] rounded-2xl object-contain shadow-2xl border border-white/20">
+            <p id="lightbox-caption" class="text-white text-xs sm:text-sm font-bold mt-3 text-center max-w-3xl"></p>
+        </div>
+    </div>
+    <script>
+    function openLightbox(imgSrc, caption) {{
+        document.getElementById('lightbox-img').src = imgSrc;
+        document.getElementById('lightbox-caption').textContent = caption || '';
+        document.getElementById('lightbox-modal').classList.remove('hidden');
+    }}
+    function closeLightbox() {{
+        document.getElementById('lightbox-modal').classList.add('hidden');
+    }}
+    </script>
+
     {footer}
 
     <!-- Interactive Inspection Modals Logic -->
@@ -1375,6 +1396,25 @@ def build_category_page(cat_key, articles):
         </div>
     </div>
 
+    <!-- Fullscreen Image Zoom Lightbox Modal -->
+    <div id="lightbox-modal" class="fixed inset-0 bg-slate-950/95 backdrop-blur-md z-50 flex items-center justify-center p-4 hidden" onclick="closeLightbox()">
+        <div class="max-w-6xl w-full max-h-[92vh] flex flex-col items-center justify-center relative" onclick="event.stopPropagation()">
+            <button onclick="closeLightbox()" class="absolute -top-11 right-0 text-white hover:text-sky-400 text-lg font-black">✕ Kapat</button>
+            <img id="lightbox-img" src="" alt="Büyütülmüş Ekran Görüntüsü" class="max-w-full max-h-[82vh] rounded-2xl object-contain shadow-2xl border border-white/20">
+            <p id="lightbox-caption" class="text-white text-xs sm:text-sm font-bold mt-3 text-center max-w-3xl"></p>
+        </div>
+    </div>
+    <script>
+    function openLightbox(imgSrc, caption) {{
+        document.getElementById('lightbox-img').src = imgSrc;
+        document.getElementById('lightbox-caption').textContent = caption || '';
+        document.getElementById('lightbox-modal').classList.remove('hidden');
+    }}
+    function closeLightbox() {{
+        document.getElementById('lightbox-modal').classList.add('hidden');
+    }}
+    </script>
+
     {footer}
 
     <!-- Interactive Inspection Modals Logic -->
@@ -1547,6 +1587,7 @@ CATEGORY_PILLAR_TARGETS = {
     ],
     "makine-otomasyonu": [
         ("/makine-otomasyonu/", "Makine Otomasyonu & Servo Sistemleri (Ana Kategori)"),
+        ("/rehber/boyahane-otomasyonu-ve-boyahane-takip-programi-mes-scada/", "Boyahane Otomasyonu & Boyahane Takip Programı (MES v2.5)"),
         ("/rehber/kantar-ve-tartim-otomasyonu-terazi-barkod-yazici-entegrasyonu/", "Endüstriyel Kantar, Tartım & Barkod Etiket Otomasyonu"),
         ("/rehber/tekstil-boyahane-uretim-takip-yazilimi-refakat-karti-recete-sistemi/", "Tekstil Boyahane Üretim & Refakat Kartı Takip Yazılımı"),
         ("/rehber/makine-otomasyonu-ozel-makine-servo-hmi-yazilim-cozumleri/", "Özel Makine Otomasyonu, Servo & HMI Yazılım Çözümleri"),
@@ -1636,22 +1677,37 @@ def build_article_page(article, all_discussions):
                     <figcaption class="p-3 text-xs font-semibold text-slate-600">Endüstriyel Terazi &amp; Termal Barkod Yazıcı Doğrudan PLC Entegrasyonu</figcaption>
                 </figure>
             </div>"""
-    elif "tekstil-boyahane" in article["slug"]:
-        article_og_img = "assets/tekstil-boyahane-refakat-karti-takip-sistemi.webp"
+    elif "tekstil-boyahane" in article["slug"] or "boyahane-otomasyonu" in article["slug"]:
+        article_og_img = "assets/mayteks-canli-mal-surec-takip-portali.webp"
+        boya_screens = [
+            ("mayteks-canli-mal-surec-takip-portali.webp", "1. Canlı Mal & Süreç Takip Portalı (SCADA/PLC Aktif)", "Depodaki ham kumaştan (5.250 kg) HT Boyama, Ram Fırını ve Rolik Sarıma kadar 6 adımlı gerçek zamanlı parti ve stok izleme."),
+            ("mayteks-ram-firini-8-kamara-hmi-izleme.webp", "2. 8 Kamaralı Ram Fırın Parkuru İzleme (HMI)", "Effe Pasha 8 & 6 kamara kurutma tünelinde K-1..K-8 sıcaklıkları (141°C-168°C), Fular-Ram/Termosol hesaplayıcı ve barkodla fırına alma."),
+            ("mayteks-rolik-sarim-demas-kontrol-masasi.webp", "3. Demaş & Ege Rolik Sarım Kontrol Masaları", "Demaş D-100, Elit-200 ve Ege masalarında barkod okutup sarıma başlama, metraj/kg kaydı ve tek tıkla müşteri çeki listesi yazdırma."),
+            ("mayteks-ham-kumas-depo-stok-takip.webp", "4. Müşteri Ham Kumaş Deposu & MES v2.5 Kontrolü", "5 barkod cihazı ve cep telefonu (192.168.x.x) erişimiyle ham kumaş girişi, irsaliye eşleştirme ve parti açma paneli."),
+            ("tekstil-boyahane-refakat-karti-takip-sistemi.webp", "5. Dijital A4 Boyahane Refakat Kartı & Barkod", "Fular-Ram sıkma/emdirme, Pad-Termosol fikse parametreleri, kimyasal dozaj ve barkodlu A4 refakat kartı yazdırma."),
+            ("tekstil-boyahane-boya-recetesi-otomasyonu.webp", "6. Otomatik Boya Reçetesi & Kimyasal Tartım", "1:8 flotte oranı (4000 L su), Glauber tuzu, soda ve reaktif boyar madde miktarlarını otomatik hesaplayan laboratuvar ekranı."),
+            ("mayteks-coklu-parti-istasyon-takip.webp", "7. Çoklu Müşteri & İstasyon Kuyruk Takibi", "Mavi Giyim, Koton ve Zorlu Tekstil partilerinin HT Kazan ve Rolik Sarım istasyonlarındaki canlı kuyruk durumu."),
+            ("mayteks-boyahane-efatura-cari-takip.webp", "8. Boyahane E-Fatura (5/10 Tevkifat) & Cari Bakiye", "Sevkiyattan düşen irsaliyeleri %20 KDV + 5/10 fason tekstil tevkifatlı Resmi E-Fatura ve cari ekstreye dönüştürme ekranı.")
+        ]
+        cards_boya = "".join([f"""
+                <figure class="rounded-2xl overflow-hidden border border-slate-200 shadow-sm bg-white hover:border-sky-400 transition group cursor-zoom-in" onclick="openLightbox('{SITE_URL}/assets/{fn}', '{ttl} — {desc}')">
+                    <div class="relative overflow-hidden bg-slate-100">
+                        <img src="{SITE_URL}/assets/{fn}" alt="{ttl} - Boyahane ve Tekstil Otomasyon Sistemi" class="w-full h-56 object-cover object-top group-hover:scale-[1.02] transition duration-300" loading="eager">
+                        <span class="absolute top-2.5 right-2.5 bg-slate-950/75 text-white text-[10px] font-bold px-2.5 py-1 rounded-full">🔍 Büyüt</span>
+                    </div>
+                    <figcaption class="p-4">
+                        <div class="text-sm font-black text-slate-900 mb-1">{ttl}</div>
+                        <p class="text-xs text-slate-600 leading-relaxed font-medium">{desc}</p>
+                    </figcaption>
+                </figure>""" for fn, ttl, desc in boya_screens])
         field_gallery_html = f"""
-            <div class="mb-8 grid grid-cols-1 sm:grid-cols-3 gap-4">
-                <figure class="rounded-2xl overflow-hidden border border-slate-200 shadow-sm bg-slate-50">
-                    <img src="{SITE_URL}/assets/tekstil-boyahane-refakat-karti-takip-sistemi.webp" alt="Tekstil Fabrika Boyahane Refakat Kartı ve Barkodlu Parti Takip Yazılımı" class="w-full h-48 object-cover" loading="eager">
-                    <figcaption class="p-3 text-xs font-semibold text-slate-600">Dijital Refakat Kartı, Fular-Ram &amp; Barkod Takip Ekranı</figcaption>
-                </figure>
-                <figure class="rounded-2xl overflow-hidden border border-slate-200 shadow-sm bg-slate-50">
-                    <img src="{SITE_URL}/assets/tekstil-boyahane-boya-recetesi-otomasyonu.webp" alt="Tekstil Boyahane Kimyasal Tartım ve Boya Reçetesi Otomasyon Yazılımı" class="w-full h-48 object-cover" loading="eager">
-                    <figcaption class="p-3 text-xs font-semibold text-slate-600">Otomatik Flotte (1:8) &amp; Boya Reçetesi Hesabı</figcaption>
-                </figure>
-                <figure class="rounded-2xl overflow-hidden border border-slate-200 shadow-sm bg-slate-50">
-                    <img src="{SITE_URL}/assets/mayteks-tekstil-kantar-etiket-otomasyonu.webp" alt="Mayteks Tekstil Boyahane Kantar ve Etiket Otomasyon Sistemi" class="w-full h-48 object-cover" loading="eager">
-                    <figcaption class="p-3 text-xs font-semibold text-slate-600">Tekstil Boyahane Kantar, Terazi &amp; Etiket Otomasyon Yazılımı</figcaption>
-                </figure>
+            <div class="mb-10">
+                <div class="flex items-center justify-between mb-4">
+                    <span class="text-xs font-black uppercase tracking-wider text-sky-700">📸 GERÇEK FABRİKA &amp; BOYAHANE SİSTEM EKRANLARI (İNCELEMEK İÇİN RESME TIKLAYIN)</span>
+                    <span class="text-[11px] font-bold text-slate-500">8 Canlı Modül</span>
+                </div>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">{cards_boya}
+                </div>
             </div>"""
     elif "kantar-ve-tartim-otomasyonu" in article["slug"]:
         article_og_img = "assets/ozsekerci-kantar-tartim-otomasyonu-scada.webp"
@@ -2023,6 +2079,25 @@ def build_article_page(article, all_discussions):
 
         </div>
     </main>
+
+    <!-- Fullscreen Image Zoom Lightbox Modal -->
+    <div id="lightbox-modal" class="fixed inset-0 bg-slate-950/95 backdrop-blur-md z-50 flex items-center justify-center p-4 hidden" onclick="closeLightbox()">
+        <div class="max-w-6xl w-full max-h-[92vh] flex flex-col items-center justify-center relative" onclick="event.stopPropagation()">
+            <button onclick="closeLightbox()" class="absolute -top-11 right-0 text-white hover:text-sky-400 text-lg font-black">✕ Kapat</button>
+            <img id="lightbox-img" src="" alt="Büyütülmüş Ekran Görüntüsü" class="max-w-full max-h-[82vh] rounded-2xl object-contain shadow-2xl border border-white/20">
+            <p id="lightbox-caption" class="text-white text-xs sm:text-sm font-bold mt-3 text-center max-w-3xl"></p>
+        </div>
+    </div>
+    <script>
+    function openLightbox(imgSrc, caption) {{
+        document.getElementById('lightbox-img').src = imgSrc;
+        document.getElementById('lightbox-caption').textContent = caption || '';
+        document.getElementById('lightbox-modal').classList.remove('hidden');
+    }}
+    function closeLightbox() {{
+        document.getElementById('lightbox-modal').classList.add('hidden');
+    }}
+    </script>
 
     {footer}
 
