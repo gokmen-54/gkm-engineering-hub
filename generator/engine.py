@@ -585,17 +585,20 @@ def get_base_footer():
                     <ul class="space-y-2 text-slate-300 mb-4">
                         <li><b>Telefon:</b> <a href="tel:{WHATSAPP_PHONE}" class="hover:text-white">{PHONE_DISPLAY}</a></li>
                         <li><b>WhatsApp Destek:</b> <a href="https://wa.me/{WHATSAPP_PHONE}" target="_blank" class="hover:text-emerald-400">+90 537 702 99 54</a></li>
-                        <li><b>Hizmet Sahası:</b> Sakarya, Kocaeli, Gebze, Bursa, Marmara & Tüm Türkiye</li>
+                        <li><b>Adres:</b> Gazi Süleyman Paşa Mah. Hacı Mecit Efendi Sk. No:8 Kat:2, 54700 Geyve / Sakarya</li>
+                        <li><b>Hizmet Sahası:</b> Sakarya, Düzce, Bolu, Kocaeli, Gebze, İstanbul &amp; Tüm Türkiye</li>
                     </ul>
                     <a href="https://wa.me/{WHATSAPP_PHONE}?text={urllib_quote('Merhaba, projemiz için teknik döküman paylaşmak istiyoruz.')}" target="_blank" class="inline-block bg-sky-600 hover:bg-sky-500 text-white px-4 py-2 rounded-xl text-xs font-bold transition shadow-md">
-                        Şema & Liste Gönder ➔
+                        Şema &amp; Liste Gönder ➔
                     </a>
                 </div>
             </div>
 
             <div class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-[11px] text-slate-400">
-                <p>© 2026 GKM Elektrik & Otomasyon Sistemleri. Tüm hakları saklıdır.</p>
-                <p>Programmatic Engineering Hub • Yüksek Performanslı Teknik Blog ve Müşteri Yakalama Motoru</p>
+                <p>© 2026 GKM Elektrik &amp; Otomasyon Sistemleri (Muhammet Mustafa Gökmen). Tüm hakları saklıdır.</p>
+                <div class="flex flex-wrap items-center gap-4">
+                    <a href="{SITE_URL}/gizlilik-kvkk/" class="text-sky-400 hover:text-white font-bold underline underline-offset-4">⚖️ KVKK Aydınlatma Metni, Çerez &amp; Gizlilik Politikası</a>
+                </div>
             </div>
         </div>
     </footer>
@@ -2059,6 +2062,11 @@ def build_article_page(article, all_discussions):
                             <textarea id="uqa-question" rows="3" placeholder="Örn: Makinemizde servo frenleme anında aşırı gerilim (DC Bus Overvoltage) alıyoruz, parametre veya reaktör seçimi nasıl olmalı?" required class="w-full bg-white border border-slate-300 rounded-xl p-3 text-xs font-medium text-slate-900 focus:ring-2 focus:ring-sky-500 focus:outline-none"></textarea>
                         </div>
 
+                        <label class="flex items-start gap-2.5 text-xs text-slate-700 font-semibold cursor-pointer">
+                            <input type="checkbox" required class="mt-0.5 rounded border-slate-300 text-sky-600 focus:ring-sky-500">
+                            <span><a href="{SITE_URL}/gizlilik-kvkk/" target="_blank" class="text-sky-700 underline font-bold">6698 Sayılı KVKK Aydınlatma Metni</a>'ni okudum; paylaştığım ad ve iletişim bilgilerimin yalnızca teknik danışmanlık ve teklif dönüşü amacıyla işlenmesine açık rıza veriyorum.</span>
+                        </label>
+
                         <div class="flex flex-col sm:flex-row items-center justify-between gap-4 pt-2">
                             <span class="text-[11px] text-slate-500 font-medium">🔒 Bilgileriniz gizli tutulur, yanıt WhatsApp veya e-posta ile iletilir.</span>
                             <button type="submit" class="w-full sm:w-auto bg-sky-600 hover:bg-sky-500 text-white font-black text-xs py-3 px-6 rounded-xl transition shadow-md shadow-sky-600/20">
@@ -2249,6 +2257,51 @@ Sitemap: {SITE_URL}/sitemap.xml
 """
 
 
+def build_kvkk_page():
+    """Generate 6698 KVKK, Cookie Policy, and Legal Disclosure page."""
+    header = get_base_header(active_nav="")
+    footer = get_base_footer()
+    return f"""<!DOCTYPE html>
+<html lang="tr" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KVKK Aydınlatma Metni, Gizlilik &amp; Çerez Politikası | GKM Elektrik &amp; Mühendislik</title>
+    <meta name="description" content="6698 Sayılı KVKK Aydınlatma Metni, Çerez (Cookie) Bilgilendirmesi ve GKM Elektrik Mühendislik künye/iletişim bilgileri.">
+    <link rel="icon" href="{SITE_URL}/favicon.ico" sizes="any">
+    <link rel="icon" type="image/png" sizes="192x192" href="{SITE_URL}/assets/favicon-192.png">
+    <link rel="canonical" href="{SITE_URL}/gizlilik-kvkk/">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800;900&display=swap');
+        body {{ font-family: 'Plus Jakarta Sans', sans-serif; }}
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased min-h-screen flex flex-col justify-between">
+    {header}
+    <main class="max-w-4xl mx-auto px-4 sm:px-6 py-12 flex-1 w-full">
+        <div class="bg-white rounded-3xl border border-slate-200 p-6 sm:p-10 shadow-sm space-y-6 text-sm leading-relaxed text-slate-700">
+            <h1 class="text-2xl sm:text-3xl font-black text-slate-950">KVKK Aydınlatma Metni, Gizlilik &amp; Çerez Politikası</h1>
+            <p><strong>1. Veri Sorumlusu ve Künye (6698 Sayılı KVKK &amp; 6563 Sayılı Kanun):</strong><br>
+            İşletme / Veri Sorumlusu: <strong>GKM Elektrik &amp; Mühendislik (Muhammet Mustafa Gökmen)</strong><br>
+            Adres: Gazi Süleyman Paşa Mah. Hacı Mecit Efendi Sk. No:8 Kat:2, 54700 Geyve / Sakarya<br>
+            Telefon / WhatsApp: +90 537 702 99 54 • Web: <a href="{SITE_URL}/" class="text-sky-700 underline">{SITE_URL}/</a></p>
+
+            <p><strong>2. Hangi Kişisel Veriler Hangi Amaçla İşlenir?</strong><br>
+            Bu internet sitesinde doğrudan çevrim içi kredi kartı tahsilatı veya mesafeli satış yapılmamaktadır. Yalnızca "Teknik Soru Sor" formunu veya WhatsApp/telefon iletişim kanallarını kendi rızanızla kullandığınızda paylaştığınız Ad-Soyad, Firma Adı, Telefon Numarası ve teknik soru bilgileri; tarafınıza mühendislik desteği ve proje teklifi sunmak amacıyla sınırlı olarak işlenir ve üçüncü kişilere reklam amacıyla satılmaz/aktarılmaz.</p>
+
+            <p><strong>3. Çerez (Cookie) ve Yerel Bellek Politikası:</strong><br>
+            Sitemizde reklam, davranışsal takip veya üçüncü taraf pazarlama çerezleri kullanılmamaktadır. Yalnızca teknik soru formunu doldurduğunuzda girdiğiniz sorunun ekranınızda kaybolmaması için tarayıcınızın yerel depolama alanı (<code>localStorage</code>) kullanılabilir; bu veriyi istediğiniz an tarayıcı ayarlarından silebilirsiniz.</p>
+
+            <p><strong>4. KVKK Madde 11 Kapsamındaki Haklarınız:</strong><br>
+            6698 sayılı Kanun'un 11. maddesi uyarınca kişisel verilerinizin işlenip işlenmediğini öğrenme, düzeltilmesini veya silinmesini talep etme haklarınız için +90 537 702 99 54 numaralı hattan veya yukarıdaki açık adresimiz üzerinden bizimle iletişime geçebilirsiniz.</p>
+        </div>
+    </main>
+    {footer}
+</body>
+</html>"""
+
+
 def compile_site():
     print("[SSG] Derleme baslatildi...")
     articles = load_all_articles()
@@ -2315,7 +2368,13 @@ def compile_site():
         f.write(sw_html)
     print(" -> /isletme-yazilimlari-web/index.html (İşletme Yazılımları & Web Demoları) olusturuldu.")
 
-    # 6. Admin Panel (/admin/)
+    # 6. Admin Panel (/admin/) & KVKK / Gizlilik (/gizlilik-kvkk/)
+    kvkk_dir = os.path.join(DIST_DIR, "gizlilik-kvkk")
+    os.makedirs(kvkk_dir, exist_ok=True)
+    with open(os.path.join(kvkk_dir, "index.html"), "w", encoding="utf-8") as f:
+        f.write(build_kvkk_page())
+    print(" -> /gizlilik-kvkk/index.html (KVKK & Gizlilik Politikası) olusturuldu.")
+
     admin_dir = os.path.join(DIST_DIR, "admin")
     os.makedirs(admin_dir, exist_ok=True)
     admin_header = get_base_header(active_nav="")
