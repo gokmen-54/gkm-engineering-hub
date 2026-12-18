@@ -1120,25 +1120,6 @@ def build_homepage(articles):
         </div>
     </div>
 
-    <!-- Fullscreen Image Zoom Lightbox Modal -->
-    <div id="lightbox-modal" class="fixed inset-0 bg-slate-950/95 backdrop-blur-md z-50 flex items-center justify-center p-4 hidden" onclick="closeLightbox()">
-        <div class="max-w-6xl w-full max-h-[92vh] flex flex-col items-center justify-center relative" onclick="event.stopPropagation()">
-            <button onclick="closeLightbox()" class="absolute -top-11 right-0 text-white hover:text-sky-400 text-lg font-black">✕ Kapat</button>
-            <img id="lightbox-img" src="" alt="Büyütülmüş Ekran Görüntüsü" class="max-w-full max-h-[82vh] rounded-2xl object-contain shadow-2xl border border-white/20">
-            <p id="lightbox-caption" class="text-white text-xs sm:text-sm font-bold mt-3 text-center max-w-3xl"></p>
-        </div>
-    </div>
-    <script>
-    function openLightbox(imgSrc, caption) {{
-        document.getElementById('lightbox-img').src = imgSrc;
-        document.getElementById('lightbox-caption').textContent = caption || '';
-        document.getElementById('lightbox-modal').classList.remove('hidden');
-    }}
-    function closeLightbox() {{
-        document.getElementById('lightbox-modal').classList.add('hidden');
-    }}
-    </script>
-
     {footer}
 
     <!-- Interactive Inspection Modals Logic -->
@@ -1436,25 +1417,6 @@ def build_category_page(cat_key, articles):
             </div>
         </div>
     </div>
-
-    <!-- Fullscreen Image Zoom Lightbox Modal -->
-    <div id="lightbox-modal" class="fixed inset-0 bg-slate-950/95 backdrop-blur-md z-50 flex items-center justify-center p-4 hidden" onclick="closeLightbox()">
-        <div class="max-w-6xl w-full max-h-[92vh] flex flex-col items-center justify-center relative" onclick="event.stopPropagation()">
-            <button onclick="closeLightbox()" class="absolute -top-11 right-0 text-white hover:text-sky-400 text-lg font-black">✕ Kapat</button>
-            <img id="lightbox-img" src="" alt="Büyütülmüş Ekran Görüntüsü" class="max-w-full max-h-[82vh] rounded-2xl object-contain shadow-2xl border border-white/20">
-            <p id="lightbox-caption" class="text-white text-xs sm:text-sm font-bold mt-3 text-center max-w-3xl"></p>
-        </div>
-    </div>
-    <script>
-    function openLightbox(imgSrc, caption) {{
-        document.getElementById('lightbox-img').src = imgSrc;
-        document.getElementById('lightbox-caption').textContent = caption || '';
-        document.getElementById('lightbox-modal').classList.remove('hidden');
-    }}
-    function closeLightbox() {{
-        document.getElementById('lightbox-modal').classList.add('hidden');
-    }}
-    </script>
 
     {footer}
 
