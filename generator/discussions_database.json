@@ -1091,5 +1091,41 @@
         }
       ]
     }
+  ],
+  "scada-sistemleri-turkiye-geneli-endustriyel-iot-izleme": [
+    {
+      "id": "q-sc-1",
+      "author_name": "Bülent Arslan",
+      "company": "Gebze Güzeller OSB Otomotiv Yan Sanayi - Bakım Müdürü",
+      "date": "21.12.2026",
+      "question": "Gebze'deki fabrikamızda farklı marka PLC'ler (Siemens + Delta) ve enerji analizörleri var; SCADA firmaları bunları tek ekranda lisans maliyeti şişirmeden birleştirebiliyor mu?",
+      "replies": [
+        {
+          "author": "Gökmen Elektrik & Mühendislik Ekibi",
+          "role": "SCADA & Endüstriyel IoT Mühendisi",
+          "date": "21.12.2026",
+          "text": "Evet Bülent Bey. Gebze, Dilovası ve Kocaeli OSB'lerdeki tesislerde PROFINET, Modbus TCP ve OPC-UA köprüsü ile farklı marka PLC ve sayaçları tek SCADA ekranında birleştiriyoruz. İsteğe göre WinCC veya yıllık lisans ücreti olmayan web tabanlı SCADA altyapısı kuruyoruz.",
+          "verified": true
+        }
+      ]
+    }
+  ],
+  "elektrik-panosu-imalati-iec-61439-adp-mcc-tip-testli-pano": [
+    {
+      "id": "q-pn-1",
+      "author_name": "Metin Yalçın",
+      "company": "Kocaeli Makine İmalat A.Ş. - Satın Alma Şefi",
+      "date": "21.12.2026",
+      "question": "Elektrik panosu imalatı için tek hat şemamız yoksa sıfırdan EPLAN çizimi yapıp tip testli ADP/MCC ve PLC panosu üretiyor musunuz?",
+      "replies": [
+        {
+          "author": "Gökmen Elektrik & Mühendislik Ekibi",
+          "role": "Pano İmalat & EPLAN Proje Mühendisi",
+          "date": "21.12.2026",
+          "text": "Evet Metin Bey. Motor güç listenizi veya makine I/O gereksinimlerinizi iletmeniz yeterli; sıfırdan EPLAN tek hat/kumanda projelendirmesini yapıyor, bara ve kablo kesiti hesaplarını doğrulayıp FAT testli olarak panonuzu teslim ediyoruz.",
+          "verified": true
+        }
+      ]
+    }
   ]
 }

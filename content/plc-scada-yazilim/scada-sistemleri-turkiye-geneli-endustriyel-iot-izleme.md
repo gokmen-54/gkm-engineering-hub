@@ -1,25 +1,32 @@
 ---
-title: "SCADA Sistemleri & Endüstriyel Otomasyon | Uzaktan İzleme, Enerji & OEE SCADA"
-summary: "Türkiye geneli fabrikalar ve soğuk hava depoları için merkezi SCADA sistemleri, Modbus/OPC-UA veri toplama, OEE verimlilik ekranları ve WhatsApp alarm otomasyonu."
+title: "SCADA Sistemleri & SCADA Firmaları Rehberi: Gebze, Kocaeli, Sakarya & Türkiye Geneli Endüstriyel İzleme"
+summary: "Türkiye geneli fabrikalar ve Gebze/Kocaeli/Sakarya OSB tesisleri için merkezi SCADA sistemleri, WinCC/Ignition/Delta SCADA kurulumu, Modbus/OPC-UA veri toplama ve OEE izleme."
 category: "plc-scada-yazilim"
 category_title: "PLC & SCADA Yazılım"
 slug: "scada-sistemleri-turkiye-geneli-endustriyel-iot-izleme"
-date: "2026-12-16"
-reading_time: "8 dk okuma"
+date: "2026-12-21"
+reading_time: "9 dk okuma"
 target_audience: "Fabrika Yöneticileri, Enerji Yöneticileri & Otomasyon Ekipleri"
 diagram_type: "scada_iot"
-cta_headline: "Tesisinizi Tek Ekrandan ve Cepten İzleyin"
-cta_text: "Mevcut PLC ve enerji analizörlerinizi SCADA altyapısına bağlayıp canlı raporlama ve alarm sistemi kuralım."
+cta_headline: "Tesisinizi Tek Ekrandan ve Cepten İzleyin — SCADA Teklifi Alın"
+cta_text: "Gebze, Kocaeli, Sakarya, Düzce, İstanbul ve tüm Türkiye'deki mevcut PLC/sayaçlarınızı merkezi SCADA altyapısına bağlıyoruz."
 ---
 
-## SCADA Sistemleri & Endüstriyel Otomasyon | Uzaktan İzleme, Enerji & OEE SCADA
+## SCADA Sistemleri & SCADA Firmaları Seçerken Nelere Dikkat Edilmelidir?
 
-Türkiye geneli fabrikalar ve soğuk hava depoları için merkezi SCADA sistemleri, Modbus/OPC-UA veri toplama, OEE verimlilik ekranları ve WhatsApp alarm otomasyonu.
+Sanayi tesislerinde üretimi anlık görememek, makine duruş nedenlerini kağıttan takip etmek ve enerji tüketimini analiz edememek her ay ciddi verimlilik kaybına yol açar. Doğru **SCADA firmaları** ile çalışmak; yalnızca ekrana birkaç değer yazdırmak değil, **sahadaki PLC, sürücü ve enerji analizörlerini yıllarca kesintisiz çalışacak bir veri omurgasında birleştirmektir**.
 
-Sanayi tesislerinde manuel müdahaleye açık süreçler, birbiriyle haberleşemeyen makineler ve arıza tespitinin uzun sürmesi ciddi üretim kayıplarına yol açar.
+### SCADA Sistemleri Kurulumunda Çözdüğümüz Temel Sorunlar
 
-### SCADA Sistemleri & Endüstriyel Otomasyon | Uzaktan İzleme, Enerji & OEE SCADA Kapsamında Sunduğumuz Gelişmiş Çözümler
+1. **Farklı Marka PLC ve Sayaçların Tek Ekranda Toplanması:**
+   Tesisinizde bir hatta Siemens S7-1200/1500, diğer hatta Delta veya Schneider PLC, panolarda ise farklı enerji analizörleri olabilir. OPC-UA, Modbus RTU/TCP, PROFINET ve MQTT protokolleriyle hepsini tek merkezi SCADA ekranında topluyoruz.
+2. **Gebze, Kocaeli, Sakarya & İstanbul OSB Fabrikalarında Canlı OEE & Arıza Takibi:**
+   Gebze, Dilovası, İzmit, Adapazarı ve İstanbul sanayi bölgelerindeki tesislerde üretim hızı, duruş nedenleri, sıcaklık/basınç trendleri ve vardiya raporları otomatik arşivlenir.
+3. **Telefon & Web Üzerinden Anlık Alarm (SMS / WhatsApp / E-Posta):**
+   Kritik bir motor termik attığında, soğuk oda sıcaklığı yükseldiğinde veya reaktif güç sınırı aşıldığında sorumlu mühendise anında bildirim gider.
 
-1. **Saha Keşfi & Anahtar Teslim Mühendislik:** Fabrika Yöneticileri, Enerji Yöneticileri & Otomasyon Ekipleri için mevcut makine, pano ve haberleşme altyapısı yerinde analiz edilerek en verimli PLC/SCADA mimarisi kurulur.
-2. **Kesintisiz Haberleşme & Canlı İzleme:** Siemens TIA Portal, Delta, Schneider veya Beckhoff TwinCAT altyapıları Modbus RTU/TCP, PROFINET ve MQTT protokolleriyle merkezi izlemeye bağlanır.
-3. **Hızlı Arıza Teşhisi & 7/24 Teknik Destek:** Türkçe alarm ağacı, uzaktan erişim ve detaylı dokümantasyon ile duruş süreleri minimuma indirilir.
+### Hangi SCADA Altyapısını Seçmelisiniz?
+
+- **Siemens WinCC Unified / TIA Portal SCADA:** Mevcut altyapısı tamamen Siemens olan büyük hatlar için yüksek kararlılık.
+- **Web Tabanlı / Python & IIoT SCADA (Lisans Maliyetsiz):** Ekran/tag başı ağır yıllık lisans ücreti ödemeden sınırsız kullanıcı ve cep telefonu erişimi isteyen işletmeler için ideal çözüm.
+- **Mevcut HMI'ları SCADA'ya Bağlama:** Panolarınızı sökmeden mevcut saha operatör panellerinizi merkezi izleme odasına bağlıyoruz.

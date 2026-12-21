@@ -1322,12 +1322,41 @@ def build_category_page(cat_key, articles):
         </article>
         """
 
+    cat_title_tag = (
+        "Makine Otomasyonu | Özel Makine, Servo, PLC &amp; HMI Yazılım Çözümleri | GKM Elektrik"
+        if cat_key == "makine-otomasyonu"
+        else f"{cat_info['title']} | Sakarya, Kocaeli, İstanbul &amp; Türkiye Geneli | GKM Elektrik"
+    )
+    cat_extra_seo = ""
+    if cat_key == "makine-otomasyonu":
+        cat_extra_seo = """
+        <section class="mt-12 bg-white rounded-3xl border border-slate-200 p-6 sm:p-10 shadow-sm space-y-5">
+            <h2 class="text-2xl font-black text-slate-950">Makine Otomasyonu: Neden Özel PLC &amp; Servo Mimari Tercih Edilmelidir?</h2>
+            <p class="text-sm sm:text-base text-slate-700 leading-relaxed">
+                Özel üretim makinelerinde (boy kesim, paketleme, dolum, kumaş sarım, pres besleme ve CNC hatları) hız ve fire oranını belirleyen temel faktör; <strong>servo sürücü, enkoder ve PLC haberleşme senkronizasyonudur</strong>. GKM Elektrik olarak Türkiye genelindeki makine imalatçılarına (OEM) ve fabrikalara Siemens, Beckhoff TwinCAT 3, Delta ve Schneider tabanlı anahtar teslim makine otomasyonu kuruyoruz.
+            </p>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-4 pt-2">
+                <div class="p-4 rounded-2xl bg-slate-50 border border-slate-200">
+                    <h3 class="font-black text-slate-900 text-sm mb-1">1. Elektronik Kam &amp; Servo Senkron</h3>
+                    <p class="text-xs text-slate-600 leading-relaxed">Mekanik dişli ve kamları ortadan kaldıran, milisaniye altı EtherCAT / PROFINET çok eksenli hareket kontrolü.</p>
+                </div>
+                <div class="p-4 rounded-2xl bg-slate-50 border border-slate-200">
+                    <h3 class="font-black text-slate-900 text-sm mb-1">2. Türkçe Operatör HMI &amp; Reçete</h3>
+                    <p class="text-xs text-slate-600 leading-relaxed">Tek tuşla ürün boyu/hızı değiştirme, adım adım Türkçe arıza teşhis ekranı ve üretim sayacı.</p>
+                </div>
+                <div class="p-4 rounded-2xl bg-slate-50 border border-slate-200">
+                    <h3 class="font-black text-slate-900 text-sm mb-1">3. Pano İmalatı &amp; Sahada Devreye Alma</h3>
+                    <p class="text-xs text-slate-600 leading-relaxed">EPLAN şema çizimi, CE / ISO 13849-1 emniyet devresi ve Türkiye geneli yerinde kurulum garantisi.</p>
+                </div>
+            </div>
+        </section>"""
+
     return f"""<!DOCTYPE html>
 <html lang="tr" class="scroll-smooth">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>{cat_info['title']} | Sakarya &amp; Adapazarı Otomasyon Çözümleri | GKM Elektrik</title>
+    <title>{cat_title_tag}</title>
     <meta name="description" content="{cat_info['desc']}">
     <meta name="keywords" content="{cat_info['title']}, sakarya otomasyon, adapazarı otomasyon, gkm elektrik, sakarya plc scada, endüstriyel pano imalatı">
     <meta property="og:image" content="{SITE_URL}/{cat_info['img']}">
@@ -1390,6 +1419,7 @@ def build_category_page(cat_key, articles):
         <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
             {cards_html}
         </div>
+        {cat_extra_seo}
     </main>
 
     <!-- Global Fullscreen Image Lightbox Modal -->
