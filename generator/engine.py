@@ -2306,6 +2306,18 @@ Allow: /
 User-agent: Yandex
 Allow: /
 
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
 # Block admin panel from crawling
 User-agent: *
 Disallow: /admin/
@@ -2470,6 +2482,31 @@ def compile_site():
     with open(os.path.join(DIST_DIR, "robots.txt"), "w", encoding="utf-8") as f:
         f.write(build_robots_txt())
     print(" -> robots.txt olusturuldu.")
+
+    llms_txt = f"""# GKM Elektrik & Mühendislik Otomasyon Sistemleri
+> Sakarya (Geyve / Adapazarı / Hendek / Arifiye), Kocaeli/Gebze, Düzce, Bolu, Bursa, İstanbul ve Türkiye geneli endüstriyel makine otomasyonu, PLC/SCADA yazılımı, soğuk hava deposu otomasyonu ve IEC 61439 tip testli elektrik panosu imalatı.
+
+## Ana Hizmet Kategorileri
+- [Makine Otomasyonu & Servo/HMI]({SITE_URL}/makine-otomasyonu/)
+- [PLC Programlama & SCADA Yazılım]({SITE_URL}/plc-scada-yazilim/)
+- [Elektrik Panosu İmalatı (IEC 61439 / ADP / MCC)]({SITE_URL}/elektrik-panosu-salt/)
+- [Endüstriyel PCB & Gömülü Sistemler]({SITE_URL}/pcb-elektronik-tasarim/)
+- [Hizmet Bölgelerimiz (14 Sanayi Bölgesi / OSB)]({SITE_URL}/hizmet-bolgeleri/)
+
+## Ücretsiz Mühendislik Hesaplama Araçları
+- [Motor Akımı, Sigorta, Kontaktör & Kablo Kesiti Hesaplayıcı]({SITE_URL}/arac/motor-akimi-ve-sigorta-hesaplama/)
+- [Soğuk Oda Kapasite (kW / BTU / HP) Hesaplayıcı]({SITE_URL}/arac/soguk-oda-kapasite-hesaplama/)
+- [Kompanzasyon kVAr & Reaktif Ceza Riski Hesaplayıcı]({SITE_URL}/arac/kompanzasyon-kvar-hesaplama/)
+- [Tüm Mühendislik Hesaplayıcıları]({SITE_URL}/hesaplama/)
+
+## İletişim & Resmi Web Sitesi
+- Resmi E-Ticaret & Şalt Mağazası: {MAIN_WEBSITE}
+- Telefon / WhatsApp: +90 537 702 99 54
+- Adres: Gazi Süleyman Paşa Mah. Hacı Mecit Efendi Sk. No:8 Kat:2, 54700 Geyve / Sakarya
+"""
+    with open(os.path.join(DIST_DIR, "llms.txt"), "w", encoding="utf-8") as f:
+        f.write(llms_txt)
+    print(" -> llms.txt olusturuldu.")
 
     # CNAME for Custom Subdomain (muhendislik.gkmelektrik.com)
     with open(os.path.join(DIST_DIR, "CNAME"), "w", encoding="utf-8") as f:
