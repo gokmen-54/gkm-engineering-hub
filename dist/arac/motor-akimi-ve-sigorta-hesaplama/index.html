@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="tr" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Motor Akımı, Sigorta, Kontaktör &amp; Kablo Kesiti Hesaplama | GKM Mühendislik</title>
+    <meta name="description" content="Ücretsiz motor akımı (kW - Amper) hesaplama aracı: motor gücüne göre nominal akım, termik şalter, kontaktör ve kablo kesiti seçimi + hazır kW/Amper tablosu.">
+    <link rel="icon" href="https://muhendislik.gkmelektrik.com/favicon.ico" sizes="any">
+    <link rel="icon" type="image/png" sizes="192x192" href="https://muhendislik.gkmelektrik.com/assets/favicon-192.png">
+    <link rel="icon" type="image/png" sizes="96x96" href="https://muhendislik.gkmelektrik.com/assets/favicon-96.png">
+    <link rel="icon" type="image/png" sizes="48x48" href="https://muhendislik.gkmelektrik.com/assets/favicon-48.png">
+    <link rel="apple-touch-icon" href="https://muhendislik.gkmelektrik.com/assets/apple-touch-icon.png">
+    <link rel="canonical" href="https://muhendislik.gkmelektrik.com/arac/motor-akimi-ve-sigorta-hesaplama/">
+    <script type="application/ld+json">[{"@context": "https://schema.org", "@type": "WebApplication", "name": "3 Faz & 1 Faz Motor Akımı, Sigorta, Kontaktör ve Kablo Kesiti Hesaplayıcı", "description": "Ücretsiz motor akımı (kW - Amper) hesaplama aracı: motor gücüne göre nominal akım, termik şalter, kontaktör ve kablo kesiti seçimi + hazır kW/Amper tablosu.", "url": "https://muhendislik.gkmelektrik.com/arac/motor-akimi-ve-sigorta-hesaplama/", "applicationCategory": "EngineeringApplication", "operatingSystem": "Web", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "TRY"}, "publisher": {"@type": "Organization", "name": "GKM Elektrik & Mühendislik", "url": "https://muhendislik.gkmelektrik.com", "sameAs": ["https://gkmelektrik.com"]}}, {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "15 kW 3 faz motor kaç amper çeker?", "acceptedAnswer": {"@type": "Answer", "text": "400V şebekede cos φ = 0.85 ve %90 verim kabulüyle 15 kW asenkron motor yaklaşık 28.3 A nominal akım çeker."}}, {"@type": "Question", "name": "Motorlarda yıldız-üçgen mi yoksa VFD sürücü mü tercih edilmeli?", "acceptedAnswer": {"@type": "Answer", "text": "Pompa, fan ve konveyör gibi değişken yüklerde VFD (invertör) hem kalkış akımını düşürür hem de ciddi enerji tasarrufu sağlar."}}]}]</script>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800;900&display=swap');
+        body { font-family: 'Plus Jakarta Sans', sans-serif; }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased min-h-screen flex flex-col justify-between">
+    
+    <!-- Top Announcement Bar (Deep Navy matching gkmelektrik.com) -->
+    <div class="bg-[#001c30] text-slate-300 text-xs py-2.5 px-4 border-b border-sky-950">
+        <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-3">
+            <div class="flex items-center gap-2">
+                <span class="inline-block w-2 h-2 rounded-full bg-sky-400 animate-pulse"></span>
+                <span class="font-bold text-white">GKM Elektrik & Mühendislik:</span>
+                <span class="hidden md:inline text-slate-300">Özel Makine Otomasyonu, PLC/SCADA, PCB ve Tip Testli Pano İmalatı</span>
+            </div>
+            <div class="flex items-center gap-5 text-xs font-semibold">
+                <a href="https://muhendislik.gkmelektrik.com/hesaplama/" class="text-amber-400 hover:text-amber-300 flex items-center gap-1 transition">
+                    <span>⚡ <b>Mühendislik Hesaplama Araçları</b></span>
+                </a>
+                <a href="https://gkmelektrik.com" target="_blank" class="text-sky-400 hover:text-sky-300 flex items-center gap-1 transition hidden sm:flex">
+                    <span>Resmi Şalt Mağazası: <b>gkmelektrik.com</b></span> ➔
+                </a>
+                <a href="tel:905377029954" class="text-slate-300 hover:text-white hidden lg:flex items-center gap-1">
+                    <span>📞 0537 702 99 54</span>
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Clean Navigation Header (White with backdrop blur) -->
+    <header class="bg-white/95 backdrop-blur-md border-b border-slate-200 sticky top-0 z-50 shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 h-20 flex items-center justify-between gap-4">
+            
+            <!-- Real Official Logo from gkmelektrik.com -->
+            <a href="https://muhendislik.gkmelektrik.com/" class="flex items-center gap-3">
+                <img src="https://muhendislik.gkmelektrik.com/assets/logo.webp" alt="Gökmen Elektrik Logo" class="h-10 sm:h-12 w-auto object-contain">
+                <div class="border-l border-slate-200 pl-3 hidden sm:block">
+                    <span class="text-xs font-black tracking-wider text-slate-900 block uppercase">MÜHENDİSLİK HUB</span>
+                    <span class="text-[10px] text-sky-700 font-bold uppercase tracking-wider block">Endüstriyel Otomasyon & Ar-Ge</span>
+                </div>
+            </a>
+
+            <!-- Nav Links -->
+            <nav class="hidden xl:flex items-center gap-6 text-xs sm:text-sm font-bold text-slate-700">
+                <a href="https://muhendislik.gkmelektrik.com/makine-otomasyonu/" class="hover:text-sky-600 transition ">Makine Otomasyonu</a>
+                <a href="https://muhendislik.gkmelektrik.com/plc-scada-yazilim/" class="hover:text-sky-600 transition ">PLC & SCADA</a>
+                <a href="https://muhendislik.gkmelektrik.com/pcb-elektronik-tasarim/" class="hover:text-sky-600 transition ">PCB Tasarımı</a>
+                <a href="https://muhendislik.gkmelektrik.com/elektrik-panosu-salt/" class="hover:text-sky-600 transition ">Pano & Şalt</a>
+                <a href="https://muhendislik.gkmelektrik.com/isletme-yazilimlari-web/" class="hover:text-indigo-600 transition text-indigo-700 flex items-center gap-1 "><span>💻 Yazılım & Web</span></a>
+                <a href="https://muhendislik.gkmelektrik.com/projeler/" class="hover:text-sky-600 transition ">Vaka Analizleri</a>
+                <a href="https://muhendislik.gkmelektrik.com/hesaplama/" class="hover:text-sky-600 transition text-amber-600 flex items-center gap-1.5 font-extrabold underline">
+                    <span>📐 Hesaplama</span>
+                    <span class="bg-amber-100 text-amber-800 text-[10px] font-black px-1.5 py-0.5 rounded-full uppercase">Ücretsiz</span>
+                </a>
+            </nav>
+
+            <!-- Conversion Action Buttons -->
+            <div class="flex items-center gap-3">
+                <a href="https://gkmelektrik.com" target="_blank" class="hidden md:inline-flex bg-slate-100 hover:bg-slate-200 text-slate-800 text-xs font-bold py-2.5 px-3.5 rounded-xl border border-slate-300 transition">
+                    gkmelektrik.com ↗
+                </a>
+
+                <a href="https://wa.me/905377029954?text=Merhaba%20GKM%20Elektrik%2C%20m%C3%BChendislik%20projemiz%20i%C3%A7in%20teknik%20g%C3%B6r%C3%BC%C5%9Fme%20ve%20teklif%20almak%20istiyoruz." target="_blank" rel="noopener" class="bg-[#25D366] hover:bg-[#20ba5c] text-white font-black text-xs sm:text-sm py-2.5 px-4 sm:px-5 rounded-full shadow-lg shadow-emerald-500/20 transition flex items-center gap-2">
+                    <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981z"/></svg>
+                    <span>WhatsApp Proje Danış</span>
+                </a>
+            </div>
+
+        </div>
+    </header>
+    
+    <main class="flex-1">
+        <section class="bg-[#001c30] text-white py-10 px-4 sm:px-6 border-b border-sky-900/50">
+            <div class="max-w-5xl mx-auto">
+                <div class="text-xs font-bold text-amber-400 uppercase tracking-wider mb-2">📐 Ücretsiz Mühendislik Aracı (0 TL)</div>
+                <h1 class="text-2xl sm:text-4xl font-black tracking-tight mb-3">3 Faz &amp; 1 Faz Motor Akımı, Sigorta, Kontaktör ve Kablo Kesiti Hesaplayıcı</h1>
+                <p class="text-slate-300 text-sm sm:text-base max-w-3xl leading-relaxed">Motor gücünü (kW) ve yol verme tipini seçin; nominal çekilen akımı, önerilen sigorta/termik şalteri, kontaktör değerini ve bakır kablo kesitini saniyede hesaplayın.</p>
+            </div>
+        </section>
+
+        <section class="max-w-5xl mx-auto px-4 sm:px-6 py-8 space-y-8">
+            
+    <div class="bg-white rounded-3xl border border-slate-200 p-6 sm:p-8 shadow-sm">
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+            <div class="space-y-4">
+                <div>
+                    <label class="block text-xs font-extrabold uppercase text-slate-600 mb-1.5">Motor Gücü (kW)</label>
+                    <input id="m_kw" type="number" step="0.1" min="0.25" value="15" oninput="calcMotor()" class="w-full rounded-xl border border-slate-300 px-4 py-2.5 font-bold text-slate-900 focus:border-sky-500 focus:outline-none">
+                </div>
+                <div class="grid grid-cols-2 gap-3">
+                    <div>
+                        <label class="block text-xs font-extrabold uppercase text-slate-600 mb-1.5">Şebeke</label>
+                        <select id="m_volt" onchange="calcMotor()" class="w-full rounded-xl border border-slate-300 px-3 py-2.5 font-bold text-slate-900">
+                            <option value="400" selected>3 Faz 400V</option>
+                            <option value="230">1 Faz 230V</option>
+                        </select>
+                    </div>
+                    <div>
+                        <label class="block text-xs font-extrabold uppercase text-slate-600 mb-1.5">Yol Verme</label>
+                        <select id="m_start" onchange="calcMotor()" class="w-full rounded-xl border border-slate-300 px-3 py-2.5 font-bold text-slate-900">
+                            <option value="dol">Direkt (DOL)</option>
+                            <option value="yd">Yıldız - Üçgen</option>
+                            <option value="vfd">VFD (İnvertör)</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="grid grid-cols-2 gap-3">
+                    <div>
+                        <label class="block text-xs font-extrabold uppercase text-slate-600 mb-1.5">cos φ</label>
+                        <input id="m_cos" type="number" step="0.01" min="0.5" max="1" value="0.85" oninput="calcMotor()" class="w-full rounded-xl border border-slate-300 px-3 py-2.5 font-bold">
+                    </div>
+                    <div>
+                        <label class="block text-xs font-extrabold uppercase text-slate-600 mb-1.5">Verim (η)</label>
+                        <input id="m_eff" type="number" step="0.01" min="0.5" max="1" value="0.90" oninput="calcMotor()" class="w-full rounded-xl border border-slate-300 px-3 py-2.5 font-bold">
+                    </div>
+                </div>
+            </div>
+            <div class="bg-[#001c30] text-white rounded-2xl p-6 flex flex-col justify-between space-y-4">
+                <div>
+                    <div class="text-xs font-bold uppercase tracking-wider text-sky-400 mb-1">Hesaplanan Nominal Motor Akımı</div>
+                    <div id="m_res_amp" class="text-4xl font-black text-amber-400">28.3 A</div>
+                </div>
+                <div class="grid grid-cols-2 gap-3 text-xs">
+                    <div class="bg-white/10 rounded-xl p-3">
+                        <span class="text-slate-300 block">Önerilen Şalter / Sigorta</span>
+                        <strong id="m_res_brk" class="text-base text-white">40 A</strong>
+                    </div>
+                    <div class="bg-white/10 rounded-xl p-3">
+                        <span class="text-slate-300 block">Kontaktör / Sürücü</span>
+                        <strong id="m_res_con" class="text-base text-white">40 A</strong>
+                    </div>
+                    <div class="bg-white/10 rounded-xl p-3">
+                        <span class="text-slate-300 block">Önerilen Bakır Kablo</span>
+                        <strong id="m_res_cab" class="text-base text-emerald-400">4x10 mm²</strong>
+                    </div>
+                    <div class="bg-white/10 rounded-xl p-3">
+                        <span class="text-slate-300 block">Faz / Kalkış Notu</span>
+                        <strong id="m_res_note" class="text-xs text-sky-300">Direkt Yol Verme</strong>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="bg-white rounded-3xl border border-slate-200 p-6 shadow-sm overflow-x-auto">
+        <h2 class="text-lg font-black text-slate-950 mb-3">Hazır 3 Faz 400V Motor kW – Amper – Kablo Tablosu</h2>
+        <table class="w-full text-left text-xs sm:text-sm">
+            <thead>
+                <tr class="border-b-2 border-slate-200 text-slate-600">
+                    <th class="py-2 px-3">Motor Gücü</th>
+                    <th class="py-2 px-3">Nominal Akım</th>
+                    <th class="py-2 px-3">Şalter / Sigorta</th>
+                    <th class="py-2 px-3">Kontaktör</th>
+                    <th class="py-2 px-3">Bakır Kablo</th>
+                </tr>
+            </thead>
+            <tbody><tr class="border-b border-slate-100 hover:bg-slate-50"><td class="py-2 px-3 font-bold text-slate-900">1.5 kW</td><td class="py-2 px-3 text-sky-700 font-bold">3.2 A</td><td class="py-2 px-3">6 A</td><td class="py-2 px-3">9 A</td><td class="py-2 px-3">3x1.5 mm²</td></tr><tr class="border-b border-slate-100 hover:bg-slate-50"><td class="py-2 px-3 font-bold text-slate-900">3 kW</td><td class="py-2 px-3 text-sky-700 font-bold">6.1 A</td><td class="py-2 px-3">10 A</td><td class="py-2 px-3">12 A</td><td class="py-2 px-3">4x1.5 mm²</td></tr><tr class="border-b border-slate-100 hover:bg-slate-50"><td class="py-2 px-3 font-bold text-slate-900">4 kW</td><td class="py-2 px-3 text-sky-700 font-bold">8.0 A</td><td class="py-2 px-3">16 A</td><td class="py-2 px-3">18 A</td><td class="py-2 px-3">4x2.5 mm²</td></tr><tr class="border-b border-slate-100 hover:bg-slate-50"><td class="py-2 px-3 font-bold text-slate-900">5.5 kW</td><td class="py-2 px-3 text-sky-700 font-bold">10.8 A</td><td class="py-2 px-3">16 A</td><td class="py-2 px-3">25 A</td><td class="py-2 px-3">4x2.5 mm²</td></tr><tr class="border-b border-slate-100 hover:bg-slate-50"><td class="py-2 px-3 font-bold text-slate-900">7.5 kW</td><td class="py-2 px-3 text-sky-700 font-bold">14.4 A</td><td class="py-2 px-3">20 A</td><td class="py-2 px-3">25 A</td><td class="py-2 px-3">4x4 mm²</td></tr><tr class="border-b border-slate-100 hover:bg-slate-50"><td class="py-2 px-3 font-bold text-slate-900">11 kW</td><td class="py-2 px-3 text-sky-700 font-bold">20.8 A</td><td class="py-2 px-3">32 A</td><td class="py-2 px-3">32 A</td><td class="py-2 px-3">4x6 mm²</td></tr><tr class="border-b border-slate-100 hover:bg-slate-50"><td class="py-2 px-3 font-bold text-slate-900">15 kW</td><td class="py-2 px-3 text-sky-700 font-bold">28.3 A</td><td class="py-2 px-3">40 A</td><td class="py-2 px-3">40 A</td><td class="py-2 px-3">4x10 mm²</td></tr><tr class="border-b border-slate-100 hover:bg-slate-50"><td class="py-2 px-3 font-bold text-slate-900">18.5 kW</td><td class="py-2 px-3 text-sky-700 font-bold">34.9 A</td><td class="py-2 px-3">50 A</td><td class="py-2 px-3">50 A</td><td class="py-2 px-3">4x10 mm²</td></tr><tr class="border-b border-slate-100 hover:bg-slate-50"><td class="py-2 px-3 font-bold text-slate-900">22 kW</td><td class="py-2 px-3 text-sky-700 font-bold">41.5 A</td><td class="py-2 px-3">63 A</td><td class="py-2 px-3">65 A</td><td class="py-2 px-3">4x16 mm²</td></tr><tr class="border-b border-slate-100 hover:bg-slate-50"><td class="py-2 px-3 font-bold text-slate-900">30 kW</td><td class="py-2 px-3 text-sky-700 font-bold">56.6 A</td><td class="py-2 px-3">80 A</td><td class="py-2 px-3">80 A</td><td class="py-2 px-3">4x25 mm²</td></tr><tr class="border-b border-slate-100 hover:bg-slate-50"><td class="py-2 px-3 font-bold text-slate-900">45 kW</td><td class="py-2 px-3 text-sky-700 font-bold">84.9 A</td><td class="py-2 px-3">125 A</td><td class="py-2 px-3">115 A</td><td class="py-2 px-3">4x35 mm²</td></tr></tbody>
+        </table>
+    </div>
+
+    <script>
+    function calcMotor() {
+        const kw = parseFloat(document.getElementById('m_kw').value) || 0;
+        const v = parseFloat(document.getElementById('m_volt').value) || 400;
+        const cos = Math.min(1, Math.max(0.5, parseFloat(document.getElementById('m_cos').value) || 0.85));
+        const eff = Math.min(1, Math.max(0.5, parseFloat(document.getElementById('m_eff').value) || 0.90));
+        const mode = document.getElementById('m_start').value;
+        const factor = v === 400 ? Math.sqrt(3) : 1;
+        const amps = kw > 0 ? (kw * 1000) / (factor * v * cos * eff) : 0;
+
+        const stdBreakers = [6, 10, 16, 20, 25, 32, 40, 50, 63, 80, 100, 125, 160, 200, 250];
+        const brk = stdBreakers.find(b => b >= amps * 1.25) || Math.ceil(amps * 1.25);
+
+        const stdContactors = [9, 12, 18, 25, 32, 40, 50, 65, 80, 95, 115, 150, 185, 225];
+        const contTarget = mode === 'yd' ? amps * 0.65 : amps * 1.1;
+        const cont = stdContactors.find(c => c >= contTarget) || Math.ceil(contTarget);
+
+        const cables = [[10,'1.5 mm²'],[16,'2.5 mm²'],[24,'4 mm²'],[31,'6 mm²'],[42,'10 mm²'],[56,'16 mm²'],[75,'25 mm²'],[95,'35 mm²'],[125,'50 mm²'],[160,'70 mm²']];
+        const cab = (cables.find(c => c[0] >= amps * 1.15) || [999,'95 mm²'])[1];
+        const prefix = v === 400 ? '4x' : '3x';
+
+        document.getElementById('m_res_amp').textContent = amps.toFixed(1) + ' A';
+        document.getElementById('m_res_brk').textContent = brk + ' A';
+        document.getElementById('m_res_con').textContent = mode === 'vfd' ? kw + ' kW VFD' : (mode === 'yd' ? cont + ' A (Faz/Ana)' : cont + ' A');
+        document.getElementById('m_res_cab').textContent = prefix + cab;
+        document.getElementById('m_res_note').textContent = mode === 'yd' ? 'Faz akımı ~' + (amps / Math.sqrt(3)).toFixed(1) + ' A' : (mode === 'vfd' ? 'Ekranlı kablo önerilir' : 'Direkt DOL kalkış');
+    }
+    calcMotor();
+    </script>
+
+            <div class="bg-sky-50 border border-sky-200 rounded-2xl p-6 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+                <div>
+                    <h2 class="text-base sm:text-lg font-black text-slate-950">Hesabınıza Uygun Hazır Pano veya Otomasyon Teklifi İster misiniz?</h2>
+                    <p class="text-xs sm:text-sm text-slate-600 mt-1">Sakarya, Kocaeli, Düzce ve tüm Türkiye için EPLAN projeli, faturalı imalat.</p>
+                </div>
+                <div class="flex flex-wrap gap-2 shrink-0">
+                    <a href="tel:905377029954" class="bg-sky-600 hover:bg-sky-500 text-white font-bold text-xs sm:text-sm px-4 py-2.5 rounded-xl transition">📞 0537 702 99 54</a>
+                    <a href="https://wa.me/905377029954?text=Merhaba%20GKM%20Elektrik%2C%20hesaplama%20sonucuna%20g%C3%B6re%20pano%20/%20otomasyon%20teklifi%20almak%20istiyoruz." target="_blank" rel="noopener" class="bg-[#25D366] hover:bg-[#20ba5c] text-white font-black text-xs sm:text-sm px-4 py-2.5 rounded-xl transition">💬 WhatsApp Teklif Al</a>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-3xl border border-slate-200 p-6 shadow-sm space-y-4">
+                <h2 class="text-lg font-black text-slate-950">İlgili Mühendislik Rehberleri</h2>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                    <a href="https://muhendislik.gkmelektrik.com/rehber/elektrik-panosu-imalati-iec-61439-adp-mcc-tip-testli-pano/" class="flex items-center justify-between bg-slate-50 hover:bg-sky-50 border border-slate-200 hover:border-sky-400 rounded-xl px-4 py-3 text-sm font-bold text-slate-800 transition">
+            <span>IEC 61439 Tip Testli Pano &amp; MCC İmalatı</span>
+            <span class="text-sky-600">➔</span>
+        </a><a href="https://muhendislik.gkmelektrik.com/rehber/makine-otomasyonu-ozel-makine-servo-hmi-yazilim-cozumleri/" class="flex items-center justify-between bg-slate-50 hover:bg-sky-50 border border-slate-200 hover:border-sky-400 rounded-xl px-4 py-3 text-sm font-bold text-slate-800 transition">
+            <span>Makine Otomasyonu &amp; Servo/VFD Çözümleri</span>
+            <span class="text-sky-600">➔</span>
+        </a><a href="https://muhendislik.gkmelektrik.com/rehber/mcc-motor-kontrol-panosu-soft-starter-ve-vfd-secim-rehberi/" class="flex items-center justify-between bg-slate-50 hover:bg-sky-50 border border-slate-200 hover:border-sky-400 rounded-xl px-4 py-3 text-sm font-bold text-slate-800 transition">
+            <span>MCC Motor Kontrol Panosu Seçim Rehberi</span>
+            <span class="text-sky-600">➔</span>
+        </a>
+                    <a href="https://muhendislik.gkmelektrik.com/hizmet-bolgeleri/" class="flex items-center justify-between bg-slate-50 hover:bg-sky-50 border border-slate-200 rounded-xl px-4 py-3 text-sm font-bold text-slate-800 transition">
+                        <span>📍 Hizmet Bölgelerimiz (14 OSB)</span>
+                        <span class="text-sky-600">➔</span>
+                    </a>
+                </div>
+                <div class="pt-3 border-t border-slate-100 flex flex-wrap gap-2">
+                    <a href="https://muhendislik.gkmelektrik.com/arac/soguk-oda-kapasite-hesaplama/" class="text-xs font-bold px-3 py-2 rounded-xl bg-slate-100 hover:bg-amber-100 text-slate-800 transition">Soğuk Oda &amp; Soğuk Hava Deposu Kapasite (kW / BTU) Hesaplayıcı ➔</a><a href="https://muhendislik.gkmelektrik.com/arac/kompanzasyon-kvar-hesaplama/" class="text-xs font-bold px-3 py-2 rounded-xl bg-slate-100 hover:bg-amber-100 text-slate-800 transition">Kompanzasyon Kondansatör Gücü (kVAr) &amp; Reaktif Ceza Hesaplayıcı ➔</a>
+                    <a href="https://muhendislik.gkmelektrik.com/hesaplama/" class="text-xs font-bold px-3 py-2 rounded-xl bg-amber-500 text-slate-950">Tüm Hesaplayıcılar ➔</a>
+                </div>
+            </div>
+
+            <div class="space-y-3">
+                <h2 class="text-lg font-black text-slate-950">Sık Sorulan Sorular</h2>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                    <div class="bg-white rounded-2xl border border-slate-200 p-5">
+            <h3 class="font-bold text-slate-900 text-sm mb-1.5">15 kW 3 faz motor kaç amper çeker?</h3>
+            <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">400V şebekede cos φ = 0.85 ve %90 verim kabulüyle 15 kW asenkron motor yaklaşık 28.3 A nominal akım çeker.</p>
+        </div><div class="bg-white rounded-2xl border border-slate-200 p-5">
+            <h3 class="font-bold text-slate-900 text-sm mb-1.5">Motorlarda yıldız-üçgen mi yoksa VFD sürücü mü tercih edilmeli?</h3>
+            <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">Pompa, fan ve konveyör gibi değişken yüklerde VFD (invertör) hem kalkış akımını düşürür hem de ciddi enerji tasarrufu sağlar.</p>
+        </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    
+    <!-- Mobile Sticky Action Bar -->
+    <div class="lg:hidden fixed bottom-0 left-0 right-0 z-50 bg-white/95 border-t border-slate-200 backdrop-blur-lg px-4 py-2.5 flex items-center justify-between gap-2 shadow-2xl">
+        <a href="https://muhendislik.gkmelektrik.com/hesaplama/" class="flex-1 bg-amber-500 hover:bg-amber-600 text-slate-950 font-black text-xs py-2.5 px-2 rounded-xl flex items-center justify-center gap-1 shadow">
+            📐 Hesaplayıcılar
+        </a>
+        <a href="https://wa.me/905377029954?text=Merhaba%20GKM%20Elektrik%2C%20teknik%20projemiz%20i%C3%A7in%20%C5%9Fema/liste%20g%C3%B6nderip%20teklif%20almak%20istiyoruz." target="_blank" class="flex-1 bg-[#25D366] hover:bg-[#20ba5c] text-white font-black text-xs py-2.5 px-2 rounded-xl shadow-lg shadow-emerald-500/25 flex items-center justify-center gap-1">
+            <span>WhatsApp Şema Gönder</span>
+        </a>
+    </div>
+
+    <!-- Corporate Footer (Deep Navy) -->
+    <footer class="border-t border-slate-200 bg-[#001c30] text-slate-400 text-xs py-14 pb-24 lg:pb-14">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8 pb-10 border-b border-slate-800">
+                <div class="md:col-span-1">
+                    <img src="https://muhendislik.gkmelektrik.com/assets/logo.webp" alt="Gökmen Elektrik Logo" class="h-10 w-auto object-contain brightness-0 invert mb-4">
+                    <p class="text-slate-300 leading-relaxed text-xs mb-4">
+                        Özel makine otomasyonu, PLC/SCADA yazılımı, çok katmanlı endüstriyel PCB tasarımı ve IEC 61439 tip testli pano imalatı.
+                    </p>
+                    <a href="https://gkmelektrik.com" target="_blank" class="text-sky-400 font-bold hover:underline block mb-2">
+                        ➔ Resmi E-Ticaret: gkmelektrik.com
+                    </a>
+                    <a href="https://muhendislik.gkmelektrik.com/admin/" class="text-slate-500 hover:text-slate-400 font-semibold block text-[11px]">
+                        🔐 Soru-Cevap Yönetici Girişi
+                    </a>
+                </div>
+
+                <div>
+                    <h4 class="font-bold text-white uppercase text-xs tracking-wider mb-3">Mühendislik Çözümleri</h4>
+                    <ul class="space-y-2">
+                        <li><a href="https://muhendislik.gkmelektrik.com/makine-otomasyonu/" class="hover:text-sky-400 transition">Makine Otomasyonu & Servo</a></li>
+                        <li><a href="https://muhendislik.gkmelektrik.com/plc-scada-yazilim/" class="hover:text-sky-400 transition">PLC Programlama & SCADA</a></li>
+                        <li><a href="https://muhendislik.gkmelektrik.com/pcb-elektronik-tasarim/" class="hover:text-sky-400 transition">Özel PCB & Gömülü Sistemler</a></li>
+                        <li><a href="https://muhendislik.gkmelektrik.com/elektrik-panosu-salt/" class="hover:text-sky-400 transition">Tip Testli Pano & Kompanzasyon</a></li>
+                        <li><a href="https://muhendislik.gkmelektrik.com/projeler/" class="hover:text-sky-400 transition">Gerçek Vaka Analizleri</a></li>
+                        <li><a href="https://muhendislik.gkmelektrik.com/hizmet-bolgeleri/" class="hover:text-sky-400 transition text-sky-300 font-semibold">📍 Hizmet Bölgeleri (14 OSB)</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="font-bold text-white uppercase text-xs tracking-wider mb-3">Hesaplama Araçları (0 TL)</h4>
+                    <ul class="space-y-2 text-slate-300">
+                        <li><a href="https://muhendislik.gkmelektrik.com/hesaplama/#kompanzasyon-hesabi" class="hover:text-amber-400 transition">📊 Harmonik Kompanzasyon Hesabı</a></li>
+                        <li><a href="https://muhendislik.gkmelektrik.com/arac/motor-akimi-ve-sigorta-hesaplama/" class="hover:text-amber-400 transition">⚡ Motor Akımı &amp; Sigorta Hesaplama</a></li>
+                        <li><a href="https://muhendislik.gkmelektrik.com/arac/soguk-oda-kapasite-hesaplama/" class="hover:text-amber-400 transition">❄️ Soğuk Oda Kapasite (kW/BTU)</a></li>
+                        <li><a href="https://muhendislik.gkmelektrik.com/arac/kompanzasyon-kvar-hesaplama/" class="hover:text-amber-400 transition">🔋 Kompanzasyon kVAr &amp; Ceza Riski</a></li>
+                        <li><a href="https://muhendislik.gkmelektrik.com/hesaplama/#kablo-kesiti-hesabi" class="hover:text-amber-400 transition">🔌 IEC Kablo Kesiti & Gerilim Düşümü</a></li>
+                        <li><a href="https://muhendislik.gkmelektrik.com/hesaplama/#servo-tork-hesabi" class="hover:text-amber-400 transition">⚙️ Servo Motor Tork & Güç Seçimi</a></li>
+                        <li><a href="https://muhendislik.gkmelektrik.com/admin/" class="hover:text-sky-400 transition">💬 Soru & Tartışma Yönetimi</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="font-bold text-white uppercase text-xs tracking-wider mb-3">İletişim & Fabrika Destek</h4>
+                    <ul class="space-y-2 text-slate-300 mb-4">
+                        <li><b>Telefon:</b> <a href="tel:905377029954" class="hover:text-white">0537 702 99 54</a></li>
+                        <li><b>WhatsApp Destek:</b> <a href="https://wa.me/905377029954" target="_blank" class="hover:text-emerald-400">+90 537 702 99 54</a></li>
+                        <li><b>Adres:</b> Gazi Süleyman Paşa Mah. Hacı Mecit Efendi Sk. No:8 Kat:2, 54700 Geyve / Sakarya</li>
+                        <li><b>Hizmet Sahası:</b> Sakarya, Düzce, Bolu, Kocaeli, Gebze, İstanbul &amp; Tüm Türkiye</li>
+                    </ul>
+                    <a href="https://wa.me/905377029954?text=Merhaba%2C%20projemiz%20i%C3%A7in%20teknik%20d%C3%B6k%C3%BCman%20payla%C5%9Fmak%20istiyoruz." target="_blank" class="inline-block bg-sky-600 hover:bg-sky-500 text-white px-4 py-2 rounded-xl text-xs font-bold transition shadow-md">
+                        Şema &amp; Liste Gönder ➔
+                    </a>
+                </div>
+            </div>
+
+            <div class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-[11px] text-slate-400">
+                <p>© 2026 GKM Elektrik &amp; Otomasyon Sistemleri (Muhammet Mustafa Gökmen). Tüm hakları saklıdır.</p>
+                <div class="flex flex-wrap items-center gap-4">
+                    <a href="https://muhendislik.gkmelektrik.com/gizlilik-kvkk/" class="text-sky-400 hover:text-white font-bold underline underline-offset-4">⚖️ KVKK Aydınlatma Metni, Çerez &amp; Gizlilik Politikası</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+    
+</body>
+</html>

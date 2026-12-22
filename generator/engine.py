@@ -23,6 +23,7 @@ from projects_page import generate_projects_page
 from admin_page import generate_admin_page
 from software_page import generate_software_page
 from regions_page import REGIONS, generate_regions_hub_page, generate_region_detail_page
+from tools_page import TOOLS, generate_tool_page
 
 BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CONTENT_DIR = os.path.join(BASE_DIR, "content")
@@ -576,6 +577,9 @@ def get_base_footer():
                     <h4 class="font-bold text-white uppercase text-xs tracking-wider mb-3">Hesaplama Araçları (0 TL)</h4>
                     <ul class="space-y-2 text-slate-300">
                         <li><a href="{SITE_URL}/hesaplama/#kompanzasyon-hesabi" class="hover:text-amber-400 transition">📊 Harmonik Kompanzasyon Hesabı</a></li>
+                        <li><a href="{SITE_URL}/arac/motor-akimi-ve-sigorta-hesaplama/" class="hover:text-amber-400 transition">⚡ Motor Akımı &amp; Sigorta Hesaplama</a></li>
+                        <li><a href="{SITE_URL}/arac/soguk-oda-kapasite-hesaplama/" class="hover:text-amber-400 transition">❄️ Soğuk Oda Kapasite (kW/BTU)</a></li>
+                        <li><a href="{SITE_URL}/arac/kompanzasyon-kvar-hesaplama/" class="hover:text-amber-400 transition">🔋 Kompanzasyon kVAr &amp; Ceza Riski</a></li>
                         <li><a href="{SITE_URL}/hesaplama/#kablo-kesiti-hesabi" class="hover:text-amber-400 transition">🔌 IEC Kablo Kesiti & Gerilim Düşümü</a></li>
                         <li><a href="{SITE_URL}/hesaplama/#servo-tork-hesabi" class="hover:text-amber-400 transition">⚙️ Servo Motor Tork & Güç Seçimi</a></li>
                         <li><a href="{SITE_URL}/admin/" class="hover:text-sky-400 transition">💬 Soru & Tartışma Yönetimi</a></li>
@@ -2256,6 +2260,14 @@ def build_sitemap(articles):
     <priority>0.85</priority>
   </url>""")
 
+    for tool in TOOLS:
+        urls.append(f"""  <url>
+    <loc>{SITE_URL}/arac/{tool['slug']}/</loc>
+    <lastmod>{today}</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>""")
+
     for cat_key in CATEGORIES.keys():
         urls.append(f"""  <url>
     <loc>{SITE_URL}/{cat_key}/</loc>
@@ -2427,6 +2439,13 @@ def compile_site():
         with open(os.path.join(reg_dir, "index.html"), "w", encoding="utf-8") as f:
             f.write(generate_region_detail_page(region, SITE_URL, MAIN_WEBSITE, WHATSAPP_PHONE, PHONE_DISPLAY, header, footer))
     print(f" -> {len(REGIONS)} adet /bolge/[slug]/ bolgesel hizmet sayfasi olusturuldu.")
+
+    for tool in TOOLS:
+        tool_dir = os.path.join(DIST_DIR, "arac", str(tool["slug"]))
+        os.makedirs(tool_dir, exist_ok=True)
+        with open(os.path.join(tool_dir, "index.html"), "w", encoding="utf-8") as f:
+            f.write(generate_tool_page(tool, SITE_URL, MAIN_WEBSITE, WHATSAPP_PHONE, PHONE_DISPLAY, calc_header, footer))
+    print(f" -> {len(TOOLS)} adet /arac/[slug]/ muhendislik hesaplama araci olusturuldu.")
 
     kvkk_dir = os.path.join(DIST_DIR, "gizlilik-kvkk")
     os.makedirs(kvkk_dir, exist_ok=True)
