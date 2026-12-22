@@ -213,7 +213,7 @@ def generate_projects_page(site_url, main_website, whatsapp_phone, phone_display
             const thumbs = p.extra_images.map(img => {{
                 const fullImg = img.startsWith('http') ? img : '{site_url}/' + img;
                 return `<div class="h-20 sm:h-24 w-28 sm:w-36 rounded-xl overflow-hidden bg-slate-900 cursor-pointer border border-slate-300 hover:border-sky-500 shadow-sm relative group" onclick="openLightbox('${{fullImg}}', '${{p.title}}')">
-                    <img src="${{fullImg}}" class="w-full h-full object-cover group-hover:scale-105 transition duration-300">
+                    <img src="${{fullImg}}" alt="${{p.title}}" class="w-full h-full object-cover group-hover:scale-105 transition duration-300">
                     <span class="absolute bottom-1 right-1 bg-black/80 text-[10px] text-white px-1.5 py-0.5 rounded font-bold">🔍 Büyüt</span>
                 </div>`;
             }}).join('');

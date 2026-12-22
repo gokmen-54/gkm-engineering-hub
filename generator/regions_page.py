@@ -380,6 +380,12 @@ def _render_head(site_url: str, title: str, desc: str, canonical: str, schema_js
     <link rel="icon" type="image/png" sizes="48x48" href="{site_url}/assets/favicon-48.png">
     <link rel="apple-touch-icon" href="{site_url}/assets/apple-touch-icon.png">
     <link rel="canonical" href="{canonical}">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="{html.escape(title)}">
+    <meta property="og:description" content="{html.escape(desc)}">
+    <meta property="og:url" content="{canonical}">
+    <meta property="og:image" content="{site_url}/assets/hero_plc.jpg">
+    <meta name="twitter:card" content="summary_large_image">
     <script type="application/ld+json">{schema_json}</script>
     <script src="https://cdn.tailwindcss.com"></script>
     <style>

@@ -1171,7 +1171,7 @@ def build_homepage(articles):
             <div class="mb-4">
                 <span class="text-[11px] font-black uppercase text-slate-500 tracking-wider block mb-2">📸 Saha, HMI Arayüz & Donanım Fotoğrafları:</span>
                 <div class="flex flex-wrap gap-2">
-                    ${{p.extra_images.map(img => `<div class="h-20 w-28 rounded-xl overflow-hidden bg-slate-900 cursor-pointer border border-slate-300 hover:border-sky-500 shadow-sm relative group" onclick="openLightbox('${{img.startsWith('http') ? img : SITE_URL + '/' + img}}', '${{p.title}}')"><img src="${{img.startsWith('http') ? img : SITE_URL + '/' + img}}" class="w-full h-full object-cover group-hover:scale-105 transition"><span class="absolute bottom-1 right-1 bg-black/80 text-[9px] text-white px-1 rounded font-bold">🔍 Büyüt</span></div>`).join('')}}
+                    ${{p.extra_images.map(img => `<div class="h-20 w-28 rounded-xl overflow-hidden bg-slate-900 cursor-pointer border border-slate-300 hover:border-sky-500 shadow-sm relative group" onclick="openLightbox('${{img.startsWith('http') ? img : SITE_URL + '/' + img}}', '${{p.title}}')"><img src="${{img.startsWith('http') ? img : SITE_URL + '/' + img}}" alt="${{p.title}}" class="w-full h-full object-cover group-hover:scale-105 transition"><span class="absolute bottom-1 right-1 bg-black/80 text-[9px] text-white px-1 rounded font-bold">🔍 Büyüt</span></div>`).join('')}}
                 </div>
             </div>` : ''}}
 
@@ -1499,7 +1499,7 @@ def build_category_page(cat_key, articles):
             <div class="mb-4">
                 <span class="text-[11px] font-black uppercase text-slate-500 tracking-wider block mb-2">📸 Saha, HMI Arayüz & Donanım Fotoğrafları:</span>
                 <div class="flex flex-wrap gap-2">
-                    ${{p.extra_images.map(img => `<div class="h-20 w-28 rounded-xl overflow-hidden bg-slate-900 cursor-pointer border border-slate-300 hover:border-sky-500 shadow-sm relative group" onclick="openLightbox('${{img.startsWith('http') ? img : SITE_URL + '/' + img}}', '${{p.title}}')"><img src="${{img.startsWith('http') ? img : SITE_URL + '/' + img}}" class="w-full h-full object-cover group-hover:scale-105 transition"><span class="absolute bottom-1 right-1 bg-black/80 text-[9px] text-white px-1 rounded font-bold">🔍 Büyüt</span></div>`).join('')}}
+                    ${{p.extra_images.map(img => `<div class="h-20 w-28 rounded-xl overflow-hidden bg-slate-900 cursor-pointer border border-slate-300 hover:border-sky-500 shadow-sm relative group" onclick="openLightbox('${{img.startsWith('http') ? img : SITE_URL + '/' + img}}', '${{p.title}}')"><img src="${{img.startsWith('http') ? img : SITE_URL + '/' + img}}" alt="${{p.title}}" class="w-full h-full object-cover group-hover:scale-105 transition"><span class="absolute bottom-1 right-1 bg-black/80 text-[9px] text-white px-1 rounded font-bold">🔍 Büyüt</span></div>`).join('')}}
                 </div>
             </div>` : ''}}
 
@@ -2341,6 +2341,9 @@ def build_kvkk_page():
     <link rel="icon" href="{SITE_URL}/favicon.ico" sizes="any">
     <link rel="icon" type="image/png" sizes="192x192" href="{SITE_URL}/assets/favicon-192.png">
     <link rel="canonical" href="{SITE_URL}/gizlilik-kvkk/">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="KVKK Aydınlatma Metni, Gizlilik &amp; Çerez Politikası | GKM Elektrik">
+    <meta property="og:image" content="{SITE_URL}/assets/hero_plc.jpg">
     <script src="https://cdn.tailwindcss.com"></script>
     <style>
         @import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800;900&display=swap');
