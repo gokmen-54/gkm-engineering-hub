@@ -22,6 +22,7 @@ from calculators_page import generate_calculators_page
 from projects_page import generate_projects_page
 from admin_page import generate_admin_page
 from software_page import generate_software_page
+from regions_page import REGIONS, generate_regions_hub_page, generate_region_detail_page
 
 BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CONTENT_DIR = os.path.join(BASE_DIR, "content")
@@ -567,6 +568,7 @@ def get_base_footer():
                         <li><a href="{SITE_URL}/pcb-elektronik-tasarim/" class="hover:text-sky-400 transition">Özel PCB & Gömülü Sistemler</a></li>
                         <li><a href="{SITE_URL}/elektrik-panosu-salt/" class="hover:text-sky-400 transition">Tip Testli Pano & Kompanzasyon</a></li>
                         <li><a href="{SITE_URL}/projeler/" class="hover:text-sky-400 transition">Gerçek Vaka Analizleri</a></li>
+                        <li><a href="{SITE_URL}/hizmet-bolgeleri/" class="hover:text-sky-400 transition text-sky-300 font-semibold">📍 Hizmet Bölgeleri (14 OSB)</a></li>
                     </ul>
                 </div>
 
@@ -2237,8 +2239,22 @@ def build_sitemap(articles):
     <lastmod>{today}</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
+  </url>""",
+        f"""  <url>
+    <loc>{SITE_URL}/hizmet-bolgeleri/</loc>
+    <lastmod>{today}</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
   </url>"""
     ]
+
+    for region in REGIONS:
+        urls.append(f"""  <url>
+    <loc>{SITE_URL}/bolge/{region['slug']}/</loc>
+    <lastmod>{today}</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>""")
 
     for cat_key in CATEGORIES.keys():
         urls.append(f"""  <url>
@@ -2399,6 +2415,19 @@ def compile_site():
     print(" -> /isletme-yazilimlari-web/index.html (İşletme Yazılımları & Web Demoları) olusturuldu.")
 
     # 6. Admin Panel (/admin/) & KVKK / Gizlilik (/gizlilik-kvkk/)
+    regions_dir = os.path.join(DIST_DIR, "hizmet-bolgeleri")
+    os.makedirs(regions_dir, exist_ok=True)
+    with open(os.path.join(regions_dir, "index.html"), "w", encoding="utf-8") as f:
+        f.write(generate_regions_hub_page(SITE_URL, MAIN_WEBSITE, WHATSAPP_PHONE, PHONE_DISPLAY, header, footer))
+    print(" -> /hizmet-bolgeleri/index.html olusturuldu.")
+
+    for region in REGIONS:
+        reg_dir = os.path.join(DIST_DIR, "bolge", str(region["slug"]))
+        os.makedirs(reg_dir, exist_ok=True)
+        with open(os.path.join(reg_dir, "index.html"), "w", encoding="utf-8") as f:
+            f.write(generate_region_detail_page(region, SITE_URL, MAIN_WEBSITE, WHATSAPP_PHONE, PHONE_DISPLAY, header, footer))
+    print(f" -> {len(REGIONS)} adet /bolge/[slug]/ bolgesel hizmet sayfasi olusturuldu.")
+
     kvkk_dir = os.path.join(DIST_DIR, "gizlilik-kvkk")
     os.makedirs(kvkk_dir, exist_ok=True)
     with open(os.path.join(kvkk_dir, "index.html"), "w", encoding="utf-8") as f:
