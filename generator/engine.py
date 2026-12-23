@@ -1129,6 +1129,60 @@ def build_homepage(articles):
         </div>
     </div>
 
+    <!-- Free Engineering Tools & OSB Service Regions Hub (Direct Homepage Internal Linking) -->
+    <section class="max-w-7xl mx-auto px-4 sm:px-6 py-10 space-y-8">
+        <div class="bg-gradient-to-br from-[#001c30] to-slate-900 text-white rounded-3xl p-6 sm:p-10 border border-sky-900/50 shadow-xl">
+            <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-6">
+                <div>
+                    <span class="text-xs font-extrabold uppercase tracking-wider text-amber-400">📐 Ücretsiz Saha Araçları (0 TL)</span>
+                    <h2 class="text-2xl sm:text-3xl font-black mt-1">Mühendislik Hesaplama Araçları</h2>
+                    <p class="text-slate-300 text-sm mt-1">Pano, motor, soğuk oda ve kompanzasyon seçimleriniz için anlık hesaplayıcılar.</p>
+                </div>
+                <a href="{SITE_URL}/hesaplama/" class="text-xs font-bold text-sky-300 hover:text-white underline">Tüm Hesaplayıcıları Aç ➔</a>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+                <a href="{SITE_URL}/arac/motor-akimi-ve-sigorta-hesaplama/" class="bg-white/10 hover:bg-white/15 border border-white/10 rounded-2xl p-5 transition block">
+                    <div class="text-amber-400 font-black text-sm mb-1">⚡ Motor Akımı &amp; Sigorta Seçimi</div>
+                    <p class="text-xs text-slate-300 leading-relaxed">3 faz / 1 faz kW değerine göre Amper, termik şalter, kontaktör ve kablo kesiti hesabı.</p>
+                </a>
+                <a href="{SITE_URL}/arac/soguk-oda-kapasite-hesaplama/" class="bg-white/10 hover:bg-white/15 border border-white/10 rounded-2xl p-5 transition block">
+                    <div class="text-sky-300 font-black text-sm mb-1">❄️ Soğuk Oda Kapasite (kW / BTU)</div>
+                    <p class="text-xs text-slate-300 leading-relaxed">Depo hacmi (m³) ve hedef sıcaklığa göre soğutma gücü ve enerji tasarrufu hesabı.</p>
+                </a>
+                <a href="{SITE_URL}/arac/kompanzasyon-kvar-hesaplama/" class="bg-white/10 hover:bg-white/15 border border-white/10 rounded-2xl p-5 transition block">
+                    <div class="text-emerald-300 font-black text-sm mb-1">🔋 Kompanzasyon kVAr &amp; Ceza Riski</div>
+                    <p class="text-xs text-slate-300 leading-relaxed">Mevcut cos φ değerine göre gereken kVAr kondansatör gücü ve reaktif ceza analizi.</p>
+                </a>
+            </div>
+        </div>
+
+        <div class="bg-white rounded-3xl border border-slate-200 p-6 sm:p-8 shadow-sm">
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 mb-5">
+                <div>
+                    <h2 class="text-xl sm:text-2xl font-black text-slate-950">Sakarya, Marmara &amp; Batı Karadeniz OSB Hizmet Bölgeleri</h2>
+                    <p class="text-xs sm:text-sm text-slate-600 mt-1">Otomasyon Sakarya merkezli ekibimizle yerinde keşif, pano imalatı ve PLC/SCADA devreye alma.</p>
+                </div>
+                <a href="{SITE_URL}/hizmet-bolgeleri/" class="bg-sky-600 hover:bg-sky-500 text-white text-xs font-bold px-4 py-2.5 rounded-xl transition whitespace-nowrap">📍 Tüm 14 Bölgeyi Gör ➔</a>
+            </div>
+            <div class="flex flex-wrap gap-2">
+                <a href="{SITE_URL}/bolge/adapazari-otomasyon-elektrik-pano/" class="text-xs font-bold px-3.5 py-2 rounded-xl bg-slate-100 hover:bg-sky-100 text-slate-800 hover:text-sky-900 transition">Adapazarı &amp; 1. OSB</a>
+                <a href="{SITE_URL}/bolge/geyve-elektrikci-soguk-hava-otomasyonu/" class="text-xs font-bold px-3.5 py-2 rounded-xl bg-slate-100 hover:bg-sky-100 text-slate-800 hover:text-sky-900 transition">Geyve Elektrikçi &amp; Soğuk Hava</a>
+                <a href="{SITE_URL}/bolge/arifiye-makine-otomasyonu-plc-scada/" class="text-xs font-bold px-3.5 py-2 rounded-xl bg-slate-100 hover:bg-sky-100 text-slate-800 hover:text-sky-900 transition">Arifiye OSB Makine Otomasyonu</a>
+                <a href="{SITE_URL}/bolge/hendek-osb-fabrika-otomasyon-pano-imalati/" class="text-xs font-bold px-3.5 py-2 rounded-xl bg-slate-100 hover:bg-sky-100 text-slate-800 hover:text-sky-900 transition">Hendek 2. OSB Pano &amp; SCADA</a>
+                <a href="{SITE_URL}/bolge/ferizli-sogutma-makine-otomasyonu/" class="text-xs font-bold px-3.5 py-2 rounded-xl bg-slate-100 hover:bg-sky-100 text-slate-800 hover:text-sky-900 transition">Ferizli &amp; Söğütlü OSB</a>
+                <a href="{SITE_URL}/bolge/pamukova-soguk-hava-kantar-otomasyonu/" class="text-xs font-bold px-3.5 py-2 rounded-xl bg-slate-100 hover:bg-sky-100 text-slate-800 hover:text-sky-900 transition">Pamukova Soğuk Hava &amp; Kantar</a>
+                <a href="{SITE_URL}/bolge/kocaeli-gebze-plc-scada-pano-imalati/" class="text-xs font-bold px-3.5 py-2 rounded-xl bg-slate-100 hover:bg-sky-100 text-slate-800 hover:text-sky-900 transition">Kocaeli / Gebze (GOSB)</a>
+                <a href="{SITE_URL}/bolge/duzce-tekstil-boyahane-otomasyonu/" class="text-xs font-bold px-3.5 py-2 rounded-xl bg-slate-100 hover:bg-sky-100 text-slate-800 hover:text-sky-900 transition">Düzce Tekstil &amp; Boyahane</a>
+                <a href="{SITE_URL}/bolge/bolu-soguk-hava-tekstil-otomasyonu/" class="text-xs font-bold px-3.5 py-2 rounded-xl bg-slate-100 hover:bg-sky-100 text-slate-800 hover:text-sky-900 transition">Bolu OSB &amp; Gerede</a>
+                <a href="{SITE_URL}/bolge/bursa-makine-otomasyonu-servo-plc/" class="text-xs font-bold px-3.5 py-2 rounded-xl bg-slate-100 hover:bg-sky-100 text-slate-800 hover:text-sky-900 transition">Bursa (DOSAB / NOSAB)</a>
+                <a href="{SITE_URL}/bolge/istanbul-anadolu-tuzla-otomasyon-pano/" class="text-xs font-bold px-3.5 py-2 rounded-xl bg-slate-100 hover:bg-sky-100 text-slate-800 hover:text-sky-900 transition">İstanbul Tuzla &amp; İMES</a>
+                <a href="{SITE_URL}/bolge/bilecik-bozuyuk-fabrika-otomasyon-pano/" class="text-xs font-bold px-3.5 py-2 rounded-xl bg-slate-100 hover:bg-sky-100 text-slate-800 hover:text-sky-900 transition">Bilecik &amp; Bozüyük OSB</a>
+                <a href="{SITE_URL}/bolge/tekirdag-corlu-cerkezkoy-otomasyon/" class="text-xs font-bold px-3.5 py-2 rounded-xl bg-slate-100 hover:bg-sky-100 text-slate-800 hover:text-sky-900 transition">Çorlu &amp; Çerkezköy OSB</a>
+                <a href="{SITE_URL}/bolge/eskisehir-osb-makine-scada-otomasyonu/" class="text-xs font-bold px-3.5 py-2 rounded-xl bg-slate-100 hover:bg-sky-100 text-slate-800 hover:text-sky-900 transition">Eskişehir OSB</a>
+            </div>
+        </div>
+    </section>
+
     {footer}
 
     <!-- Interactive Inspection Modals Logic -->
